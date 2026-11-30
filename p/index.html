@@ -3,7 +3,7 @@
 <meta name="robots" content="noindex,nofollow"><title>Projeto · RouterFlow</title>
 <link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;700&family=Manrope:wght@700;800&display=swap" rel="stylesheet">
-<link rel="icon" href="../img/favicon.png"><style>
+<link rel="icon" href="../img/logo.png"><style>
 :root{--az:#1f3a5f;--az2:#132846;--vd:#2e7d32;--vd2:#4ade80;--lj:#c2410c;--fg:#18212d;--su:#5b6675;--li:#e3e8ef;--bg:#f4f6f9;--ca:#fff;
   --surface:#fff;--surface-container:#eef2f7;--surface-container-low:#e9eef5;--outline-variant:#d0d7e2;--on-surface:#18212d;--on-surface-variant:#5b6675;--primary:#1f3a5f;--on-primary:#fff;--primary-container:#dbe7f5;--on-primary-container:#132846}
 *{box-sizing:border-box}
@@ -23,19 +23,215 @@ main{max-width:1100px;margin:0 auto;padding:18px max(16px,env(safe-area-inset-ri
 input,select,textarea{font:inherit;font-size:15px;border:1.5px solid #d0d5dd;border-radius:11px;padding:10px 12px;background:#fff;color:var(--fg);width:100%;min-width:0}
 label{display:flex;flex-direction:column;gap:5px;font-size:13.5px;font-weight:600;color:var(--su)}
 .pe{max-width:1100px;margin:0 auto;padding:0 16px 30px;display:flex;align-items:center;justify-content:center;gap:8px;color:var(--su);font-size:12.5px}
-.pe svg{width:20px;height:20px}.pe a{color:var(--az);font-weight:700;text-decoration:none}
+.pe a{color:var(--az);font-weight:700;text-decoration:none}.pe .pe-l img{border-radius:6px}
 .msg{padding:12px 14px;border-radius:12px;background:#ecfdf3;color:#14532d;font-weight:600}.msg.er{background:#fef2f2;color:#991b1b}
 .carregando{padding:60px 20px;text-align:center;color:var(--su)}
 
+.top .ini.tem-logo{background:#fff;padding:3px;overflow:hidden}.top .ini img{width:100%;height:100%;object-fit:contain}
+.ic{width:20px;height:20px;flex:none}
+body.cl{background:#eef2f6}
+body.cl .top{display:none}
+body.cl main{padding:0;max-width:none;gap:0}
+.cl-hero{background:radial-gradient(120% 90% at 100% 0%,#2b5486 0%,rgba(43,84,134,0) 60%),linear-gradient(165deg,#1f3a5f 0%,#132846 100%);color:#fff;
+  padding:max(18px,env(safe-area-inset-top)) max(20px,env(safe-area-inset-right)) 64px max(20px,env(safe-area-inset-left));position:relative;overflow:hidden}
+.cl-hero::after{content:"";position:absolute;right:-70px;top:-90px;width:300px;height:300px;border-radius:50%;border:44px solid rgba(255,255,255,.045)}
+.cl-in{max-width:1180px;margin:0 auto;position:relative;z-index:1}
+.cl-emp{display:flex;align-items:center;gap:12px}.cl-emp b{display:block;font:800 17px/1.2 Manrope,sans-serif;letter-spacing:.1px}.cl-emp div span{display:block;font-size:13px;opacity:.78}
+.cl-logo{width:46px;height:46px;border-radius:14px;background:#fff;color:#1f3a5f;display:grid;place-items:center;font:800 17px Manrope,sans-serif;flex:none;overflow:hidden;box-shadow:0 4px 14px rgba(0,0,0,.18)}
+.cl-logo.tem-logo{padding:4px}.cl-logo img{width:100%;height:100%;object-fit:contain}
+.cl-logo.sm{width:28px;height:28px;border-radius:9px;font-size:11px;box-shadow:none;border:1px solid var(--li)}.cl-logo.sm.tem-logo{padding:2px}
+.cl-topo{display:flex;flex-direction:column;gap:18px}
+.cl-ola{margin:26px 0 6px;font-size:15px;opacity:.86}
+.cl-hero h1{font:800 clamp(27px,7.4vw,42px)/1.12 Manrope,sans-serif;letter-spacing:-.4px;text-wrap:balance}
+.cl-sub{margin:8px 0 0;font-size:14px;opacity:.72}
+.cl-prog{margin-top:20px}.cl-prog span{display:flex;justify-content:space-between;margin-top:8px;font-size:13px;opacity:.9}.cl-prog b{font-weight:800}
+.cl-bar{height:9px;border-radius:99px;background:rgba(255,255,255,.18);overflow:hidden}.cl-bar i{display:block;height:100%;border-radius:99px;background:linear-gradient(90deg,#4ade80,#22c55e);box-shadow:0 0 12px rgba(74,222,128,.5)}
+.cl-agora-c{display:grid;gap:10px;background:rgba(255,255,255,.08);border:1px solid rgba(255,255,255,.14);border-radius:18px;padding:14px 16px;backdrop-filter:blur(6px)}
+.cl-ag-l{display:flex;align-items:center;gap:12px}
+.cl-ag-i{width:40px;height:40px;border-radius:12px;display:grid;place-items:center;background:#c2410c;flex:none;animation:clpulso 2s infinite}.cl-ag-i.ok{background:#2e7d32;animation:none}.cl-ag-i .ic{width:21px;height:21px}
+.cl-ag-l small{display:block;font-size:11.5px;font-weight:700;letter-spacing:.06em;text-transform:uppercase;opacity:.7}.cl-ag-l b{display:block;font:800 17px/1.25 Manrope,sans-serif}
+.cl-ag-g{display:grid;grid-template-columns:1fr 1fr;gap:8px}.cl-ag-g div{background:rgba(255,255,255,.07);border-radius:12px;padding:9px 11px;min-width:0}
+.cl-ag-g small{display:block;font-size:11.5px;opacity:.7}.cl-ag-g b{display:block;font-size:14px;font-weight:700;line-height:1.3}
+.cl-corpo{max-width:720px;margin:-36px auto 0;padding:0 max(14px,env(safe-area-inset-right)) 110px max(14px,env(safe-area-inset-left));display:flex;flex-direction:column;gap:14px;position:relative;z-index:2}
+.cl-col{display:flex;flex-direction:column;gap:14px;min-width:0}
+.cl-corpo .card{border:0;border-radius:20px;padding:20px;box-shadow:0 1px 2px rgba(16,24,40,.05),0 8px 24px rgba(16,24,40,.06);min-width:0}
+.cl-h{display:flex;align-items:center;gap:10px;margin-bottom:14px}.cl-h h2{margin:0;font-size:17px;color:var(--fg);flex:1}
+.cl-hi{width:34px;height:34px;border-radius:11px;background:#eaf1fa;color:var(--az);display:grid;place-items:center;flex:none}.cl-hi .ic{width:19px;height:19px}
+.cl-cont{font-size:12.5px;font-weight:700;color:var(--su);background:#f2f4f7;border-radius:99px;padding:3px 10px}
+.cl-nota{margin:10px 0 0;font-size:12.5px}
+.cl-3d{padding:12px!important}.cl-3d .cl-h{margin:6px 8px 12px}
+.cl-recado{position:relative;padding-top:22px!important}.cl-recado .q{position:absolute;top:2px;right:18px;font:800 76px/1 Georgia,serif;color:#dbe4ef}
+.cl-recado p{margin:0 0 14px;font-size:16px;line-height:1.6;color:#253246;padding-right:30px}
+.cl-ass{display:flex;align-items:center;gap:9px;font-weight:700;font-size:14px;color:var(--az)}
+.cl-gal-w{position:relative}
+.cl-gal{display:flex;gap:10px;overflow-x:auto;scroll-snap-type:x mandatory;-webkit-overflow-scrolling:touch;margin:0 -20px;padding:0 20px;scrollbar-width:none}
+.cl-gal::-webkit-scrollbar{display:none}
+.cl-foto{flex:0 0 86%;scroll-snap-align:center;border:0;padding:0;border-radius:16px;overflow:hidden;background:#eef2f6;aspect-ratio:4/3;cursor:zoom-in;position:relative}
+.cl-foto:only-child{flex-basis:100%}
+.cl-foto img{width:100%;height:100%;object-fit:cover;display:block}
+.cl-foto .z{position:absolute;right:10px;bottom:10px;width:34px;height:34px;border-radius:10px;background:rgba(19,40,70,.72);color:#fff;display:grid;place-items:center}.cl-foto .z .ic{width:17px;height:17px}
+.cl-seta{position:absolute;top:50%;transform:translateY(-50%);width:40px;height:40px;border-radius:50%;border:0;background:#fff;color:var(--az);box-shadow:0 4px 14px rgba(16,24,40,.18);display:none;place-items:center;cursor:pointer;z-index:2}
+.cl-seta.e{left:-6px}.cl-seta.d{right:-6px}.cl-seta .ic{width:20px;height:20px}
+.cl-pts{display:flex;justify-content:center;gap:6px;margin-top:12px}.cl-pts i{width:7px;height:7px;border-radius:99px;background:#d0d7e2;transition:all .2s}.cl-pts i.on{width:20px;background:var(--az)}
+.cl-tl{list-style:none;margin:0;padding:0;position:relative}
+.cl-tl li{display:grid;grid-template-columns:40px 1fr auto;gap:12px;align-items:center;padding:9px 0;position:relative}
+.cl-tl li:not(:last-child)::before{content:"";position:absolute;left:19px;top:44px;bottom:-12px;width:2px;background:#e3e8ef}
+.cl-tl li.ok:not(:last-child)::before{background:#86d39a}
+.cl-tb{width:40px;height:40px;border-radius:50%;display:grid;place-items:center;background:#f2f4f7;color:#98a2b3;position:relative;z-index:1}.cl-tb svg{width:19px;height:19px}
+.cl-tl li.ok .cl-tb{background:#2e7d32;color:#fff}
+.cl-tl li.agora .cl-tb{background:#c2410c;color:#fff;animation:clpulso 2s infinite}
+@keyframes clpulso{0%,100%{box-shadow:0 0 0 0 rgba(194,65,12,.35)}50%{box-shadow:0 0 0 8px rgba(194,65,12,0)}}
+.cl-tl b{font-size:15.5px;display:block}.cl-tl li.falta b{color:#667085;font-weight:600}
+.cl-agora,.cl-feito{display:inline-block;margin-top:3px;font-style:normal;font-size:12px;font-weight:700;border-radius:99px;padding:2px 9px}
+.cl-agora{background:#fff1e6;color:#c2410c}.cl-feito{background:#e6f4e7;color:#1f6a24}
+.cl-q{font-size:13px;color:var(--su);text-align:right}
+.cl-ent-in{display:flex;align-items:center;gap:16px}
+.cl-cal{width:66px;border-radius:14px;overflow:hidden;text-align:center;box-shadow:0 0 0 1px var(--li);flex:none;background:#fff}
+.cl-cal span{display:block;background:#c2410c;color:#fff;font:800 12px Manrope,sans-serif;text-transform:uppercase;letter-spacing:1px;padding:4px 0}
+.cl-cal b{display:block;font:800 30px/1 Manrope,sans-serif;padding:8px 0 10px;color:var(--fg)}
+.cl-ent-d{display:block;font-size:17px;margin-bottom:2px}.cl-ent-d::first-letter{text-transform:uppercase}
+.cl-end{display:flex;gap:10px;align-items:flex-start;margin-top:14px;padding:12px 14px;border-radius:14px;background:#f7f9fb;font-size:14px;color:#344054}.cl-end .ic{color:var(--az);margin-top:1px}
+.cl-cores{display:grid;grid-template-columns:repeat(auto-fill,minmax(150px,1fr));gap:10px}
+.cl-cor{display:flex;align-items:center;gap:11px;padding:10px;border-radius:14px;background:#f7f9fb}
+.cl-sw{width:42px;height:42px;border-radius:12px;background:var(--c);flex:none;box-shadow:inset 0 0 0 1px rgba(0,0,0,.08)}
+.cl-sw.mad{background:repeating-linear-gradient(100deg,rgba(0,0,0,.07) 0 2px,transparent 2px 7px),var(--c)}
+.cl-cor b{display:block;font-size:14px;line-height:1.25}.cl-cor span{font-size:12.5px;color:var(--su)}
+.cl-val{display:grid;grid-template-columns:1fr 1fr;gap:8px}.cl-val div:first-child{grid-column:1/-1;display:flex;align-items:baseline;justify-content:space-between}.cl-val div:first-child b{font-size:clamp(20px,6vw,26px)}
+.cl-val div{background:#f7f9fb;border-radius:14px;padding:11px 12px;min-width:0}.cl-val span{display:block;font-size:12.5px;color:var(--su)}
+.cl-val b{display:block;font:800 clamp(16px,4.6vw,19px) Manrope,sans-serif;color:var(--fg);white-space:nowrap}
+.cl-val .ok b{color:#1f6a24}.cl-val .falta b{color:#c2410c}
+.cl-bar-v{background:#eef2f6;margin-top:12px}.cl-bar-v i{box-shadow:none}
+.cl-orc-t{display:block;font-size:16px;margin-bottom:4px}.cl-orc-d{margin:0 0 12px;color:#344054;font-size:14.5px;line-height:1.55}
+.cl-total{display:flex;align-items:baseline;justify-content:space-between;gap:10px;padding:14px 16px;border-radius:14px;background:linear-gradient(135deg,#f0f6ff,#e9f1fb)}
+.cl-total span{font-weight:700;color:var(--su)}.cl-total b{font:800 clamp(24px,7vw,32px) Manrope,sans-serif;color:var(--az)}
+.cl-cond{list-style:none;margin:12px 0 0;padding:0;display:flex;flex-direction:column;gap:7px;font-size:14px}
+.cl-cond li{display:flex;gap:10px}.cl-cond span{flex:none;width:86px;color:var(--su);font-weight:600}
+.cl-pdf{width:100%;margin-top:14px}.cl-pdf .ic{width:18px;height:18px}
+.cl-ct{display:flex;flex-wrap:wrap;align-items:center;gap:14px}.cl-ct .cl-logo{box-shadow:0 0 0 1px var(--li)}
+.cl-ct-t{flex:1;min-width:180px}.cl-ct-t b{display:block;font:800 16px Manrope,sans-serif}.cl-ct-t span{font-size:14px;color:var(--su)}
+.bt.cl-zap{width:100%;height:52px;background:#16a34a;font-size:16px}.cl-zap .ic{width:22px;height:22px}
+.cl-fab{position:fixed;right:max(16px,env(safe-area-inset-right));bottom:max(16px,env(safe-area-inset-bottom));z-index:40;display:flex;align-items:center;gap:8px;
+  height:52px;padding:0 18px 0 14px;border-radius:99px;background:#16a34a;color:#fff;text-decoration:none;font-weight:700;font-size:14.5px;box-shadow:0 10px 28px rgba(22,163,74,.38);transition:transform .25s,opacity .25s}
+.cl-fab .ic{width:24px;height:24px}.cl-fab.esc{transform:translateY(90px);opacity:0;pointer-events:none}
+.cl-atual{text-align:center;font-size:12.5px;color:#98a2b3;margin:4px 0 0}
+.cl-lb{position:fixed;inset:0;z-index:130;background:rgba(8,13,22,.96);display:flex;align-items:center}
+.cl-lb[hidden]{display:none}
+.cl-lb-in{display:flex;width:100%;height:100%;overflow-x:auto;scroll-snap-type:x mandatory;scrollbar-width:none}.cl-lb-in::-webkit-scrollbar{display:none}
+.cl-lb-in div{flex:0 0 100%;scroll-snap-align:center;display:grid;place-items:center;padding:56px 10px}
+.cl-lb-in img{max-width:100%;max-height:100%;object-fit:contain;border-radius:8px}
+.cl-lb-x{position:absolute;top:max(14px,env(safe-area-inset-top));right:14px;z-index:2;width:44px;height:44px;border-radius:50%;border:0;background:rgba(255,255,255,.14);color:#fff;display:grid;place-items:center;cursor:pointer}
+.cl-lb-n{position:absolute;bottom:max(18px,env(safe-area-inset-bottom));left:0;right:0;text-align:center;color:#cbd5e1;font-size:13px;font-weight:600}
+.cl-erro{max-width:460px;margin:0 auto;padding:max(70px,12vh) 24px 40px;text-align:center;display:flex;flex-direction:column;align-items:center;gap:10px}
+.cl-erro .cl-logo{width:72px;height:72px;border-radius:22px;font-size:24px;background:#1f3a5f;color:#fff}
+.cl-erro-ic{width:56px;height:56px;border-radius:50%;display:grid;place-items:center;background:#fff4e5;color:#c2410c;margin-top:6px}.cl-erro-ic .ic{width:28px;height:28px}
+.cl-erro-e{font:800 16px Manrope,sans-serif;color:var(--az)}.cl-erro h1{font-size:24px;margin-top:6px}.cl-erro p{color:var(--su);margin:0 0 8px;line-height:1.55}
+.pe{flex-direction:column;gap:6px;padding:8px 16px max(34px,env(safe-area-inset-bottom))}
+.pe .pe-l{display:flex;align-items:center;gap:7px;text-decoration:none;color:var(--su)}
+.pe .pe-l svg{width:22px;height:22px}.pe .pe-l b{font:800 15px Manrope,sans-serif;color:#1f3a5f}.pe .pe-l b i{font-style:normal;color:#2e7d32}
+.pe small{font-size:11.5px;color:#98a2b3}
+/* o esqueleto enquanto abre */
+.sk{display:flex;flex-direction:column}
+.sk-hero{height:250px;background:linear-gradient(165deg,#1f3a5f,#132846)}
+.sk-c{max-width:720px;width:calc(100% - 28px);margin:14px auto 0;height:160px;border-radius:20px;background:linear-gradient(90deg,#e6ebf2 0%,#f4f6f9 40%,#e6ebf2 80%);background-size:200% 100%;animation:skm 1.3s infinite linear}
+.sk-c.a{margin-top:-36px;height:300px}
+@keyframes skm{from{background-position:200% 0}to{background-position:-200% 0}}
+/* o visor 3D: no celular, toque para mexer (a página continua rolando por cima dele até lá) */
+.v3{position:relative;height:clamp(320px,64vh,560px);border-radius:16px;overflow:hidden;background:linear-gradient(180deg,#f3f6fa,#dfe6ef);isolation:isolate}
+.v3 .g3-tools,.v3 .g3-fechar{display:none!important}
+.v3 canvas{touch-action:pan-y}
+.v3.ativo canvas{touch-action:none}
+.v3-capa{position:absolute;inset:0;z-index:3;display:flex;align-items:flex-end;justify-content:center;padding-bottom:66px!important;border:0;background:transparent;touch-action:pan-y;cursor:pointer;padding:0;-webkit-tap-highlight-color:transparent}
+.v3-capa span{display:inline-flex;align-items:center;gap:9px;background:rgba(19,40,70,.88);color:#fff;font:700 14.5px Inter,sans-serif;padding:12px 18px;border-radius:99px;box-shadow:0 8px 24px rgba(16,24,40,.25)}
+.v3-capa .ic{width:20px;height:20px}
+.v3.ativo .v3-capa{display:none}
+.v3-topo{position:absolute;top:10px;left:10px;right:10px;z-index:4;display:flex;gap:8px;align-items:flex-start;pointer-events:none}
+.v3-topo>*{pointer-events:auto}
+.v3-nome{display:none;max-width:70%;pointer-events:auto;background:#fff;color:var(--fg);border-radius:12px;padding:7px 11px;font-size:13px;font-weight:700;box-shadow:0 4px 14px rgba(16,24,40,.14)}
+.v3-nome.on{display:block}.v3-nome small{display:block;font-weight:600;color:var(--su);font-size:11.5px}
+.v3-solta{margin-left:auto;display:none;align-items:center;gap:6px;height:38px;padding:0 14px;border-radius:99px;border:0;background:#1f3a5f;color:#fff;font:700 13px Inter,sans-serif;box-shadow:0 4px 14px rgba(16,24,40,.25);cursor:pointer}
+.v3.ativo .v3-solta{display:inline-flex}
+.v3-dica{position:absolute;left:50%;top:56px;transform:translateX(-50%);z-index:4;background:rgba(19,40,70,.9);color:#fff;font-size:13px;font-weight:600;padding:8px 14px;border-radius:12px;white-space:nowrap;opacity:0;transition:opacity .3s;pointer-events:none}
+.v3-dica.on{opacity:1}
+.v3-bar{position:absolute;left:8px;right:8px;bottom:8px;z-index:4;display:flex;gap:6px;overflow-x:auto;scrollbar-width:none;padding:2px}
+.v3-bar::-webkit-scrollbar{display:none}
+.v3-b{flex:none;display:inline-flex;align-items:center;gap:6px;height:44px;padding:0 13px;border-radius:13px;border:0;background:rgba(255,255,255,.95);color:#1f3a5f;font:700 13px Inter,sans-serif;box-shadow:0 2px 10px rgba(16,24,40,.14);cursor:pointer;-webkit-tap-highlight-color:transparent}
+.v3-b .ic{width:18px;height:18px}.v3-b.on{background:#1f3a5f;color:#fff}.v3-b[hidden]{display:none}
+.v3.cheia{position:fixed;inset:0;z-index:120;height:100vh;height:100dvh;border-radius:0}
+body.v3-cheio .cl-fab{display:none}
+.v3:fullscreen{height:100vh;border-radius:0}
+@media (hover:hover) and (pointer:fine){.v3-capa{display:none}.v3 canvas{touch-action:none}}
+@media (min-width:760px){.cl-hero{padding-bottom:76px}.cl-ola{margin-top:36px}.cl-foto{flex-basis:70%}.cl-corpo .card{padding:24px}.cl-3d{padding:14px!important}.cl-seta{display:grid}}
+@media (min-width:980px){
+  .cl-topo{flex-direction:row;align-items:flex-end;gap:28px}.cl-topo>div:first-child{flex:1;min-width:0}.cl-agora-c{width:360px;flex:none}
+  .cl-corpo{max-width:1180px;display:grid;grid-template-columns:minmax(0,1.3fr) minmax(0,1fr);align-items:start}
+  .cl-col.a{position:sticky;top:16px}
+  .cl-corpo.uma{display:flex;max-width:760px}
+  .v3{height:min(72vh,640px)}
+  .sk-c{max-width:1180px}
+}
 .g3box{position:relative;height:min(70vh,560px);border-radius:14px;overflow:hidden;background:#e9eef5}
+.ach{display:flex;flex-direction:column;gap:8px}
+.ach-in{display:flex;flex-direction:row;align-items:center;gap:8px;border:1.5px solid #d0d5dd;border-radius:14px;padding:0 12px;background:#fff}.ach-in:focus-within{border-color:var(--az);box-shadow:0 0 0 3px #dbe7f5}
+.ach-in .ic{color:var(--su)}.ach-in input{border:0;padding:13px 0;font-size:16px;box-shadow:none;outline:0}
+.ach-r{display:flex;flex-direction:column;gap:6px}
+.ach-it{display:grid;grid-template-columns:48px 1fr auto;gap:10px;align-items:center;width:100%;padding:8px 10px;border:1.5px solid var(--li);border-radius:12px;background:#fff;font:inherit;text-align:left;cursor:pointer;color:var(--fg)}
+.ach-it .n,.pc .n{font:800 16px Manrope,sans-serif;color:#fff;background:var(--az);border-radius:10px;display:grid;place-items:center;height:40px}
+.ach-it b{font-size:14.5px;display:block}.ach-it small{color:var(--su);font-size:12.5px}
+.pc{cursor:pointer;border-radius:10px}.pc:active{background:#f2f5f9}
+.pc-top{display:flex;align-items:center;gap:14px}
+.pc-num{min-width:64px;height:64px;padding:0 10px;border-radius:16px;background:var(--az);color:#fff;display:grid;place-items:center;font:800 26px Manrope,sans-serif;flex:none}
+.pc-num small{display:block;font:700 10px Inter,sans-serif;opacity:.75;letter-spacing:.06em;text-transform:uppercase;margin-bottom:-4px}
+.pc-top h2{margin:0 0 2px!important}
+.pc-g{display:grid;grid-template-columns:1fr 1fr;gap:8px;margin-top:8px}.pc-g div{background:#f6f8fb;border-radius:12px;padding:9px 11px;min-width:0}
+.pc-g small{display:block;font-size:12px;color:var(--su)}.pc-g b{display:block;font-size:15px;overflow-wrap:anywhere}
+.sh-caixa.baixa{max-height:46vh}
+.sheet.baixa{pointer-events:none}.sheet.baixa .sh-fundo{display:none}.sheet.baixa .sh-caixa{pointer-events:auto;box-shadow:0 -10px 30px rgba(16,24,40,.18)}
+.sh-x{position:sticky;top:0;align-self:flex-end;margin:-6px -6px -34px 0;width:40px;height:40px;border-radius:50%;border:0;background:#f2f4f7;color:var(--su);display:grid;place-items:center;cursor:pointer;z-index:2;flex:none}.sh-x .ic{width:20px;height:20px}
+.v3-foco{display:none;align-items:center;gap:6px;height:38px;padding:0 14px;border-radius:99px;border:0;background:#fff;color:var(--az);font:700 13px Inter,sans-serif;box-shadow:0 4px 14px rgba(16,24,40,.18);cursor:pointer}
+.v3-foco.on{display:inline-flex}
+.v3-parte{display:none;margin-top:6px;height:34px;padding:0 12px;border-radius:10px;border:0;background:#1f3a5f;color:#fff;font:700 12.5px Inter,sans-serif;cursor:pointer;pointer-events:auto}
+.v3-nome.on .v3-parte{display:inline-flex;align-items:center}
+.ps-mini{display:flex;flex-direction:column;gap:10px;margin-top:6px}
+.ps-mini .ps{padding:10px}.ps-mini svg{max-height:200px}
+@media (min-width:980px){body:not(.cl) main{max-width:1180px}}
 .etapas{display:flex;flex-direction:column;gap:0}
 .et{display:grid;grid-template-columns:34px 1fr auto;gap:12px;align-items:center;padding:10px 0;border-bottom:1px solid var(--li)}
 .et:last-child{border-bottom:0}.et .b{width:30px;height:30px;border-radius:50%;display:grid;place-items:center;font-weight:800;font-size:14px;background:#eef2f7;color:var(--su)}
 .et.ok .b{background:var(--vd);color:#fff}.et.agora .b{background:var(--lj);color:#fff}.et.agora b{color:var(--lj)}
 .et .q{font-size:13px;color:var(--su)}
 .din{display:flex;gap:10px;flex-wrap:wrap;margin-top:12px}.din div{flex:1 1 140px;background:#f6f8fb;border-radius:12px;padding:10px 12px}.din b{display:block;font-size:18px;color:var(--az)}
-.ck{display:grid;grid-template-columns:1fr 1fr;gap:10px}.ck .bt{height:64px;font-size:17px}
-.ckh{margin-top:10px;display:flex;flex-direction:column;gap:6px;font-size:13.5px}
+.grande{width:100%;height:60px;font-size:17px;margin-top:10px}
+.mt-foto{width:100%;margin-top:8px;height:44px;font-size:14px}
+.dia{display:flex;gap:12px;align-items:center;margin-top:12px;padding:12px 14px;border-radius:14px;background:#f2f5f9}
+.dia i{width:14px;height:14px;border-radius:50%;background:#98a2b3;flex:none}.dia b{display:block;font-size:16px}.dia span{font-size:13px;color:var(--su)}
+.dia.on{background:#fff4e5}.dia.on i{background:var(--lj);animation:pulso 1.6s infinite}
+.dia.ok{background:#e3f2e4}.dia.ok i{background:var(--vd)}.dia.volta{background:#eef2ff}.dia.volta i{background:#4f46e5}
+@keyframes pulso{50%{box-shadow:0 0 0 7px rgba(194,65,12,.18)}}
+.mt-barra{position:relative;height:10px;border-radius:6px;background:#eef2f7;overflow:hidden;margin-top:10px;display:flex}
+.mt-barra i{display:block;height:100%;width:0;background:var(--vd);transition:width .3s}.mt-barra u{display:block;height:100%;width:0;background:#f59e0b;transition:width .3s}
+.mt-leg{display:flex;gap:12px;flex-wrap:wrap;margin:8px 0 10px;font-size:12.5px;color:var(--su)}
+.mt-leg .lg::before{content:"";display:inline-block;width:10px;height:10px;border-radius:3px;margin-right:5px;vertical-align:-1px;background:#d0d7e2}
+.mt-leg .montando::before{background:#f59e0b}.mt-leg .montado::before{background:var(--vd)}.mt-leg .sel::before{background:#fff;border:2px solid #2563eb}
+#mt-lista{display:flex;flex-direction:column;gap:8px}
+.mt-it{display:flex;align-items:center;gap:12px;width:100%;min-height:58px;padding:10px 14px;border:1.5px solid var(--li);border-radius:14px;background:#fff;font:inherit;text-align:left;cursor:pointer;color:var(--fg)}
+.mt-it .cx{width:30px;height:30px;border-radius:9px;border:2px solid #b8c2cf;flex:none;display:grid;place-items:center}
+.mt-it .tx{flex:1;display:flex;flex-direction:column;min-width:0}.mt-it b{font-size:15px}.mt-it small{color:var(--su);font-size:12.5px}.mt-it.pend small{color:var(--lj)}
+.mt-it .pl{font-size:12px;font-weight:700;border-radius:999px;padding:3px 10px;background:#eef2f7;color:var(--su);flex:none}
+.mt-it.montando{border-color:#f59e0b;background:#fffaf0}.mt-it.montando .cx{border-color:#f59e0b;background:#fde7c2}.mt-it.montando .pl{background:#fde7c2;color:#92400e}
+.mt-it.montado{border-color:var(--vd);background:#f1f8f1}.mt-it.montado .cx{background:var(--vd);border-color:var(--vd)}.mt-it.montado .pl{background:#d7ecd8;color:#14501a}
+.mt-it.montado .cx::after{content:"";width:12px;height:7px;border-left:3px solid #fff;border-bottom:3px solid #fff;transform:rotate(-45deg) translate(1px,-1px)}
+.mt-it.sel{box-shadow:0 0 0 3px #2563eb}
+.sheet{position:fixed;inset:0;z-index:80;display:flex;align-items:flex-end;justify-content:center}.sheet[hidden]{display:none}
+.sh-fundo{position:absolute;inset:0;background:rgba(15,23,42,.45)}
+.sh-caixa{position:relative;width:100%;max-width:560px;max-height:88vh;overflow:auto;background:#fff;border-radius:20px 20px 0 0;padding:18px max(18px,env(safe-area-inset-left)) max(20px,env(safe-area-inset-bottom));display:flex;flex-direction:column;gap:8px;animation:sobe .2s ease-out}
+@keyframes sobe{from{transform:translateY(40px);opacity:.4}}
+.sh-caixa h2{font-size:20px;color:var(--az);margin:0 0 4px}
+.est{align-self:flex-start;font-size:13px;font-weight:700;border-radius:999px;padding:4px 12px;background:#eef2f7;color:var(--su)}.est.montando{background:#fde7c2;color:#92400e}.est.montado{background:#d7ecd8;color:#14501a}
+.op-g{display:flex;flex-direction:column;align-items:flex-start;gap:2px;width:100%;padding:14px 16px;border:1.5px solid var(--li);border-radius:14px;background:#fff;font:inherit;text-align:left;cursor:pointer;color:var(--fg)}
+.op-g b{font-size:16px}.op-g span{font-size:13px;color:var(--su)}.op-g.rec{border-color:var(--vd)}.op-g.on{border-color:#4f46e5;background:#eef2ff}
+.lb{font-size:13.5px;font-weight:600;color:var(--su);margin-top:6px}
+.chips{display:flex;flex-wrap:wrap;gap:8px;margin:4px 0 6px}.chip{border:1.5px solid var(--li);background:#fff;border-radius:999px;padding:8px 14px;font:inherit;font-size:14px;cursor:pointer;color:var(--fg)}.chip.on{border-color:var(--lj);background:#fff4e5;color:#9a3412;font-weight:700}
+#f-volta{display:flex;flex-direction:column;gap:8px}
 .pecas input{margin-bottom:10px}
 .pc{display:grid;grid-template-columns:64px 1fr;gap:10px;padding:9px 0;border-bottom:1px solid var(--li);font-size:14px}
 .pc .n{font:800 15px Manrope,sans-serif;color:var(--az);background:#eef2f7;border-radius:10px;display:grid;place-items:center;height:40px}
@@ -88,9 +284,9 @@ label{display:flex;flex-direction:column;gap:5px;font-size:13.5px;font-weight:60
 .g3-vazio.g2 { position: static; transform: none; margin: 30px auto; }</style></head>
 <body>
 <div class="top"><div class="in"><span class="ini" id="ini">R</span><div><div class="emp" id="emp">Carregando...</div><div class="ct" id="ct"></div></div></div></div>
-<main id="m"><div class="carregando">Abrindo o projeto...</div></main>
+<main id="m"><div class="sk" aria-label="Abrindo o projeto"><div class="sk-hero"></div><div class="sk-c a"></div><div class="sk-c"></div><div class="sk-c"></div></div></main>
 
-<div class="pe"><svg viewBox="0 0 64 64" aria-hidden="true"><rect width="64" height="64" rx="14" fill="#1f3a5f"/><path d="M20 48V16h13.5c7 0 11.5 4 11.5 10 0 4.4-2.4 7.6-6.3 9L46 48h-8.2l-6.5-12H27.6v12z M27.6 30h5.6c2.8 0 4.5-1.5 4.5-3.9 0-2.4-1.7-3.9-4.5-3.9h-5.6z" fill="#fff"/><circle cx="46" cy="46" r="5" fill="#4ade80"/></svg><span>Feito com <a href="https://www.routerflow.com.br" target="_blank" rel="noopener">RouterFlow</a></span></div>
+<div class="pe"><a class="pe-l" href="https://www.routerflow.com.br" target="_blank" rel="noopener"><span>Feito com</span><img src="../img/logo.png" alt="" width="22" height="22"><b>Router<i>Flow</i></b></a><small>Software para marcenarias com router CNC</small></div>
 
 <script src="three.min.js"></script><script src="ger3d.js"></script>
 <script>
@@ -111,64 +307,605 @@ let D = null;
 function topo(d) {
   const e = d.empresa || {}, nome = e.nome || "Marcenaria";
   $("#emp").textContent = nome; $("#ct").textContent = [e.contato, e.cidade].filter(Boolean).join(" · ");
-  $("#ini").textContent = nome.split(/\s+/).filter(Boolean).slice(0, 2).map((x) => x[0]).join("").toUpperCase() || "R";
+  const ini = $("#ini");
+  if (e.logo && /^data:image\//.test(e.logo)) { ini.innerHTML = `<img src="${esc(e.logo)}" alt="">`; ini.classList.add("tem-logo"); }
+  else ini.textContent = iniciais(nome);
   document.title = (d.ambiente || d.projeto || "Projeto") + " · " + nome;
 }
-function caixa3d(d) {
-  if (!d.cena3d) return "";
-  return `<section class="card"><h2>O projeto em 3D</h2><p class="mut" style="margin:-4px 0 10px">Arraste para girar, use dois dedos para aproximar. Toque numa peça para ver o nome.</p><div class="g3box" id="g3"></div></section>`;
-}
-function liga3d(d) {
-  const b = $("#g3"); if (!b || !d.cena3d || !window.ger3d) return;
-  if (!ger3d.mount(b)) { b.innerHTML = '<p class="mut" style="padding:20px">Este celular não mostra o 3D.</p>'; return; }
-  ger3d.show(d.cena3d, "montado");
-}
+const iniciais = (n) => String(n || "").split(/\s+/).filter(Boolean).slice(0, 2).map((x) => x[0]).join("").toUpperCase() || "R";
+// ---------------------------------------------------------------- o cliente (5.0): a página do projeto dele
+// Só aparece o que a marcenaria ligou na janela do link: etapas, entrega, 3D, fotos, cores, valores, orçamento e contato.
+const IC = {
+  aprovado: '<path d="M9 12l2 2 4-4"/><path d="M7 3h10a2 2 0 012 2v14a2 2 0 01-2 2H7a2 2 0 01-2-2V5a2 2 0 012-2z"/>',
+  cortando: '<circle cx="12" cy="12" r="3"/><path d="M12 2v4M12 18v4M2 12h4M18 12h4M5 5l2.5 2.5M16.5 16.5L19 19M5 19l2.5-2.5M16.5 7.5L19 5"/>',
+  montando: '<path d="M14 6l4 4M3 21l9-9M12.5 4.5l7 7-2 2-7-7z"/>',
+  entrega: '<path d="M3 7h11v9H3zM14 10h4l3 3v3h-7z"/><circle cx="7" cy="18" r="1.8"/><circle cx="17" cy="18" r="1.8"/>',
+  fotos: '<rect x="3" y="5" width="18" height="14" rx="3"/><circle cx="9" cy="10" r="1.8"/><path d="M21 16l-5-5-8 8"/>',
+  cubo: '<path d="M12 2l9 5v10l-9 5-9-5V7z"/><path d="M3 7l9 5 9-5M12 12v10"/>',
+  cores: '<circle cx="12" cy="12" r="9"/><circle cx="8" cy="10" r="1.5"/><circle cx="12" cy="7.5" r="1.5"/><circle cx="16" cy="10" r="1.5"/><path d="M12 21a3 3 0 010-6h2"/>',
+  dinheiro: '<rect x="2.5" y="6" width="19" height="12" rx="2.5"/><circle cx="12" cy="12" r="2.6"/><path d="M6 9.5v5M18 9.5v5"/>',
+  doc: '<path d="M14 3H7a2 2 0 00-2 2v14a2 2 0 002 2h10a2 2 0 002-2V8z"/><path d="M14 3v5h5M9 13h6M9 17h6"/>',
+  zap: '<path d="M20.5 3.5A11 11 0 003.7 17.2L2.5 21.5l4.4-1.2A11 11 0 1020.5 3.5z"/><path d="M8.5 7.8c.3 2.3 2.4 5.6 5.6 6.8l1.4-1.3 2 1-.4 1.6c-3.6.6-9-3.6-9.4-8.2l1.5-.6 1 2z"/>',
+  aspas: '<path d="M7 7h4v4c0 3-1.5 5-4 6M14 7h4v4c0 3-1.5 5-4 6"/>',
+  baixar: '<path d="M12 4v11M7 10l5 5 5-5M5 20h14"/>',
+  fechar: '<path d="M6 6l12 12M18 6L6 18"/>',
+  mao: '<path d="M8 13V5.5a1.5 1.5 0 013 0V12M11 11V4.5a1.5 1.5 0 013 0V12M14 11.5V6a1.5 1.5 0 013 0v7c0 4-2.5 7-6.5 7-2.6 0-4.4-1.5-5.6-3.6L3.6 13a1.5 1.5 0 012.6-1.4L8 14"/>',
+  girar: '<path d="M20 12a8 8 0 11-2.3-5.7"/><path d="M20 4v5h-5"/>',
+  frente: '<rect x="4" y="5" width="16" height="14" rx="2"/><path d="M12 5v14M4 12h16"/>',
+  cima: '<path d="M12 3l9 5-9 5-9-5z"/><path d="M3 13l9 5 9-5"/>',
+  portas: '<path d="M4 3h9v18H4z"/><path d="M13 5l6-2v18l-6-2"/><circle cx="10.5" cy="12" r=".8"/>',
+  centro: '<circle cx="12" cy="12" r="3"/><path d="M12 2v4M12 18v4M2 12h4M18 12h4"/>',
+  cheia: '<path d="M4 9V4h5M20 9V4h-5M4 15v5h5M20 15v5h-5"/>',
+  sair: '<path d="M9 4H4v5M15 4h5v5M9 20H4v-5M15 20h5v-5"/><path d="M9 9l-5-5M15 9l5-5M9 15l-5 5M15 15l5 5"/>',
+  local: '<path d="M12 21s-7-6.2-7-11a7 7 0 0114 0c0 4.8-7 11-7 11z"/><circle cx="12" cy="10" r="2.5"/>',
+  relogio: '<circle cx="12" cy="12" r="9"/><path d="M12 7v5l3 2"/>',
+  seta_e: '<path d="M15 5l-7 7 7 7"/>',
+  seta_d: '<path d="M9 5l7 7-7 7"/>',
+  lupa: '<circle cx="11" cy="11" r="6"/><path d="M20 20l-4.5-4.5M11 8v6M8 11h6"/>',
+  alerta: '<path d="M12 3l10 18H2z"/><path d="M12 10v5M12 18v.5"/>',
+};
+const ico = (k, cls) => `<svg class="ic ${cls || ""}" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">${IC[k] || ""}</svg>`;
+const MESES = ["jan", "fev", "mar", "abr", "mai", "jun", "jul", "ago", "set", "out", "nov", "dez"];
+const SEMANA = ["domingo", "segunda-feira", "terça-feira", "quarta-feira", "quinta-feira", "sexta-feira", "sábado"];
+const MESES_L = ["janeiro", "fevereiro", "março", "abril", "maio", "junho", "julho", "agosto", "setembro", "outubro", "novembro", "dezembro"];
+const dataLonga = (iso) => { const t = new Date(iso + "T12:00:00"); return isNaN(t) ? "" : `${SEMANA[t.getDay()]}, ${t.getDate()} de ${MESES_L[t.getMonth()]}`; };
+const titCard = (k, t, extra) => `<div class="cl-h"><span class="cl-hi">${ico(k)}</span><h2>${t}</h2>${extra || ""}</div>`;
 
 function telaCliente(d) {
-  const a = d.andamento || {}, ets = a.etapas || [];
-  const ent = d.entrega ? `<div><span class="mut">Entrega marcada</span><b>${dm(d.entrega.data)}${d.entrega.hora ? ", " + esc(d.entrega.hora) : ""}</b></div>` : "";
-  const din = (a.pago !== null && a.pago !== undefined) ? `<div><span class="mut">Já pago</span><b>${brl(a.pago)}</b></div><div><span class="mut">Falta</span><b>${brl(a.falta)}</b></div>` : "";
-  return `<section class="card"><h1 style="font-size:22px;color:var(--az)">${esc(a.titulo || d.ambiente || d.projeto)}</h1><p class="mut">${esc(d.projeto || "")}</p>
-    <div class="etapas" style="margin-top:10px">${ets.map((x, i) => `<div class="et ${x.estado}"><span class="b">${x.estado === "ok" ? "✓" : i + 1}</span><div><b>${esc(x.nome)}</b>${x.estado === "agora" ? '<div class="q">É aqui agora</div>' : ""}</div><span class="q">${esc(x.quando || "")}</span></div>`).join("")}</div>
-    ${ent || din ? `<div class="din">${ent}${din}</div>` : ""}</section>${caixa3d(d)}
-    <section class="card"><p class="mut" style="margin:0">Dúvidas? Fale com a ${esc((d.empresa || {}).nome || "marcenaria")}${(d.empresa || {}).contato ? " pelo " + esc(d.empresa.contato) : ""}. Atualizado em ${esc((d.gerado || "").replace("T", " às "))}.</p></section>`;
+  const e = d.empresa || {}, emp = e.nome || "Marcenaria", a = d.andamento || {}, ets = a.etapas || [];
+  const nome1 = String(d.cliente || "").trim().split(/\s+/)[0] || "";
+  const feitas = ets.reduce((s, x) => s + (x.estado === "ok" ? 1 : x.estado === "agora" ? 0.5 : 0), 0);
+  const pct = ets.length ? Math.round(100 * feitas / ets.length) : 0;
+  const agora = ets.findIndex((x) => x.estado === "agora");
+  const prox = ets.find((x, i) => i > agora && x.estado !== "ok");
+  const logo = e.logo && /^data:image\//.test(e.logo) ? `<img src="${esc(e.logo)}" alt="">` : esc(iniciais(emp));
+  const ICE = { aprovado: "aprovado", cortando: "cortando", montando: "montando", entrega: "entrega" };
+  const ent = d.entrega && d.entrega.data ? d.entrega : null;
+  const entCurta = ent ? (() => { const t = new Date(ent.data + "T12:00:00"); return isNaN(t) ? "" : `${SEMANA[t.getDay()].replace("-feira", "")}, ${t.getDate()} de ${MESES_L[t.getMonth()]}`; })() : "";
+  // a etapa de agora em destaque, com o próximo passo e a previsão da entrega
+  let cAgora = "";
+  if (ets.length) {
+    const tudo = pct >= 100 || (ent && ent.entregue);
+    const atual = agora >= 0 ? ets[agora] : null;
+    cAgora = `<div class="cl-agora-c"><div class="cl-ag-l"><span class="cl-ag-i ${tudo ? "ok" : ""}">${tudo ? '<svg class="ic" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12l5 5 9-10"/></svg>' : ico(ICE[(atual || {}).k] || "cortando")}</span>
+      <div><small>${tudo ? "Pronto" : "Agora"}</small><b>${esc(tudo ? (ent && ent.entregue ? "Projeto entregue" : "Tudo pronto") : (atual ? atual.nome : "Em andamento"))}</b></div></div>
+      ${tudo ? "" : `<div class="cl-ag-g"><div><small>Depois</small><b>${esc(prox ? prox.nome : "A entrega")}</b></div><div><small>${ent ? "Entrega prevista" : "Etapa"}</small><b>${ent ? esc(entCurta) : `${agora + 1} de ${ets.length}`}</b></div></div>`}</div>`;
+  }
+  const hero = `<header class="cl-hero"><div class="cl-in">
+      <div class="cl-emp"><span class="cl-logo ${e.logo ? "tem-logo" : ""}">${logo}</span><div><b>${esc(emp)}</b>${e.cidade ? `<span>${esc(e.cidade)}</span>` : ""}</div></div>
+      <div class="cl-topo"><div>
+        <p class="cl-ola">${nome1 ? `Olá, ${esc(nome1)}!` : "Olá!"} Este é o seu projeto.</p>
+        <h1>${esc(a.titulo || d.ambiente || d.projeto || "Seu projeto")}</h1>
+        ${d.ambiente ? `<p class="cl-sub">${esc(d.ambiente)}${d.cliente ? " · " + esc(d.cliente) : ""}</p>` : ""}
+        ${ets.length ? `<div class="cl-prog"><div class="cl-bar"><i style="width:${pct}%"></i></div><span>${agora >= 0 ? `Etapa ${agora + 1} de ${ets.length}` : pct >= 100 ? "Tudo pronto" : `${ets.length} etapas`}<b>${pct}%</b></span></div>` : ""}
+      </div>${cAgora}</div>
+    </div></header>`;
+  const recado = d.recado ? `<section class="card cl-recado"><span class="q" aria-hidden="true">&ldquo;</span><p>${esc(d.recado).replace(/\n/g, "<br>")}</p><span class="cl-ass"><span class="cl-logo sm ${e.logo ? "tem-logo" : ""}">${logo}</span>${esc(emp)}</span></section>` : "";
+  const fotos = (d.fotos || []).filter((f) => /^data:image\//.test(f));
+  const galeria = fotos.length ? `<section class="card cl-fotos">${titCard("fotos", "Como vai ficar", `<span class="cl-cont" id="cl-cont">1 de ${fotos.length}</span>`)}
+      <div class="cl-gal-w">${fotos.length > 1 ? `<button class="cl-seta e" id="cl-se" aria-label="Foto anterior">${ico("seta_e")}</button><button class="cl-seta d" id="cl-sd" aria-label="Próxima foto">${ico("seta_d")}</button>` : ""}
+      <div class="cl-gal" id="cl-gal">${fotos.map((f, i) => `<button class="cl-foto" data-f="${i}" aria-label="Ver a foto ${i + 1} em tela cheia"><img src="${f}" alt="" loading="${i ? "lazy" : "eager"}"><span class="z">${ico("lupa")}</span></button>`).join("")}</div></div>
+      ${fotos.length > 1 ? `<div class="cl-pts" id="cl-pts">${fotos.map((_, i) => `<i class="${i ? "" : "on"}"></i>`).join("")}</div>` : ""}
+      <p class="mut cl-nota">Imagens do projeto em 3D. As cores reais da chapa podem variar um pouco.</p></section>` : "";
+  const etapas = ets.length ? `<section class="card">${titCard("cortando", "Onde está o seu projeto")}
+      <ol class="cl-tl">${ets.map((x) => `<li class="${x.estado}"><span class="cl-tb">${x.estado === "ok" ? '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12l5 5 9-10"/></svg>' : ico(ICE[x.k] || "cortando")}</span>
+        <div><b>${esc(x.nome)}</b>${x.estado === "agora" ? '<em class="cl-agora">É aqui agora</em>' : x.estado === "ok" ? '<em class="cl-feito">Feito</em>' : ""}</div><span class="cl-q">${esc(x.quando || "")}</span></li>`).join("")}</ol></section>` : "";
+  let entrega = "";
+  if (ent) {
+    const t = new Date(ent.data + "T12:00:00");
+    entrega = `<section class="card cl-ent">${titCard("entrega", ent.entregue ? "Entregue" : "A entrega")}<div class="cl-ent-in"><div class="cl-cal"><span>${MESES[t.getMonth()] || ""}</span><b>${t.getDate() || ""}</b></div>
+      <div><b class="cl-ent-d">${esc(dataLonga(ent.data))}</b><span class="mut">${ent.hora ? "Período: " + esc(ent.hora) : ent.entregue ? "Projeto entregue. Aproveite!" : "Horário a combinar"}</span></div></div>
+      ${ent.endereco ? `<div class="cl-end">${ico("local")}<span>${esc(ent.endereco)}</span></div>` : ""}</section>`;
+  }
+  const tres = d.cena3d ? `<section class="card cl-3d">${titCard("cubo", "O seu projeto em 3D")}<div class="v3" id="g3"></div></section>` : "";
+  const cores = (d.cores || []).length ? `<section class="card">${titCard("cores", "Cores e materiais")}<div class="cl-cores">${d.cores.map((c) => `<div class="cl-cor"><span class="cl-sw ${/madeir/i.test(c.tipo || "") ? "mad" : ""}" style="--c:${/^#[0-9a-f]{3,8}$/i.test(c.cor || "") ? c.cor : "#e5e7eb"}"></span><div><b>${esc(c.nome)}</b><span>${esc(c.onde || "")}</span></div></div>`).join("")}</div></section>` : "";
+  const v = d.valores;
+  const valores = v ? `<section class="card">${titCard("dinheiro", "Pagamento")}<div class="cl-val"><div><span>Total</span><b>${brl(v.total)}</b></div><div class="ok"><span>Já pago</span><b>${brl(v.pago)}</b></div><div class="falta"><span>Falta</span><b>${brl(v.falta)}</b></div></div>
+      <div class="cl-bar cl-bar-v"><i style="width:${v.total ? Math.round(100 * v.pago / v.total) : 0}%"></i></div></section>` : "";
+  const o = d.orcamento;
+  const orc = o ? `<section class="card cl-orc">${titCard("doc", "Orçamento", o.numero ? `<span class="cl-cont">nº ${esc(o.numero)}</span>` : "")}
+      ${o.titulo ? `<b class="cl-orc-t">${esc(o.titulo)}</b>` : ""}${o.descricao ? `<p class="cl-orc-d">${esc(o.descricao).replace(/\n/g, "<br>")}</p>` : ""}
+      <div class="cl-total"><span>Total</span><b>${brl(o.valor)}</b></div>
+      <ul class="cl-cond">${[o.prazo && ["Prazo", o.prazo], o.pagamento && ["Pagamento", o.pagamento], o.validade && ["Validade", `${o.validade} dias${o.criado ? " a partir de " + dm(o.criado) : ""}`]].filter(Boolean).map(([k, t]) => `<li><span>${k}</span>${esc(t)}</li>`).join("")}</ul>
+      ${o.pdf ? `<button class="bt sec cl-pdf" id="cl-pdf">${ico("baixar")}Baixar o orçamento em PDF</button>` : ""}</section>` : "";
+  const msgZap = `Oi! Aqui é ${nome1 || "o cliente"}, sobre o projeto ${d.ambiente || d.projeto || ""}.`;
+  const zap = e.whats ? `https://wa.me/${encodeURIComponent(e.whats)}?text=${encodeURIComponent(msgZap)}` : "";
+  const contato = (zap || e.contato) ? `<section class="card cl-ct"><span class="cl-logo ${e.logo ? "tem-logo" : ""}">${logo}</span><div class="cl-ct-t"><b>Ficou alguma dúvida?</b><span>Fale com a ${esc(emp)}${e.contato ? " pelo " + esc(e.contato) : ""}.</span></div>
+      ${zap ? `<a class="bt vd cl-zap" href="${zap}" target="_blank" rel="noopener">${ico("zap")}Falar pelo WhatsApp</a>` : ""}</section>` : "";
+  const fab = zap ? `<a class="cl-fab" href="${zap}" target="_blank" rel="noopener" aria-label="Falar pelo WhatsApp">${ico("zap")}<span>Falar com a marcenaria</span></a>` : "";
+  const quando = String(d.gerado || "").replace("T", " às ");
+  const nada = !recado && !galeria && !etapas && !entrega && !tres && !cores && !valores && !orc;
+  const atual = quando ? `<p class="cl-atual">Atualizado em ${esc(dm(quando.slice(0, 10)))}${quando.length > 10 ? " às " + esc(quando.slice(-5)) : ""}</p>` : "";
+  // no celular uma coluna (o 3D logo depois do topo); no computador o 3D e as fotos à esquerda, o resto à direita
+  const colA = tres + galeria, colB = recado + etapas + entrega + cores + valores + orc + (nada ? `<section class="card"><p class="mut" style="margin:0">A ${esc(emp)} vai colocar as novidades do seu projeto aqui.</p></section>` : "") + contato + atual;
+  return hero + `<div class="cl-corpo${colA ? "" : " uma"}">${colA ? `<div class="cl-col a">${colA}</div>` : ""}<div class="cl-col b">${colB}</div></div>${fab}
+    <div class="cl-lb" id="cl-lb" hidden><button class="cl-lb-x" id="cl-lb-x" aria-label="Fechar">${ico("fechar")}</button><div class="cl-lb-in" id="cl-lb-in">${fotos.map((f) => `<div><img src="${f}" alt=""></div>`).join("")}</div><span class="cl-lb-n" id="cl-lb-n"></span></div>`;
+}
+function ligaCliente(d) {
+  const gal = $("#cl-gal"), fotos = (d.fotos || []).filter((f) => /^data:image\//.test(f));
+  if (gal) {
+    const pts = [...document.querySelectorAll("#cl-pts i")], cont = $("#cl-cont");
+    const passo = () => { const f = gal.querySelector(".cl-foto"); return f ? f.getBoundingClientRect().width + 10 : gal.clientWidth; };
+    const idx = () => Math.min(fotos.length - 1, Math.max(0, Math.round(gal.scrollLeft / Math.max(1, passo()))));
+    gal.addEventListener("scroll", () => { const i = idx(); pts.forEach((p, k) => p.classList.toggle("on", k === i)); if (cont) cont.textContent = `${i + 1} de ${fotos.length}`; }, { passive: true });
+    const vai = (k) => gal.scrollTo({ left: Math.max(0, Math.min(fotos.length - 1, idx() + k)) * passo(), behavior: "smooth" });
+    if ($("#cl-se")) { $("#cl-se").addEventListener("click", () => vai(-1)); $("#cl-sd").addEventListener("click", () => vai(1)); }
+    const lb = $("#cl-lb"), inn = $("#cl-lb-in"), n = $("#cl-lb-n");
+    const conta = () => { n.textContent = `${Math.round(inn.scrollLeft / Math.max(1, inn.clientWidth)) + 1} de ${fotos.length}`; };
+    gal.querySelectorAll("[data-f]").forEach((b) => b.addEventListener("click", () => { lb.hidden = false; document.body.style.overflow = "hidden"; inn.scrollLeft = inn.clientWidth * +b.dataset.f; conta(); }));
+    inn.addEventListener("scroll", conta, { passive: true });
+    const fecha = () => { lb.hidden = true; document.body.style.overflow = ""; };
+    $("#cl-lb-x").addEventListener("click", fecha);
+    document.addEventListener("keydown", (ev) => { if (lb.hidden) return; if (ev.key === "Escape") fecha(); if (ev.key === "ArrowRight") inn.scrollBy({ left: inn.clientWidth, behavior: "smooth" }); if (ev.key === "ArrowLeft") inn.scrollBy({ left: -inn.clientWidth, behavior: "smooth" }); });
+  }
+  const pdf = $("#cl-pdf");
+  if (pdf && d.orcamento && d.orcamento.pdf) pdf.addEventListener("click", () => {
+    try {
+      const bin = atob(d.orcamento.pdf), u8 = new Uint8Array(bin.length); for (let i = 0; i < bin.length; i++) u8[i] = bin.charCodeAt(i);
+      const url = URL.createObjectURL(new Blob([u8], { type: "application/pdf" }));
+      const a = document.createElement("a"); a.href = url; a.download = `Orçamento ${d.orcamento.numero || ""} ${d.empresa && d.empresa.nome ? "- " + d.empresa.nome : ""}.pdf`.replace(/\s+/g, " ").trim();
+      document.body.appendChild(a); a.click(); a.remove(); setTimeout(() => URL.revokeObjectURL(url), 60000);
+    } catch (e) { aviso("Não deu para abrir o PDF neste celular.", true); }
+  });
+  const fab = $(".cl-fab"), ct = $(".cl-ct");
+  if (fab && ct && "IntersectionObserver" in window) new IntersectionObserver((v) => fab.classList.toggle("esc", v[0].isIntersecting || v[0].boundingClientRect.top < 0), { threshold: [0, 0.2] }).observe(ct);
+}
+function telaErro(r) {
+  const emp = r.empresa || "";
+  document.body.classList.add("cl");
+  const t = r.motivo === "desligado" ? "Este link foi desligado" : r.motivo === "vencido" ? "Este link venceu" : r.rede ? "Sem internet agora" : "Não deu para abrir";
+  const p = r.motivo === "desligado" || r.motivo === "vencido" ? `Peça um link novo para ${emp ? "a " + esc(emp) : "a marcenaria"}: o seu projeto continua guardado lá.` : esc(r.erro || "Tente de novo em alguns minutos.");
+  return `<div class="cl-erro"><span class="cl-logo">${esc(iniciais(emp || "RouterFlow"))}</span>${emp ? `<b class="cl-erro-e">${esc(emp)}</b>` : ""}<span class="cl-erro-ic">${ico(r.rede ? "relogio" : "alerta")}</span><h1>${t}</h1><p>${p}</p>${r.rede ? '<button class="bt" onclick="location.reload()">Tentar de novo</button>' : ""}</div>`;
 }
 
+// ---------------------------------------------------------------- o montador (5.0)
+// O dia na obra: Começar a montagem e Terminar por hoje (Terminei a obra, ou Volto outro dia com o motivo e a data, que
+// entra na agenda da marcenaria). Cada módulo passa por falta, montando e montado: toca na lista ou direto no 3D. Sem
+// internet, tudo fica guardado no celular e vai quando a rede voltar. Todos com o mesmo link veem o mesmo.
+const MOTIVOS = ["Falta peça", "Falta ferragem", "Acabou o tempo", "O cliente pediu", "Peça com defeito", "Outro"];
+const EST_TXT = { falta: "Falta", montando: "Montando", montado: "Montado" };
+let MT = {}, DIA = null, SEL = null, ITENS = [], FOCO = { peca: null, mod: null };
+const nrm = (t) => String(t || "").normalize("NFD").replace(/[\u0300-\u036f]/g, "").replace(/^M[0-9]+\s+/i, "").toLowerCase().replace(/\s+/g, " ").trim();
+const modIdx = (nomeMod) => { const k = nrm(nomeMod); return ITENS.findIndex((m) => nrm(m) === k); };
+// a peça da lista (etiqueta) e a peça do 3D: pelo módulo e pelo nome; cópias iguais na ordem em que aparecem
+function meshDePeca(pc) {
+  if (!window.ger3d || !ger3d.pecas || !pc) return null;
+  const mi = D.modulos3d ? modIdx(pc.modulo) : -1, nome = nrm(pc.nome);
+  const iguais3d = ger3d.pecas.filter((p) => p.s && nrm(p.s.nome) === nome && (mi < 0 || p.mod === mi));
+  if (!iguais3d.length) return null;
+  const iguaisL = (D.pecas || []).filter((q) => nrm(q.nome) === nome && (mi < 0 || modIdx(q.modulo) === mi));
+  return iguais3d[Math.max(0, iguaisL.indexOf(pc)) % iguais3d.length];
+}
+function pecaDeMesh(p) {
+  if (!p || !p.s) return null;
+  const nome = nrm(p.s.nome), mod = p.mod;
+  const iguais3d = ger3d.pecas.filter((q) => q.s && nrm(q.s.nome) === nome && q.mod === mod);
+  const iguaisL = (D.pecas || []).filter((q) => nrm(q.nome) === nome && (!D.modulos3d || modIdx(q.modulo) === mod));
+  return iguaisL[Math.max(0, iguais3d.indexOf(p)) % Math.max(1, iguaisL.length)] || null;
+}
+function enquadraPeca(p) {
+  if (!p || !window.THREE) return;
+  ger3d.grupo.updateMatrixWorld(true);
+  const b = new THREE.Box3().setFromObject(p.mesh), c = b.getCenter(new THREE.Vector3()), r = Math.max(120, b.getSize(new THREE.Vector3()).length() / 2);
+  const de = ger3d.alvo.slice(), dd = ger3d.dist, t0 = performance.now(), para = [c.x, c.y, c.z], nd = r * 4.6;
+  ger3d._anim = (agora) => { const u = Math.min(1, (agora - t0) / 420), k = u * u * (3 - 2 * u); ger3d.alvo = de.map((x, i) => x + (para[i] - x) * k); ger3d.dist = dd + (nd - dd) * k; return u < 1; };
+  ger3d._loop();
+}
+function focoLimpa() { FOCO = { peca: null, mod: null }; pinta3d(); const f = $("#v3-foco"); if (f) f.classList.remove("on"); }
+function focoMostra(txt) { const f = $("#v3-foco"); if (f) { f.innerHTML = `${ico("fechar")}${esc(txt)}`; f.classList.add("on"); } }
+const mtItens = (d) => (d.modulos && d.modulos.length) ? d.modulos : (d.caderno || []).map((f) => f.titulo).filter(Boolean);
+const filaM = () => { try { return JSON.parse(ls("rf.mont.f." + T) || "[]"); } catch (e) { return []; } };
+const hm = (iso) => { const t = new Date(iso); return isNaN(t) ? "" : t.toLocaleTimeString("pt-BR", { hour: "2-digit", minute: "2-digit" }); };
+const dhm = (iso) => { const t = new Date(iso); return isNaN(t) ? "" : t.toLocaleString("pt-BR", { day: "2-digit", month: "2-digit", hour: "2-digit", minute: "2-digit" }); };
+const hojeIso = (n) => { const t = new Date(); t.setDate(t.getDate() + (n || 0)); return t.toISOString().slice(0, 10); };
+const quemSou = () => { const q = ($("#quem") && $("#quem").value.trim()) || ls("rf.mont.quem") || ""; if (q) ls("rf.mont.quem", q); return q; };
+const estDe = (m) => (MT[m] && MT[m].estado) || "falta";
+
 function telaMontador(d) {
+  ITENS = mtItens(d);
   const quem = ls("rf.mont.quem") || "";
-  const porMod = {};
-  (d.pecas || []).forEach((p) => { const k = p.modulo || "Peças"; (porMod[k] = porMod[k] || []).push(p); });
+  const porMod = {}; (d.pecas || []).forEach((p) => { const k = p.modulo || "Peças"; (porMod[k] = porMod[k] || []).push(p); });
   const cad = (d.caderno || []).filter((f) => (f.passos || []).length);
   return `<section class="card"><h1 style="font-size:22px;color:var(--az)">Montagem: ${esc(d.ambiente || d.projeto)}</h1><p class="mut">${esc(d.cliente || "")}${d.entrega ? " · entrega " + dm(d.entrega.data) + (d.entrega.hora ? ", " + esc(d.entrega.hora) : "") : ""}</p>
-    <label style="margin:12px 0">Seu nome<input id="quem" value="${esc(quem)}" placeholder="Quem está montando"></label>
-    <div class="ck"><button class="bt vd" id="b-cheguei">Cheguei</button><button class="bt lj" id="b-sai">Saí</button></div>
-    <label style="margin-top:10px">Foto (opcional)<input type="file" id="foto" accept="image/*" capture="environment"></label>
-    <div class="ckh" id="ckh"></div></section>
-    ${caixa3d(d)}
+    <label style="margin:12px 0 4px">Seu nome<input id="quem" value="${esc(quem)}" placeholder="Quem está montando"></label>
+    <div id="dia"></div></section>
+    ${(d.pecas || []).length ? `<section class="card ach"><h2 style="margin:0">Achar uma peça</h2><label class="ach-in">${ico("lupa")}<input id="achar" inputmode="search" enterkeyhint="search" placeholder="Número da etiqueta ou nome da peça" autocomplete="off"></label><div class="ach-r" id="ach-r"></div></section>` : ""}
+${d.cena3d ? `<section class="card"><div class="nav"><h2 style="margin:0">O móvel em 3D</h2><span class="mut">Toque numa peça</span></div>
+      <div class="g3box v3" id="g3"></div>${d.modulos3d ? `<div class="mt-leg" style="margin-top:8px"><span class="lg falta">Falta</span><span class="lg montando">Montando</span><span class="lg montado">Montado</span><span class="lg sel">Escolhido</span></div>` : ""}
+      <p class="mut" style="margin-top:6px">Toque em Mexer no 3D: um dedo gira, dois aproximam e arrastam, toque duplo enquadra. Toque numa peça para ver a etiqueta dela.</p></section>` : ""}
+        ${ITENS.length ? `<section class="card"><div class="nav"><h2 style="margin:0">Os módulos</h2><b id="mt-cont" style="color:var(--az)"></b></div>
+      <div class="mt-barra"><i id="mt-bar"></i><u id="mt-bar2"></u></div>
+      <div class="mt-leg"><span class="lg falta">Falta</span><span class="lg montando">Montando</span><span class="lg montado">Montado</span></div>
+      <div id="mt-lista">${ITENS.map((m, i) => `<button class="mt-it" data-mt="${i}"><span class="cx"></span><span class="tx"><b>${esc(m)}</b><small></small></span><span class="pl"></span></button>`).join("")}</div></section>` : ""}
+
     ${cad.length ? `<section class="card"><div class="nav"><h2 style="margin:0">Caderno de montagem</h2><select id="folha" style="width:auto">${cad.map((f, i) => `<option value="${i}">${esc(f.titulo)}</option>`).join("")}</select></div><div id="cad"></div></section>` : ""}
-    ${(d.pecas || []).length ? `<section class="card pecas"><h2>As peças (${d.pecas.length})</h2><input id="busca" placeholder="Número da etiqueta, nome ou módulo"><div id="lista">${Object.entries(porMod).map(([m, l]) => `<div class="mod">${esc(m)}</div>` + l.map((p) => `<div class="pc" data-b="${esc((p.uid + " " + p.n + " " + p.nome + " " + m).toLowerCase())}"><span class="n">${esc(p.n ?? "")}</span><div><b>${esc(p.nome)}</b><br><small>${esc(p.medida)} · ${esc(p.material)} · chapa ${esc(p.chapa ?? "")} · <span style="font-family:monospace">${esc(p.uid || "")}</span></small></div></div>`).join("")).join("")}</div></section>` : ""}`;
+    ${(d.pecas || []).length ? `<section class="card pecas" id="sec-pecas"><h2>As peças (${d.pecas.length})</h2><input id="busca" placeholder="Número da etiqueta, nome ou módulo"><div id="lista">${Object.entries(porMod).map(([m, l]) => `<div class="mod">${esc(m)}</div>` + l.map((p) => `<div class="pc" data-pc="${(d.pecas || []).indexOf(p)}" data-b="${esc((p.uid + " " + p.n + " " + p.nome + " " + m).toLowerCase())}"><span class="n">${esc(p.n ?? "")}</span><div><b>${esc(p.nome)}</b><br><small>${esc(p.medida)} · ${esc(p.material)} · chapa ${esc(p.chapa ?? "")} · <span style="font-family:monospace">${esc(p.uid || "")}</span></small></div></div>`).join("")).join("")}</div></section>` : ""}
+    <div class="sheet" id="sheet" hidden><div class="sh-fundo" data-fecha></div><div class="sh-caixa" id="sh-caixa"></div></div>`;
 }
+
+// manda o que está na fila, um de cada vez; sem rede para e tenta quando a rede voltar
+let mandando = false;
+async function mandaM() {
+  if (mandando) return; mandando = true;
+  let v = filaM();
+  while (v.length) {
+    const x = v[0], r = await post("checkin", x);
+    if (!r.ok && r.rede) break;
+    v = filaM(); v.shift(); ls("rf.mont.f." + T, JSON.stringify(v));
+    if (!r.ok) { aviso(r.erro || "Não deu para marcar.", true); continue; }
+    if (r.montagem) aplicaServidor(r.montagem);
+  }
+  mandando = false; pintaTudo();
+}
+function aplicaServidor(m) {
+  const mods = m && m.mods ? m.mods : (m || {});
+  MT = {}; Object.keys(mods).forEach((k) => { const e = mods[k]; MT[k] = { estado: e.estado || (e.feito ? "montado" : "falta"), quem: e.quem, quando: e.quando }; });
+  if (m && "dia" in m) DIA = m.dia;
+  filaM().forEach(aplicaLocal);                    // o que ainda não foi por cima do que o servidor sabe
+}
+function aplicaLocal(x) {
+  if (x.tipo === "montando" || x.tipo === "montei" || x.tipo === "desmontei") MT[x.nota] = { estado: x.tipo === "montei" ? "montado" : x.tipo === "montando" ? "montando" : "falta", quem: x.quem, quando: x.quando, pend: true };
+  if (x.tipo === "cheguei") DIA = { aberto: true, desde: x.quando, quem: x.quem, fim: null, pend: true };
+  if (x.tipo === "sai") { let fim = null; try { fim = JSON.parse(x.nota || "null"); } catch (e) { fim = null; } DIA = { aberto: false, desde: DIA ? DIA.desde : x.quando, quem: x.quem, quando: x.quando, fim: fim || { fim: "dia" }, pend: true }; }
+}
+function marcaM(x) {
+  x.quando = new Date().toISOString(); x.quem = quemSou();
+  const v = filaM(); if (x.nota && x.tipo !== "sai") { for (let i = v.length - 1; i >= 0; i--) if (v[i].nota === x.nota && v[i].tipo !== "sai") v.splice(i, 1); }
+  v.push(x); ls("rf.mont.f." + T, JSON.stringify(v));
+  aplicaLocal(x); pintaTudo(); if (navigator.vibrate) navigator.vibrate(25);
+  mandaM();
+}
+const gps = () => new Promise((r) => { if (!navigator.geolocation) return r(null); navigator.geolocation.getCurrentPosition((p) => r(p.coords), () => r(null), { enableHighAccuracy: true, timeout: 12000, maximumAge: 60000 }); });
+
+function pintaDia() {
+  const b = $("#dia"); if (!b) return;
+  const d = DIA, falta = ITENS.filter((m) => estDe(m) !== "montado").length;
+  const fotoBt = `<label class="bt sec mt-foto"><input type="file" id="foto" accept="image/*" capture="environment" hidden><span id="foto-t">Tirar uma foto (vai junto)</span></label>`;
+  let h = "";
+  if (d && d.aberto) {
+    h = `<div class="dia on"><i></i><div><b>Montando desde ${hm(d.desde)}</b><span>${esc(d.quem || "")}${d.pend ? " · guardado, manda quando a rede voltar" : ""}</span></div></div>
+      <button class="bt lj grande" id="b-fim">Terminar por hoje</button>${fotoBt}`;
+  } else {
+    const f = d && d.fim;
+    if (f && f.fim === "obra") h = `<div class="dia ok"><i></i><div><b>Obra montada em ${dhm(d.quando)}</b><span>${esc(d.quem || "")}</span></div></div>`;
+    else if (f && f.fim === "volto") h = `<div class="dia volta"><i></i><div><b>Volta marcada para ${dm(f.volta || "")}</b><span>${esc(f.motivo || "")}${f.obs ? " · " + esc(f.obs) : ""}${falta ? ` · faltam ${falta} ${falta === 1 ? "módulo" : "módulos"}` : ""}</span></div></div>`;
+    h += `<button class="bt vd grande" id="b-ini">${f && f.fim === "volto" ? "Voltei: continuar a montagem" : f && f.fim === "obra" ? "Começar de novo" : "Começar a montagem"}</button>${fotoBt}
+      <p class="mut" style="margin-top:6px">Vai a hora e o lugar pelo GPS do celular, só no toque do botão.</p>`;
+  }
+  b.innerHTML = h;
+  const ft = $("#foto"); if (ft) ft.addEventListener("change", () => { $("#foto-t").textContent = ft.files[0] ? "Foto pronta: vai no próximo toque" : "Tirar uma foto (vai junto)"; });
+  const bi = $("#b-ini"); if (bi) bi.addEventListener("click", () => dia("cheguei", null, bi));
+  const bf = $("#b-fim"); if (bf) bf.addEventListener("click", abreFim);
+}
+async function dia(tipo, nota, bt) {
+  if (!quemSou()) { $("#quem").focus(); return aviso("Escreva o seu nome primeiro.", true); }
+  if (bt) { bt.disabled = true; bt.textContent = "Pegando o lugar..."; }
+  const pos = await gps(), f = $("#foto") && $("#foto").files[0], foto = f ? await reduz(f) : "";
+  const x = { tipo, nota: nota || "", lat: pos ? pos.latitude : null, lng: pos ? pos.longitude : null, precisao: pos ? pos.accuracy : null };
+  // a foto não cabe na fila guardada: vai direto e, sem rede, avisa
+  if (foto) { const r = await post("checkin", Object.assign({}, x, { foto, quem: quemSou() })); if (r.ok) { if (r.montagem) aplicaServidor(r.montagem); pintaTudo(); aviso(tipo === "cheguei" ? "Começou. A marcenaria já sabe." : "Pronto. Bom descanso!"); return; } if (!r.rede) return aviso(r.erro || "Não deu para marcar.", true); aviso("Sem internet: a foto não foi, o resto vai quando a rede voltar.", true); }
+  marcaM(x);
+  if (!foto) aviso(tipo === "cheguei" ? "Começou. A marcenaria já sabe." : "Pronto. Bom descanso!");
+}
+function abreFim() {
+  const falta = ITENS.filter((m) => estDe(m) !== "montado"), montando = ITENS.filter((m) => estDe(m) === "montando");
+  folha(`<h2>Como ficou hoje?</h2>
+    <button class="op-g${falta.length ? "" : " rec"}" id="f-obra"><b>Terminei a obra</b><span>${falta.length ? `Ainda ${falta.length === 1 ? "falta 1 módulo" : `faltam ${falta.length} módulos`}: ${esc(falta.slice(0, 3).join(", "))}${falta.length > 3 ? "..." : ""}` : "Todos os módulos montados"}</span></button>
+    <button class="op-g${falta.length ? " rec" : ""}" id="f-volto"><b>Volto outro dia</b><span>Falta terminar: diga o motivo e quando volta</span></button>
+    <div id="f-volta" hidden>
+      <span class="lb">Por que não terminou?</span><div class="chips">${MOTIVOS.map((m) => `<button class="chip" data-mo="${esc(m)}">${esc(m)}</button>`).join("")}</div>
+      <label>Quando volta<input type="date" id="f-data" min="${hojeIso(0)}" value="${hojeIso(1)}"></label>
+      <label>O que falta, se quiser contar<textarea id="f-obs" rows="2" placeholder="Ex.: faltou a dobradiça do aéreo">${esc(montando.length ? "Ficou montando: " + montando.join(", ") : "")}</textarea></label>
+      <button class="bt lj grande" id="f-env">Marcar a volta e sair</button></div>
+    <button class="bt sec" data-fecha style="margin-top:8px">Cancelar</button>`);
+  let mot = "";
+  $("#f-obra").addEventListener("click", () => { fechaFolha(); dia("sai", JSON.stringify({ fim: "obra" })); });
+  $("#f-volto").addEventListener("click", () => { $("#f-volta").hidden = false; $("#f-volto").classList.add("on"); $("#f-obra").classList.remove("rec"); });
+  document.querySelectorAll("[data-mo]").forEach((c) => c.addEventListener("click", () => { mot = c.dataset.mo; document.querySelectorAll("[data-mo]").forEach((o) => o.classList.toggle("on", o === c)); }));
+  $("#f-env").addEventListener("click", () => {
+    const volta = $("#f-data").value; if (!mot) return aviso("Escolha o motivo.", true); if (!volta) return aviso("Escolha o dia da volta.", true);
+    fechaFolha(); dia("sai", JSON.stringify({ fim: "volto", motivo: mot, volta, obs: $("#f-obs").value.trim().slice(0, 200) }));
+  });
+}
+
+function pintaMods() {
+  const bs = [...document.querySelectorAll("[data-mt]")]; let n = 0, nm = 0;
+  bs.forEach((b) => { const m = ITENS[+b.dataset.mt], e = MT[m], est = estDe(m); if (est === "montado") n++; if (est === "montando") nm++;
+    b.className = "mt-it " + est + (e && e.pend ? " pend" : "") + (SEL === +b.dataset.mt ? " sel" : "");
+    b.querySelector("small").textContent = e && est !== "falta" ? `${e.quem ? e.quem + ", " : ""}${e.pend ? "guardado: manda quando a rede voltar" : dhm(e.quando)}` : "";
+    b.querySelector(".pl").textContent = EST_TXT[est]; });
+  const c = $("#mt-cont"); if (c) { c.textContent = `${n} de ${bs.length}`; $("#mt-bar").style.width = (bs.length ? 100 * n / bs.length : 0) + "%"; $("#mt-bar2").style.width = (bs.length ? 100 * nm / bs.length : 0) + "%"; }
+}
+function pinta3d() {
+  if (!window.ger3d || !ger3d.pecas || !window.THREE || !D) return;
+  const cor = { montado: new THREE.Color(0x43a047), montando: new THREE.Color(0xf59e0b) }, azul = new THREE.Color(0x2563eb);
+  const tinge = (m0, c, k) => { const f = (mt) => { const x = mt.clone(); if (x.color) x.color.lerp(c, k); return x; }; return Array.isArray(m0) ? m0.map(f) : f(m0); };
+  const fantasma = (m0) => { const f = (mt) => { const x = mt.clone(); x.transparent = true; x.opacity = 0.1; x.depthWrite = false; return x; }; return Array.isArray(m0) ? m0.map(f) : f(m0); };
+  const foco = !!FOCO.peca || FOCO.mod != null;
+  ger3d.pecas.forEach((p) => {
+    if (!p._m0) p._m0 = p.mesh.material;
+    const m = D.modulos3d ? ITENS[p.mod] : null, est = m != null ? estDe(m) : "falta";
+    let mat = p._m0;
+    if (est !== "falta") { if (!p._mc || p._mck !== est) { p._mc = tinge(p._m0, cor[est], 0.6); p._mck = est; } mat = p._mc; }
+    const dentro = !foco || (FOCO.peca ? (p === FOCO.peca || (FOCO.mod != null && p.mod === FOCO.mod)) : p.mod === FOCO.mod);
+    if (FOCO.peca === p) { if (!p._mb) p._mb = tinge(p._m0, azul, 0.65); mat = p._mb; }
+    else if (!dentro) { if (!p._mg) p._mg = fantasma(p._m0); mat = p._mg; }
+    p.mesh.material = mat; p.mesh.castShadow = dentro;
+    const s = (SEL != null && p.mod === SEL) || FOCO.peca === p;
+    if (p.ed && p.ed.material) { p.ed.material.color.set(s ? 0x2563eb : p.edCor); p.ed.material.opacity = !dentro ? 0.05 : s ? 1 : p.edOp; p.ed.material.transparent = true; }
+  });
+  ger3d.draw();
+}
+function pintaTudo() { pintaDia(); pintaMods(); pinta3d(); }
+
+// o módulo escolhido (na lista ou no 3D): o que fazer com ele
+function abreModulo(i) {
+  SEL = i; pintaMods(); pinta3d();
+  const m = ITENS[i], est = estDe(m), e = MT[m];
+  folha(`<span class="mut">Módulo ${i + 1} de ${ITENS.length}</span><h2>${esc(m)}</h2>
+    <div class="est ${est}">${EST_TXT[est]}${e && est !== "falta" ? ` · ${esc(e.quem || "")} ${e.pend ? "(guardado)" : dhm(e.quando)}` : ""}</div>
+    ${est === "falta" ? `<button class="bt lj grande" data-a="montando">Comecei este módulo</button>` : ""}
+    ${est !== "montado" ? `<button class="bt vd grande" data-a="montei">Terminei este módulo</button>` : ""}
+    ${est !== "falta" ? `<button class="bt sec" data-a="desmontei">Ainda não montei (desfazer)</button>` : ""}
+    <div class="g2" style="margin-top:8px"><button class="bt sec" data-a="pecas">Ver as peças</button>${$("#g3") ? `<button class="bt sec" data-a="ver3d">Como se monta</button>` : ""}</div>
+    <div class="g2" style="margin-top:8px">${i > 0 ? `<button class="bt sec" data-a="ant">‹ Anterior</button>` : "<span></span>"}${i < ITENS.length - 1 ? `<button class="bt sec" data-a="prox">Próximo ›</button>` : ""}</div>`);
+  document.querySelectorAll("#sh-caixa [data-a]").forEach((b) => b.addEventListener("click", () => {
+    const a = b.dataset.a;
+    if (a === "montando" || a === "montei" || a === "desmontei") { marcaM({ tipo: a, nota: m }); if (a === "montei" && i < ITENS.length - 1 && estDe(ITENS[i + 1]) === "falta") return abreModulo(i + 1); return abreModulo(i); }
+    if (a === "pecas") { const lst = (D.pecas || []).filter((q) => modIdx(q.modulo) === i || q.modulo === m); if (lst.length) return folha(`<span class="mut">${esc(m)}</span><h2>As peças (${lst.length})</h2><div class="ach-r">${lst.map((q) => `<button class="ach-it" data-pc="${(D.pecas || []).indexOf(q)}"><span class="n">${esc(q.n ?? "")}</span><span><b>${esc(q.nome)}</b><small>${esc(q.medida)} · ${esc(q.material)}</small></span><span class="mut">›</span></button>`).join("")}</div>`), document.querySelectorAll("#sh-caixa [data-pc]").forEach((x) => x.addEventListener("click", () => abrePeca(D.pecas[+x.dataset.pc]))); fechaFolha(); const bu = $("#busca"); if (bu) { bu.value = m.replace(/^M[0-9]+ /, ""); bu.dispatchEvent(new Event("input")); $("#sec-pecas").scrollIntoView({ behavior: "smooth" }); } return; }
+    if (a === "ver3d") { return verParte(i); }
+    if (a === "ant") return abreModulo(i - 1);
+    if (a === "prox") return abreModulo(i + 1);
+  }));
+}
+function abrePeca(pc, mesh) {
+  if (!pc && !mesh) return;
+  pc = pc || pecaDeMesh(mesh); mesh = mesh || meshDePeca(pc);
+  const mi = mesh ? mesh.mod : pc ? modIdx(pc.modulo) : -1;
+  FOCO = { peca: mesh, mod: mi >= 0 ? mi : null }; SEL = null; pinta3d();
+  const g3 = $("#g3"); if (g3 && mesh) { g3.scrollIntoView({ behavior: "smooth", block: "start" }); setTimeout(() => enquadraPeca(mesh), 250); }
+  if (mesh) focoMostra("Ver tudo");
+  const nome = pc ? pc.nome : String((mesh && mesh.s && mesh.s.nome) || "Peça").replace(/^M[0-9]+ /, "");
+  const modTxt = pc && pc.modulo ? pc.modulo : mi >= 0 ? ITENS[mi] : "";
+  const doMod = pc ? (D.pecas || []).filter((q) => q.modulo === pc.modulo) : [];
+  const k = pc ? doMod.indexOf(pc) : -1;
+  folha(`<div class="pc-top"><span class="pc-num"><span><small>Etiqueta</small>${esc(pc && pc.n != null ? pc.n : "?")}</span></span><div><h2>${esc(nome)}</h2>${modTxt ? `<span class="mut">${esc(modTxt)}</span>` : ""}</div></div>
+    ${pc ? `<div class="pc-g"><div><small>Medida</small><b>${esc(pc.medida || "")}</b></div><div><small>Material</small><b>${esc(pc.material || "")}</b></div><div><small>Chapa</small><b>${esc(pc.chapa ?? "")}</b></div><div><small>Código</small><b>${esc(pc.uid || "")}</b></div></div>` : `<p class="mut">Esta peça não está na lista das etiquetas.</p>`}
+    ${mesh ? "" : `<p class="mut" style="margin:4px 0 0">Esta peça não aparece no 3D.</p>`}
+    ${mi >= 0 && D.modulos3d ? `<div class="g2" style="margin-top:6px"><button class="bt sec" data-a="mod">Como se monta este módulo</button><button class="bt" data-a="marcar">Marcar o módulo</button></div>` : ""}
+    ${doMod.length > 1 ? `<div class="g2" style="margin-top:6px">${k > 0 ? `<button class="bt sec" data-a="pant">‹ Peça anterior</button>` : "<span></span>"}${k >= 0 && k < doMod.length - 1 ? `<button class="bt sec" data-a="pprox">Próxima peça ›</button>` : ""}</div>` : ""}`, true);
+  document.querySelectorAll("#sh-caixa [data-a]").forEach((b) => b.addEventListener("click", () => {
+    const a = b.dataset.a;
+    if (a === "mod") { return verParte(mi); }
+    if (a === "marcar") abreModulo(mi);
+    if (a === "pant") abrePeca(doMod[k - 1]);
+    if (a === "pprox") abrePeca(doMod[k + 1]);
+  }));
+}
+// o módulo sozinho no 3D, aberto em vista explodida com o número de cada peça, e o passo a passo do caderno quando veio
+function folhaDoModulo(i) {
+  const cad = (D.caderno || []).filter((f) => (f.passos || []).length), alvo = nrm(ITENS[i]);
+  return cad.find((f) => nrm(f.titulo) === alvo) || cad.find((f) => alvo && (nrm(f.titulo).includes(alvo) || alvo.includes(nrm(f.titulo)))) || null;
+}
+function verParte(i) {
+  if (!$("#g3") || i == null || i < 0) return;
+  FOCO = { peca: null, mod: null }; SEL = i; pinta3d(); pintaMods();
+  $("#g3").scrollIntoView({ behavior: "smooth", block: "start" });
+  setTimeout(() => isolaParte(i, true), 200);
+  const f = folhaDoModulo(i), pcs = (D.pecas || []).filter((q) => modIdx(q.modulo) === i);
+  folha(`<span class="mut">Módulo ${i + 1} de ${ITENS.length}</span><h2>Como se monta: ${esc(String(ITENS[i]).replace(/^M[0-9]+ /, ""))}</h2>
+    <p class="mut" style="margin:0">As peças abertas no 3D com o número da etiqueta. Toque numa peça para ver a ficha dela.</p>
+    ${f ? `<div class="ps-mini">${f.passos.slice(0, 8).map((p, k) => `<div class="ps"><div class="t"><big>${k + 1}</big>${esc(p.texto)}</div>${limpaSvg(p.svg)}</div>`).join("")}</div>${f.passos.length > 8 ? `<p class="mut">Mais ${f.passos.length - 8} passos no caderno, embaixo.</p>` : ""}${(f.ferragens || []).length ? `<p class="mut">Ferragens: ${f.ferragens.map(esc).join(" · ")}</p>` : ""}` : ""}
+    ${pcs.length ? `<div class="ach-r">${pcs.map((q) => `<button class="ach-it" data-pc="${(D.pecas || []).indexOf(q)}"><span class="n">${esc(q.n ?? "")}</span><span><b>${esc(q.nome)}</b><small>${esc(q.medida)} · ${esc(q.material)}</small></span><span class="mut">›</span></button>`).join("")}</div>` : ""}
+    <div class="g2" style="margin-top:6px"><button class="bt" data-a="marcar">Marcar o módulo</button><button class="bt sec" data-a="tudo">Ver o projeto inteiro</button></div>`, true);
+  document.querySelectorAll("#sh-caixa [data-pc]").forEach((x) => x.addEventListener("click", () => abrePeca(D.pecas[+x.dataset.pc])));
+  document.querySelectorAll("#sh-caixa [data-a]").forEach((b) => b.addEventListener("click", () => {
+    if (b.dataset.a === "marcar") { soltaParte(); abreModulo(i); }
+    if (b.dataset.a === "tudo") { soltaParte(); fechaFolha(); const fo = $("#v3-foco"); if (fo) fo.classList.remove("on"); }
+  }));
+}
+function folha(html, baixa) { const s = $("#sheet"); $("#sh-caixa").innerHTML = `<button class="sh-x" data-fecha aria-label="Fechar">${ico("fechar")}</button>` + html; $("#sh-caixa").classList.toggle("baixa", !!baixa); s.classList.toggle("baixa", !!baixa); s.hidden = false; s.querySelectorAll("[data-fecha]").forEach((x) => { x.onclick = () => fechaFolha(); }); }
+function fechaFolha(manterFoco) { const s = $("#sheet"); if (s) s.hidden = true; if (!manterFoco && FOCO.peca) { FOCO.peca = null; if (FOCO.mod == null) focoLimpa(); else pinta3d(); } if (SEL != null) { SEL = null; pintaMods(); pinta3d(); } }
+
+// uma parte (módulo) sozinha no 3D: as outras somem; no montador ela se abre (vista explodida animada) com o número da
+// etiqueta de cada peça; no link do cliente fica só ela, girando, com as portas e gavetas abertas
+let PARTE = null, EXK = 0, EXR = 0;
+function ligaParte() {
+  if (!window.ger3d || ger3d._partePronta) return; ger3d._partePronta = true;
+  const ap0 = ger3d._aplica;
+  ger3d._aplica = function () {
+    ap0.call(this); if (!EXK || !window.THREE) return;
+    for (const p of this.pecas || []) if (p._exv) { const T = new THREE.Matrix4().makeTranslation(p._exv[0] * EXK, p._exv[1] * EXK, p._exv[2] * EXK); for (const o of [p.mesh, p.ed, p.pm]) if (o) { o.matrix.premultiply(T); o.matrixWorldNeedsUpdate = true; } }
+  };
+}
+function animaEx(para, fim) {
+  cancelAnimationFrame(EXR); const de = EXK, t0 = performance.now();
+  const passo = (agora) => { const u = Math.min(1, (agora - t0) / 650), k = u * u * (3 - 2 * u); EXK = de + (para - de) * k; ger3d._aplica(); ger3d._draw(); numerosPosiciona(); if (u < 1) EXR = requestAnimationFrame(passo); else if (fim) fim(); };
+  EXR = requestAnimationFrame(passo);
+}
+let NUMS = [];
+function numerosTira() { NUMS.forEach((n) => { ger3d.scene.remove(n.sp); n.sp.material.map.dispose(); n.sp.material.dispose(); }); NUMS = []; }
+function numerosPoe(pecas) {
+  numerosTira(); if (!window.THREE) return;
+  pecas.forEach((p) => {
+    const pc = typeof pecaDeMesh === "function" ? pecaDeMesh(p) : null; if (!pc || pc.n == null) return;
+    const c = document.createElement("canvas"); c.width = 96; c.height = 96; const g = c.getContext("2d");
+    g.fillStyle = "#1f3a5f"; g.beginPath(); g.arc(48, 48, 44, 0, Math.PI * 2); g.fill(); g.strokeStyle = "#fff"; g.lineWidth = 6; g.stroke();
+    g.fillStyle = "#fff"; g.font = `800 ${String(pc.n).length > 2 ? 34 : 44}px Manrope, Inter, sans-serif`; g.textAlign = "center"; g.textBaseline = "middle"; g.fillText(String(pc.n), 48, 51);
+    const tx = new THREE.CanvasTexture(c); const sp = new THREE.Sprite(new THREE.SpriteMaterial({ map: tx, depthTest: false, sizeAttenuation: false }));
+    sp.scale.set(0.038, 0.038, 1); sp.renderOrder = 10; ger3d.scene.add(sp); NUMS.push({ sp, p });
+  });
+  numerosPosiciona();
+}
+function numerosPosiciona() {
+  if (!NUMS.length) return;
+  NUMS.forEach((n) => { n.p.mesh.updateMatrixWorld(true); const b = new THREE.Box3().setFromObject(n.p.mesh); n.sp.position.copy(b.getCenter(new THREE.Vector3())); });
+}
+function remonta(sala) {
+  if (!window.ger3d || !ger3d.cena) return;
+  try { if (sala != null) localStorage.setItem("rf.g3.sala", sala ? "1" : "0"); } catch (e) { /* sem armazenamento */ }
+  if (typeof FOCO !== "undefined") FOCO = { peca: null, mod: null };
+  ger3d.show(ger3d.cena, "montado"); if (typeof pinta3d === "function") pinta3d();
+}
+function isolaParte(mod, explode) {
+  if (!window.ger3d || !ger3d.pecas || mod == null || mod < 0) return;
+  ligaParte(); if (PARTE == null && ger3d.cena && ger3d.cena.sala) remonta(false); PARTE = mod;
+  const mods = new Set(ger3d.pecas.map((p) => p.mod)); mods.delete(mod);
+  ger3d.ocultosMod = mods; EXK = 0; ger3d.pecas.forEach((p) => { p._exv = null; }); ger3d._aplica();
+  const ms = ger3d.pecas.filter((p) => p.mod === mod);
+  ger3d.grupo.updateMatrixWorld(true);
+  const bm = new THREE.Box3(); ms.forEach((p) => bm.expandByObject(p.mesh)); const c = bm.getCenter(new THREE.Vector3()), r = bm.getSize(new THREE.Vector3()).length() / 2;
+  if (explode) {
+    ms.forEach((p) => { const pc = new THREE.Box3().setFromObject(p.mesh).getCenter(new THREE.Vector3()); const v = pc.sub(c); p._exv = [v.x * 1.1, v.y * 1.1, v.z * 1.25]; });
+    numerosPoe(ms);
+  } else { numerosTira(); ger3d.abreMod && ger3d.abreMod(mod); }
+  const de = ger3d.alvo.slice(), dd = ger3d.dist, t0 = performance.now(), para = [c.x, c.y, c.z], rc = ger3d.cv ? ger3d.cv.getBoundingClientRect() : null, asp = rc && rc.height > 0 ? rc.width / rc.height : 1, nd = Math.max(200, r) * (explode ? 5 : 4) * Math.max(1, 1 / Math.max(0.35, asp));
+  ger3d._anim = (agora) => { const u = Math.min(1, (agora - t0) / 420), k = u * u * (3 - 2 * u); ger3d.alvo = de.map((x, i) => x + (para[i] - x) * k); ger3d.dist = dd + (nd - dd) * k; return u < 1; };
+  ger3d._loop();
+  if (explode) animaEx(1);
+  if (typeof focoMostra === "function") focoMostra("Ver o projeto inteiro"); else { const f = $("#v3-foco"); if (f) { f.innerHTML = `${ico("fechar")}Ver o projeto inteiro`; f.classList.add("on"); } }
+}
+function soltaParte(cb) {
+  if (PARTE == null) { if (cb) cb(); return; }
+  const fim = () => { PARTE = null; numerosTira(); ger3d.pecas.forEach((p) => { p._exv = null; }); ger3d.ocultosMod = new Set(); ger3d.abertos = new Set(); if (ger3d.cena && ger3d.cena.sala) remonta(true); else ger3d._aplica(); ger3d.vista("3d"); if (cb) cb(); };
+  if (EXK > 0) animaEx(0, fim); else fim();
+}
+
+// o visor 3D (5.0, pedido do usuário: "no celular fica difícil de mexer"). No celular a página rola por cima do 3D até a
+// pessoa tocar em "Mexer no 3D"; aí um dedo gira, dois dedos aproximam e arrastam, toque duplo enquadra e um toque escolhe
+// (no montador, o módulo; no link do cliente, mostra o nome da peça). "Soltar" devolve a rolagem. Começa girando devagar até
+// o primeiro toque. Botões por cima: Girar sozinho, De frente, De cima, Abrir as portas, Centralizar e Tela cheia (com a
+// classe .cheia quando o celular não tem a tela cheia do navegador, como o iPhone). No computador o mouse é o do ger3d.
+function visor3d(box, cena, onTap) {
+  if (!box || !cena || !window.ger3d) return;
+  try { if (localStorage.getItem("rf.g3.cotas") === null) localStorage.setItem("rf.g3.cotas", "0"); if (localStorage.getItem("rf.g3.sala") === "0") localStorage.setItem("rf.g3.sala", "1"); } catch (e) { /* sem armazenamento */ }
+  if (!ger3d.mount(box)) { box.innerHTML = '<p class="mut" style="padding:20px">Este aparelho não mostra o 3D. As fotos e as etapas continuam aqui.</p>'; return; }
+  ger3d.show(cena, "montado");
+  const fino = window.matchMedia && matchMedia("(hover:hover) and (pointer:fine)").matches;
+  box.insertAdjacentHTML("beforeend", `<button class="v3-capa" type="button" aria-label="Mexer no 3D"><span>${ico("mao")}Toque para mexer no 3D</span></button>
+    <div class="v3-topo"><div class="v3-nome" id="v3-nome"></div><button class="v3-foco" id="v3-foco" type="button"></button><button class="v3-solta" type="button">${ico("fechar")}Soltar</button></div>
+    <div class="v3-dica" id="v3-dica">${fino ? "Arraste para girar, rodinha aproxima" : "Um dedo gira, dois dedos aproximam e arrastam"}</div>
+    <div class="v3-bar"><button class="v3-b on" data-v3="girar">${ico("girar")}Girar sozinho</button><button class="v3-b" data-v3="frente">${ico("frente")}De frente</button>
+      <button class="v3-b" data-v3="cima">${ico("cima")}De cima</button><button class="v3-b" data-v3="abrir" hidden>${ico("portas")}Abrir as portas</button>
+      <button class="v3-b" data-v3="cotas">${ico("frente")}Medidas</button><button class="v3-b" data-v3="centro">${ico("centro")}Centralizar</button><button class="v3-b" data-v3="cheia">${ico("cheia")}<span>Tela cheia</span></button></div>`);
+  const cv = box.querySelector("canvas"), bt = (k) => box.querySelector(`[data-v3="${k}"]`);
+  const temPortas = (ger3d.pecas || []).some((p) => p.s && (p.s.abre || p.s.gav));
+  bt("abrir").hidden = !temPortas;
+  try { bt("cotas").classList.toggle("on", localStorage.getItem("rf.g3.cotas") === "1"); } catch (e) { /* sem armazenamento */ }
+  // girando devagar até o primeiro toque
+  let auto = !(window.matchMedia && matchMedia("(prefers-reduced-motion: reduce)").matches), raf = 0;
+  const gira = () => { if (!auto) return; if (ger3d.visivel !== false && !document.hidden && ger3d.box === box) { ger3d.yaw += 0.0032; ger3d._draw(); } raf = requestAnimationFrame(gira); };
+  const autoLiga = (on) => { auto = on; bt("girar").classList.toggle("on", on); cancelAnimationFrame(raf); if (on) raf = requestAnimationFrame(gira); };
+  autoLiga(auto);
+  const dica = $("#v3-dica"); let dt = 0;
+  const mostraDica = () => { dica.classList.add("on"); clearTimeout(dt); dt = setTimeout(() => dica.classList.remove("on"), 2600); };
+  const ativa = (on) => { box.classList.toggle("ativo", on); if (on) { autoLiga(false); mostraDica(); } };
+  box.querySelector(".v3-capa").addEventListener("click", () => ativa(true));
+  box.querySelector(".v3-foco").addEventListener("click", () => { soltaParte(); if (typeof focoLimpa === "function") focoLimpa(); if ($("#sheet")) fechaFolha(); const f = $("#v3-foco"); if (f) f.classList.remove("on"); ger3d.vista("3d"); });
+  box.querySelector(".v3-solta").addEventListener("click", () => { if (box.classList.contains("cheia") || document.fullscreenElement === box) cheia(false); ativa(false); });
+  if ("IntersectionObserver" in window) new IntersectionObserver((v) => { if (!v[0].isIntersecting && box.classList.contains("ativo") && !box.classList.contains("cheia")) ativa(false); }, { threshold: 0.15 }).observe(box);
+  // o nome da peça tocada (link do cliente)
+  const nome = $("#v3-nome"); let nt = 0;
+  const mostraNome = (h) => {
+    if (!h || !h.p || !h.p.s) { nome.classList.remove("on"); return; }
+    const n = String(h.p.s.nome || "").replace(/^M[0-9]+ /, ""), m = (String(h.p.s.nome || "").match(/^M[0-9]+/) || [""])[0];
+    const varios = new Set(ger3d.pecas.map((q) => q.mod).filter((x) => x >= 0)).size > 1;
+    nome.innerHTML = `${esc(n || "Peça")}${m ? `<small>Módulo ${esc(m.slice(1))}</small>` : ""}${varios && h.p.mod >= 0 && PARTE !== h.p.mod ? `<button class="v3-parte" type="button">Ver só esta parte</button>` : ""}`;
+    nome.classList.add("on"); clearTimeout(nt); nt = setTimeout(() => nome.classList.remove("on"), 5000);
+    const bp = nome.querySelector(".v3-parte"); if (bp) bp.addEventListener("click", (ev) => { ev.stopPropagation(); nome.classList.remove("on"); isolaParte(h.p.mod, false); });
+  };
+  const toque = onTap || mostraNome;
+  // os botões
+  const cheia = (on) => {
+    if (on) {
+      const porClasse = () => { box.classList.add("cheia"); document.body.style.overflow = "hidden"; cheiaTxt(); };
+      if (box.requestFullscreen && !/iPhone|iPad|iPod/.test(navigator.userAgent)) box.requestFullscreen().then(cheiaTxt).catch(porClasse);
+      else porClasse();
+      document.body.classList.add("v3-cheio"); ativa(true);
+    } else {
+      if (document.fullscreenElement) document.exitFullscreen().catch(() => {});
+      box.classList.remove("cheia"); document.body.style.overflow = ""; document.body.classList.remove("v3-cheio");
+    }
+    setTimeout(cheiaTxt, 350);
+    setTimeout(() => { ger3d.enquadrar(); ger3d.draw(); }, 120);
+  };
+  const cheiaTxt = () => { const on = box.classList.contains("cheia") || document.fullscreenElement === box; const b = bt("cheia"); b.innerHTML = on ? `${ico("sair")}<span>Sair da tela cheia</span>` : `${ico("cheia")}<span>Tela cheia</span>`; b.classList.toggle("on", on); };
+  document.addEventListener("fullscreenchange", () => { if (document.fullscreenElement !== box && !box.classList.contains("cheia")) document.body.classList.remove("v3-cheio"); cheiaTxt(); setTimeout(() => { ger3d.enquadrar(); ger3d.draw(); }, 120); });
+  box.querySelector(".v3-bar").addEventListener("click", (e) => {
+    const b = e.target.closest("[data-v3]"); if (!b) return; const k = b.dataset.v3;
+    if (k === "girar") return autoLiga(!auto);
+    autoLiga(false);
+    if (k === "frente" || k === "cima") ger3d.vista(k);
+    if (k === "centro") ger3d.vista("3d");
+    if (k === "cotas") { let on = false; try { on = localStorage.getItem("rf.g3.cotas") !== "1"; localStorage.setItem("rf.g3.cotas", on ? "1" : "0"); } catch (e) { /* sem armazenamento */ } b.classList.toggle("on", on); if (PARTE == null) remonta(); }
+    if (k === "abrir") { ger3d.abrirTodas(); b.classList.toggle("on", !!ger3d.abrirTudo); b.lastChild.textContent = ger3d.abrirTudo ? "Fechar as portas" : "Abrir as portas"; }
+    if (k === "cheia") { cheia(!(box.classList.contains("cheia") || document.fullscreenElement === box)); cheiaTxt(); }
+  });
+  document.addEventListener("keydown", (e) => { if (e.key === "Escape" && box.classList.contains("cheia")) { cheia(false); cheiaTxt(); } });
+  // o toque: um dedo gira, dois aproximam e arrastam, toque duplo enquadra, um toque escolhe
+  const L = (v, a, b) => Math.max(a, Math.min(b, v));
+  let g = null, ult = null, tapT = 0;
+  const base = (e) => {
+    if (e.touches.length >= 2) { const [a, b] = e.touches; g = { m: 2, d0: Math.hypot(a.clientX - b.clientX, a.clientY - b.clientY), mx: (a.clientX + b.clientX) / 2, my: (a.clientY + b.clientY) / 2, dist: ger3d.dist, alvo: ger3d.alvo.slice(), moveu: true }; }
+    else if (e.touches.length === 1) { const t = e.touches[0]; g = Object.assign({ m: 1, x: t.clientX, y: t.clientY, yaw: ger3d.yaw, pitch: ger3d.pitch, t0: Date.now(), moveu: false }, g && g.m === 2 ? { moveu: true } : {}); }
+  };
+  cv.addEventListener("touchstart", (e) => { if (!box.classList.contains("ativo")) return; e.preventDefault(); autoLiga(false); ger3d._anim = null; base(e); }, { passive: false });
+  cv.addEventListener("touchmove", (e) => {
+    if (!box.classList.contains("ativo") || !g) return; e.preventDefault();
+    if (g.m === 2 && e.touches.length >= 2) {
+      const [a, b] = e.touches, d = Math.hypot(a.clientX - b.clientX, a.clientY - b.clientY), mx = (a.clientX + b.clientX) / 2, my = (a.clientY + b.clientY) / 2;
+      const r = ger3d.raio || 1000; ger3d.dist = L(g.dist * g.d0 / Math.max(20, d), r * 0.25, r * 14);
+      const [ex, ey] = ger3d._eixosTela(), k = ger3d.dist / 700, dx = mx - g.mx, dy = my - g.my;
+      ger3d.alvo = [0, 1, 2].map((i) => g.alvo[i] - ex[i] * dx * k + ey[i] * dy * k);
+    } else if (g.m === 1 && e.touches.length === 1) {
+      const t = e.touches[0], dx = t.clientX - g.x, dy = t.clientY - g.y;
+      if (Math.hypot(dx, dy) > 7) g.moveu = true;
+      ger3d.yaw = g.yaw - dx * 0.009; ger3d.pitch = L(g.pitch + dy * 0.009, -0.2, 1.54);
+    }
+    ger3d._draw();
+  }, { passive: false });
+  cv.addEventListener("touchend", (e) => {
+    if (!box.classList.contains("ativo") || !g) return; e.preventDefault();
+    if (e.touches.length) { base(e); return; }
+    if (g.m === 1 && !g.moveu && Date.now() - g.t0 < 350) {
+      const p = { x: g.x, y: g.y };
+      if (ult && Date.now() - ult.t < 320 && Math.hypot(p.x - ult.x, p.y - ult.y) < 30) { clearTimeout(tapT); ult = null; ger3d.vista("3d"); }
+      else { ult = { x: p.x, y: p.y, t: Date.now() }; clearTimeout(tapT); tapT = setTimeout(() => { toque(ger3d._hit({ clientX: p.x, clientY: p.y })); }, 300); }
+    }
+    g = null;
+  }, { passive: false });
+  // no computador: o mouse é o do ger3d; clique parado escolhe (arrastar é girar); qualquer clique para o giro sozinho
+  let md = null;
+  cv.addEventListener("mousedown", (e) => { md = [e.clientX, e.clientY]; autoLiga(false); });
+  cv.addEventListener("wheel", () => autoLiga(false), { passive: true });
+  cv.addEventListener("click", (e) => { if (e.sourceCapabilities && e.sourceCapabilities.firesTouchEvents) return; if (md && Math.hypot(e.clientX - md[0], e.clientY - md[1]) > 6) return; toque(ger3d._hit(e)); });
+  setTimeout(() => { ger3d.enquadrar(true); ger3d.draw(); }, 60);
+}
+
 function ligaMontador(d) {
+  aplicaServidor(d._montagem || {});
+  pintaTudo();
+  document.querySelectorAll("[data-mt]").forEach((b) => b.addEventListener("click", () => abreModulo(+b.dataset.mt)));
   const cad = (d.caderno || []).filter((f) => (f.passos || []).length);
   const pinta = (i) => { const f = cad[i]; if (!f) return; $("#cad").innerHTML = `<p class="mut">${esc(f.sub || "")}</p><div class="passos">${f.passos.map((p, k) => `<div class="ps"><div class="t"><big>${k + 1}</big>${esc(p.texto)}</div>${limpaSvg(p.svg)}</div>`).join("")}</div>${(f.ferragens || []).length ? `<p class="mut" style="margin-top:10px">Ferragens: ${f.ferragens.map(esc).join(" · ")}</p>` : ""}`; };
   if ($("#folha")) { $("#folha").addEventListener("change", (e) => pinta(+e.target.value)); pinta(0); }
   const b = $("#busca");
-  if (b) b.addEventListener("input", () => { const q = b.value.trim().toLowerCase(); document.querySelectorAll(".pc").forEach((x) => { x.hidden = q && !x.dataset.b.includes(q); }); });
-  const hist = () => { let v = []; try { v = JSON.parse(ls("rf.mont.h." + T) || "[]"); } catch (e) { v = []; } $("#ckh").innerHTML = v.slice(-6).reverse().map((x) => `<span>${x.tipo === "sai" ? "Saí" : "Cheguei"} às ${esc(x.hora)}${x.gps ? "" : " (sem GPS)"}</span>`).join(""); return v; };
-  hist();
-  const marca = async (tipo, bt) => {
-    const quem = $("#quem").value.trim(); if (quem) ls("rf.mont.quem", quem);
-    bt.disabled = true; const txt = bt.textContent; bt.textContent = "Pegando o lugar...";
-    const pos = await new Promise((r) => { if (!navigator.geolocation) return r(null); navigator.geolocation.getCurrentPosition((p) => r(p.coords), () => r(null), { enableHighAccuracy: true, timeout: 15000, maximumAge: 60000 }); });
-    bt.textContent = "Enviando...";
-    const f = $("#foto").files[0], foto = f ? await reduz(f) : "";
-    const r = await post("checkin", { tipo, quem, lat: pos ? pos.latitude : null, lng: pos ? pos.longitude : null, precisao: pos ? pos.accuracy : null, foto });
-    bt.disabled = false; bt.textContent = txt;
-    if (r.ok) { const v = hist(); v.push({ tipo, hora: new Date().toLocaleTimeString("pt-BR", { hour: "2-digit", minute: "2-digit" }), gps: !!pos }); ls("rf.mont.h." + T, JSON.stringify(v.slice(-30))); hist(); $("#foto").value = ""; aviso(tipo === "sai" ? "Saída marcada. Bom trabalho!" : "Chegada marcada. A marcenaria já sabe."); }
-    else aviso(r.erro || "Não deu para marcar agora.", true);
-  };
-  $("#b-cheguei").addEventListener("click", (e) => marca("cheguei", e.currentTarget));
-  $("#b-sai").addEventListener("click", (e) => marca("sai", e.currentTarget));
+  if (b) b.addEventListener("input", () => { const q = b.value.trim().toLowerCase(); document.querySelectorAll(".pc").forEach((x) => { x.hidden = q && !x.dataset.b.includes(q); }); document.querySelectorAll(".mod").forEach((x) => { let n = x.nextElementSibling, vis = false; while (n && n.classList.contains("pc")) { if (!n.hidden) vis = true; n = n.nextElementSibling; } x.hidden = !!q && !vis; }); });
+  document.querySelectorAll("#lista [data-pc]").forEach((x) => x.addEventListener("click", () => abrePeca(D.pecas[+x.dataset.pc])));
+  const ac = $("#achar"), ar = $("#ach-r");
+  if (ac) {
+    const acha = () => {
+      const q = ac.value.trim(), qn = nrm(q); if (!q) { ar.innerHTML = ""; return []; }
+      const num = /^[0-9]+$/.test(q);
+      const l = (D.pecas || []).map((p, i) => [p, i]).filter(([p]) => num ? String(p.n) === q || String(p.uid || "").replace(/\D/g, "") === q : nrm(p.nome).includes(qn) || nrm(p.modulo).includes(qn) || String(p.uid || "").toLowerCase().includes(q.toLowerCase())).slice(0, 8);
+      ar.innerHTML = l.length ? l.map(([p, i]) => `<button class="ach-it" data-pc="${i}"><span class="n">${esc(p.n ?? "")}</span><span><b>${esc(p.nome)}</b><small>${esc(p.modulo || "")} · ${esc(p.medida)}</small></span><span class="mut">›</span></button>`).join("") : `<span class="mut">Nenhuma peça com "${esc(q)}".</span>`;
+      ar.querySelectorAll("[data-pc]").forEach((x) => x.addEventListener("click", () => { abrePeca(D.pecas[+x.dataset.pc]); ac.blur(); }));
+      return l;
+    };
+    ac.addEventListener("input", acha);
+    ac.addEventListener("keydown", (e) => { if (e.key === "Enter") { const l = acha(); if (l.length) { abrePeca(l[0][0]); ac.blur(); } } });
+  }
+  window.addEventListener("online", mandaM); mandaM();
 }
 
 const TIPOS_PT = { tomada: "Tomada", luz: "Ponto de luz", interruptor: "Interruptor", agua: "Água", esgoto: "Esgoto", gas: "Gás" };
@@ -208,14 +945,17 @@ function aviso(t, er) { let a = $("#aviso"); if (!a) { a = document.createElemen
 
 (async function () {
   if (!T) { $("#m").innerHTML = '<div class="card"><h2>Link incompleto</h2><p class="mut">Abra o link inteiro que a marcenaria mandou.</p></div>'; $("#emp").textContent = "RouterFlow"; return; }
-  const r = await post("link_ler");
-  if (!r.ok) { $("#emp").textContent = "RouterFlow"; $("#m").innerHTML = `<div class="card"><h2>Não deu para abrir</h2><p class="mut">${esc(r.erro || "Tente de novo em alguns minutos.")}</p></div>`; return; }
-  D = r.dados || {}; D.empresa = D.empresa || { nome: r.empresa };
+  // #demo, #demo-montador e #demo-erro: dados fictícios (demo.json, gerado por tools/site5/link_paginas.py), para conferir a página
+  const r = /^demo/.test(T) ? await fetch("demo.json").then((x) => x.json()).then((j) => j[T] || j.demo).catch(() => ({ ok: false, erro: "Sem o demo." })) : await post("link_ler");
+  if (!r.ok) { $("#emp").textContent = r.empresa || "RouterFlow"; $("#m").innerHTML = telaErro(r); document.title = r.empresa || "RouterFlow"; return; }
+  D = r.dados || {}; D.empresa = D.empresa || { nome: r.empresa }; D._montagem = r.montagem || {};
   topo(D);
   const tipo = r.tipo;
+  if (tipo === "cliente") document.body.classList.add("cl");
   $("#m").innerHTML = tipo === "montador" ? telaMontador(D) : tipo === "obra" ? telaObra(D) : telaCliente(D);
-  if (tipo === "montador") ligaMontador(D); else if (tipo === "obra") ligaObra();
-  liga3d(D);
+  if (tipo === "montador") ligaMontador(D); else if (tipo === "obra") ligaObra(); else ligaCliente(D);
+  visor3d($("#g3"), D.cena3d, tipo === "montador" ? (h) => { if (h && h.p) abrePeca(null, h.p); else if (FOCO.peca || FOCO.mod != null) { focoLimpa(); fechaFolha(); } } : null);
+  if (tipo === "montador") { pinta3d(); setTimeout(pinta3d, 400); }
 })();
 </script>
 </body></html>

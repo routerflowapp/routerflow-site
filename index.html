@@ -3,203 +3,407 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>RouterFlow: nesting e programa CNC para marcenarias com router</title>
-<meta name="description" content="Software para marcenarias com router CNC. Lê a lista de peças do projeto, monta as chapas com nesting, gera o DXF com furos e rasgos e o programa .nc por chapa, com etiquetas, mapa das chapas e ficha de produção. Windows, licença anual, sem plugin pago.">
+<title>RouterFlow: crie, corte e venda. Programa para marcenaria com router CNC</title>
+<meta name="description" content="Programa para marcenarias com router CNC. Crie o móvel em 3D ou traga a lista do Promob, monte as chapas com as sobras, confira cada passada no simulador e mande o programa para a router, sem CAM. 197 projetos prontos, etiquetas, caderno de montagem, anúncio para vender e orçamento com o custo de verdade. Windows, plano anual.">
 <link rel="canonical" href="https://www.routerflow.com.br/">
 <meta name="robots" content="index, follow, max-image-preview:large">
-<meta name="theme-color" content="#1f3a5f">
+<meta name="theme-color" content="#132846">
 <meta name="author" content="RouterFlow">
-<meta name="keywords" content="router cnc, marcenaria, nesting, plano de corte, dxf, g-code, programa cnc, móveis planejados, mdf, software para marcenaria, etiquetas de peças, mapa de chapas">
+<meta name="keywords" content="router cnc, marcenaria, programa para marcenaria, plano de corte, nesting, g-code, programa cnc, móveis planejados, mdf, projeto 3d, etiquetas de peças, orçamento de marcenaria">
 <meta property="og:type" content="website">
 <meta property="og:locale" content="pt_BR">
 <meta property="og:site_name" content="RouterFlow">
 <meta property="og:url" content="https://www.routerflow.com.br/">
-<meta property="og:title" content="RouterFlow: da lista de peças à router CNC">
-<meta property="og:description" content="Nesting por material, DXF com furos e rasgos, programa .nc por chapa, etiquetas, mapa das chapas e ficha de produção. Software para marcenarias com router CNC.">
-<meta property="og:image" content="https://www.routerflow.com.br/img/og.png">
+<meta property="og:title" content="RouterFlow: crie, corte e venda">
+<meta property="og:description" content="Do projeto à peça pronta, sem CAM. Programa para marcenaria com router CNC.">
+<meta property="og:image" content="https://www.routerflow.com.br/img/og5.png">
 <meta property="og:image:width" content="1200">
 <meta property="og:image:height" content="630">
-<meta property="og:image:alt" content="RouterFlow: da lista de peças à router CNC">
+<meta property="og:image:alt" content="RouterFlow: crie, corte e venda">
 <meta name="twitter:card" content="summary_large_image">
-<meta name="twitter:title" content="RouterFlow: da lista de peças à router CNC">
-<meta name="twitter:description" content="Software para marcenarias com router CNC: nesting, DXF, programa .nc, etiquetas, mapa das chapas e ficha de produção.">
-<meta name="twitter:image" content="https://www.routerflow.com.br/img/og.png">
+<meta name="twitter:title" content="RouterFlow: crie, corte e venda">
+<meta name="twitter:description" content="Do projeto à peça pronta, sem CAM. Programa para marcenaria com router CNC.">
+<meta name="twitter:image" content="https://www.routerflow.com.br/img/og5.png">
 <link rel="icon" href="img/logo.png">
 <link rel="apple-touch-icon" href="img/logo.png">
-<link rel="preload" as="image" href="img/app-projeto.png">
+<link rel="preload" as="image" href="img/app5-montador.png">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Manrope:wght@600;700;800&display=swap">
-<link rel="stylesheet" href="site.css?v=20261119">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Manrope:wght@600;700;800&display=swap">
+<link rel="stylesheet" href="site5.css?v=20261130">
 <script type="application/ld+json">
 {
-  "@context": "https://schema.org",
-  "@graph": [
+ "@context": "https://schema.org",
+ "@graph": [
+  {
+   "@type": "Organization",
+   "@id": "https://www.routerflow.com.br/#org",
+   "name": "RouterFlow",
+   "url": "https://www.routerflow.com.br/",
+   "logo": "https://www.routerflow.com.br/img/logo.png",
+   "email": "routerflowapp@gmail.com",
+   "telephone": "+55-34-99162-7276",
+   "areaServed": "BR",
+   "sameAs": [
+    "https://www.instagram.com/routerflow/",
+    "https://www.youtube.com/@routerflow"
+   ],
+   "contactPoint": [
     {
-      "@type": "Organization",
-      "@id": "https://www.routerflow.com.br/#org",
-      "name": "RouterFlow",
-      "url": "https://www.routerflow.com.br/",
-      "logo": "https://www.routerflow.com.br/img/logo.png",
-      "email": "routerflowapp@gmail.com",
-      "telephone": "+55-34-99162-7276",
-      "areaServed": "BR",
-      "sameAs": ["https://www.instagram.com/routerflow/", "https://www.youtube.com/@routerflow"],
-      "contactPoint": [{
-        "@type": "ContactPoint",
-        "contactType": "sales",
-        "telephone": "+55-34-99162-7276",
-        "email": "routerflowapp@gmail.com",
-        "availableLanguage": "Portuguese",
-        "url": "https://wa.me/5534991627276"
-      }]
-    },
-    {
-      "@type": "WebSite",
-      "@id": "https://www.routerflow.com.br/#site",
-      "url": "https://www.routerflow.com.br/",
-      "name": "RouterFlow",
-      "inLanguage": "pt-BR",
-      "publisher": { "@id": "https://www.routerflow.com.br/#org" }
-    },
-    {
-      "@type": "SoftwareApplication",
-      "@id": "https://www.routerflow.com.br/#app",
-      "name": "RouterFlow",
-      "alternateName": "RouterFlow, da lista de peças à router CNC",
-      "url": "https://www.routerflow.com.br/",
-      "image": "https://www.routerflow.com.br/img/og.png",
-      "screenshot": [
-        "https://www.routerflow.com.br/img/app-projeto.png",
-        "https://www.routerflow.com.br/img/app-router.png",
-        "https://www.routerflow.com.br/img/app-producao.png"
-      ],
-      "description": "Software para marcenarias com router CNC: lê a lista de peças do software de projeto, monta as chapas de cada material com nesting, aproveita as sobras do estoque, gera o DXF com furos, rasgos e verso e o programa .nc de cada chapa, e imprime etiquetas, mapa das chapas e ficha de produção.",
-      "applicationCategory": "BusinessApplication",
-      "applicationSubCategory": "CAD/CAM para marcenaria",
-      "operatingSystem": "Windows 10, Windows 11",
-      "inLanguage": "pt-BR",
-      "downloadUrl": "https://www.routerflow.com.br/#baixar",
-      "installUrl": "https://github.com/routerflowapp/routerflow-site/releases/latest",
-      "featureList": [
-        "Nesting por material com doze estratégias e uso das sobras do estoque",
-        "DXF por material com contorno, furos, rasgos e verso",
-        "Programa .nc por chapa para a router, sem CAM",
-        "Conferir e simular: simulador 3D com veredito, verificações de segurança e tradução do G-code",
-        "Etiquetas, mapa das chapas e ficha de produção com o nome do cliente",
-        "Perfis de máquina e importação de pós-processador .pp do Aspire",
-        "Produção (modo operador) e gerenciamento de sobras"
-      ],
-      "offers": {
-        "@type": "Offer",
-        "price": "2899.00",
-        "priceCurrency": "BRL",
-        "priceValidUntil": "2027-12-31",
-        "availability": "https://schema.org/InStock",
-        "url": "https://www.routerflow.com.br/#preco",
-        "description": "Licença anual com 2 computadores da mesma empresa. PIX à vista com 10% de desconto (R$ 2.609,10). Cartão de crédito em até 12x, com o acréscimo da operadora. Computador a mais: R$ 1.449,50 por ano.",
-        "seller": { "@id": "https://www.routerflow.com.br/#org" }
-      },
-      "publisher": { "@id": "https://www.routerflow.com.br/#org" }
-    },
-    {
-      "@type": "HowTo",
-      "@id": "https://www.routerflow.com.br/#howto",
-      "name": "Como levar a lista de peças até a router CNC com o RouterFlow",
-      "totalTime": "PT5M",
-      "step": [
-        { "@type": "HowToStep", "name": "Projeto: escolha os arquivos", "text": "Importe o CSV exportado pelo software de projeto ou uma lista simples de peças. Vários arquivos de uma vez entram nas mesmas chapas." },
-        { "@type": "HowToStep", "name": "Chapa e máquina", "text": "Escolha a máquina (mesa, vácuo, ferramentas e pós-processador), diga se as peças ficam em pé ou deitadas e em qual canto está o zero." },
-        { "@type": "HowToStep", "name": "Gerar chapas", "text": "As peças são separadas por material e montadas com nesting, usando antes as sobras do estoque quando marcado. Sai um DXF por material e um programa .nc por chapa." },
-        { "@type": "HowToStep", "name": "Ajustar", "text": "Arraste peças, gire, troque de chapa, marque áreas com defeito e regrave tudo junto." },
-        { "@type": "HowToStep", "name": "Conferir e simular", "text": "Simule cada programa em 3D antes de cortar: a fresa anda pela chapa e o veredito confere profundidade, mesa, rápidos e spindle." },
-        { "@type": "HowToStep", "name": "Produção", "text": "Siga a lista das chapas na ordem de corte, salve o programa no pendrive ou numa pasta (ou envie pela rede) e marque a chapa como feita." },
-        { "@type": "HowToStep", "name": "Sobras", "text": "A router corta a sobra alinhada, sai etiqueta e ela entra no estoque para o próximo projeto." }
-      ]
-    },
-    {
-      "@type": "FAQPage",
-      "@id": "https://www.routerflow.com.br/#faq",
-      "mainEntity": [
-        { "@type": "Question", "name": "O RouterFlow funciona com o CSV do Promob?", "acceptedAnswer": { "@type": "Answer", "text": "Sim. Ele lê o CSV do plano de corte exportado pelo Promob, com o contorno de cada peça, as fitas de borda, os furos, os rasgos, o cliente e o ambiente. Não precisa de plugin pago nem de internet para exportar. Também aceita uma lista simples de peças de qualquer outro software." } },
-        { "@type": "Question", "name": "Preciso do Aspire ou de outro CAM?", "acceptedAnswer": { "@type": "Answer", "text": "Não. O RouterFlow gera o programa .nc de cada chapa direto para a router, com furos, rasgos e contornos. Quem prefere continuar no Aspire ou em outro CAM usa o DXF por material, que sai com as layers no padrão de sempre." } },
-        { "@type": "Question", "name": "Funciona na minha router?", "acceptedAnswer": { "@type": "Answer", "text": "O programa sai pelo pós-processador da sua máquina. Há modelos prontos para Inmes, Mach3, GRBL e Fanuc, e você pode importar o arquivo .pp do Aspire que já usa. O modo corte no ar serve para o primeiro teste com a fresa elevada, sem chapa." } },
-        { "@type": "Question", "name": "Precisa de internet para usar?", "acceptedAnswer": { "@type": "Answer", "text": "Não para trabalhar. A licença é confirmada pela internet de vez em quando e as atualizações são baixadas pelo próprio programa, mas gerar chapas, DXF e programas funciona sem conexão." } },
-        { "@type": "Question", "name": "Quanto custa o RouterFlow?", "acceptedAnswer": { "@type": "Answer", "text": "R$ 2.899 por ano, com 2 computadores da mesma empresa, uma cobrança só por ano. No PIX à vista tem 10% de desconto, R$ 2.609,10. No cartão de crédito, em até 12x com o acréscimo da operadora do cartão. Cada computador a mais na mesma empresa custa R$ 1.449,50 por ano. Atualizações e suporte pelo WhatsApp incluídos." } },
-        { "@type": "Question", "name": "Quantos computadores posso usar?", "acceptedAnswer": { "@type": "Answer", "text": "A licença vale para 2 computadores da mesma empresa, normalmente o do projeto e o da máquina. Cada computador a mais custa R$ 1.449,50 por ano." } },
-        { "@type": "Question", "name": "Tem mensalidade ou adesão?", "acceptedAnswer": { "@type": "Answer", "text": "Não. É uma cobrança só por ano, com atualizações e suporte incluídos, sem adesão e sem módulo extra." } },
-        { "@type": "Question", "name": "Como ativo a licença?", "acceptedAnswer": { "@type": "Answer", "text": "Instale, abra Ajuda, Licença, e copie o código da máquina. Envie pelo WhatsApp com a razão social, o CNPJ, o e-mail e o telefone da empresa. Você recebe a chave, cola e clica em Ativar. Sem cadastro." } },
-        { "@type": "Question", "name": "Como peço ajuda?", "acceptedAnswer": { "@type": "Answer", "text": "Dentro do programa, em Ajuda: o manual com busca e a aba Suporte, com o WhatsApp do Consultor RouterFlow e o botão que manda o projeto aberto para ele olhar do mesmo jeito que você vê." } },
-        { "@type": "Question", "name": "Quais os requisitos?", "acceptedAnswer": { "@type": "Answer", "text": "Windows 10 ou 11, 64 bits. O instalador cuida do componente WebView2 do Windows, se faltar. Funciona no computador do projeto e no computador da máquina." } }
-      ]
+     "@type": "ContactPoint",
+     "contactType": "sales",
+     "telephone": "+55-34-99162-7276",
+     "email": "routerflowapp@gmail.com",
+     "availableLanguage": "Portuguese",
+     "url": "https://wa.me/5534991627276"
     }
-  ]
+   ]
+  },
+  {
+   "@type": "WebSite",
+   "@id": "https://www.routerflow.com.br/#site",
+   "url": "https://www.routerflow.com.br/",
+   "name": "RouterFlow",
+   "inLanguage": "pt-BR",
+   "publisher": {
+    "@id": "https://www.routerflow.com.br/#org"
+   }
+  },
+  {
+   "@type": "SoftwareApplication",
+   "@id": "https://www.routerflow.com.br/#app",
+   "name": "RouterFlow",
+   "alternateName": "RouterFlow, crie, corte e venda",
+   "url": "https://www.routerflow.com.br/",
+   "image": "https://www.routerflow.com.br/img/og5.png",
+   "screenshot": [
+    "https://www.routerflow.com.br/img/app5-montador.png",
+    "https://www.routerflow.com.br/img/app5-simulador.png",
+    "https://www.routerflow.com.br/img/app5-prontos.png",
+    "https://www.routerflow.com.br/img/app5-vender.png"
+   ],
+   "description": "Programa para marcenarias com router CNC. Crie o móvel em 3D ou traga a lista do Promob, monte as chapas com as sobras, confira cada passada no simulador e mande o programa para a router, sem CAM. 197 projetos prontos, etiquetas, caderno de montagem, anúncio para vender e orçamento com o custo de verdade. Windows, plano anual.",
+   "applicationCategory": "BusinessApplication",
+   "applicationSubCategory": "CAD/CAM para marcenaria",
+   "operatingSystem": "Windows 10, Windows 11",
+   "inLanguage": "pt-BR",
+   "downloadUrl": "https://www.routerflow.com.br/#baixar",
+   "installUrl": "https://github.com/routerflowapp/routerflow-site/releases/latest",
+   "featureList": [
+    "Criar em 3D: cozinha, móvel e peça, também pela foto, pelo PDF ou contando por escrito",
+    "197 projetos prontos por encaixe, na espessura da chapa",
+    "Encaixe das peças nas chapas com as sobras do estoque",
+    "Programa .nc por chapa para 11 tipos de comando de router, sem CAM",
+    "Simulador 3D com a ordem do corte e conferência antes de mandar",
+    "Etiquetas com QR, mapa das chapas e caderno de montagem",
+    "Estação da router, celular do operador e controle por etapa",
+    "Anúncio para marketplaces, pedidos e datas que vendem",
+    "Clientes, orçamentos, recebimentos, metas, entrega e garantia"
+   ],
+   "offers": {
+    "@type": "Offer",
+    "price": "2899.00",
+    "priceCurrency": "BRL",
+    "priceValidUntil": "2027-12-31",
+    "availability": "https://schema.org/InStock",
+    "url": "https://www.routerflow.com.br/#preco",
+    "description": "Plano anual com 2 computadores da mesma empresa. PIX com 10% de desconto (R$ 2.609,10). Cartão: R$ 2.899 ou 12x de R$ 241,58, a parcela pode ter o acréscimo da operadora. 7 dias de garantia. Computador a mais: R$ 1.449,50 por ano.",
+    "seller": {
+     "@id": "https://www.routerflow.com.br/#org"
+    }
+   },
+   "publisher": {
+    "@id": "https://www.routerflow.com.br/#org"
+   }
+  },
+  {
+   "@type": "HowTo",
+   "@id": "https://www.routerflow.com.br/#howto",
+   "name": "Do projeto à peça pronta com o RouterFlow",
+   "totalTime": "PT10M",
+   "step": [
+    {
+     "@type": "HowToStep",
+     "position": 1,
+     "name": "Traga a lista ou crie",
+     "text": "CSV do Promob, planilha, foto ou o Criar"
+    },
+    {
+     "@type": "HowToStep",
+     "position": 2,
+     "name": "Encaixe nas chapas",
+     "text": "Com as sobras do estoque"
+    },
+    {
+     "@type": "HowToStep",
+     "position": 3,
+     "name": "Confira no simulador",
+     "text": "Furo, rasgo e contorno, na ordem"
+    },
+    {
+     "@type": "HowToStep",
+     "position": 4,
+     "name": "Mande para a router",
+     "text": "Pendrive, rede ou a estação"
+    },
+    {
+     "@type": "HowToStep",
+     "position": 5,
+     "name": "Etiquete e monte",
+     "text": "Etiqueta por peça e caderno de montagem"
+    }
+   ]
+  },
+  {
+   "@type": "FAQPage",
+   "@id": "https://www.routerflow.com.br/#faq",
+   "mainEntity": [
+    {
+     "@type": "Question",
+     "name": "Funciona com a minha router?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "Funciona com os 11 tipos de comando mais usados no Brasil: DDCS (INMES), Syntec, Weihong, Mach3, GRBL, Fanuc e outros. Se você já usa o Aspire, o RouterFlow lê o seu pós-processador e escreve igual."
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "Preciso saber desenhar em 3D?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "Não. Traga a lista do seu programa de projeto, digite numa tabela, escolha um pronto ou conte o móvel por escrito, que o RouterFlow monta no 3D. Quem quiser desenhar arrasta os módulos para a parede no Criar."
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "Funciona sem internet?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "Funciona. A internet só é usada para ativar e para confirmar a licença de tempos em tempos. O trabalho do dia fica no seu computador."
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "Posso usar a lista do Promob?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "Pode. Exporte a lista de peças como já faz e abra no RouterFlow. Planilhas e listas de outros programas também entram: você aponta as colunas uma vez e ele lembra."
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "Quantos computadores entram no plano?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "Dois computadores da mesma empresa. Do terceiro em diante, R$ 1.449,50 por ano cada. O celular e o tablet da oficina não contam: eles abrem pela rede do computador."
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "E se eu precisar de ajuda?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "Pelo WhatsApp, de segunda a sexta, das 8h às 18h, com acesso remoto pelo AnyDesk quando precisar. Máquina parada tem prioridade."
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "E se eu não gostar?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "Você tem 7 dias de garantia: comprou pela internet e não gostou, peça em até 7 dias da compra e devolvemos o valor, pelo mesmo meio de pagamento. E antes de comprar dá para testar 10 dias grátis, com tudo liberado."
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "Meus projetos ficam presos no RouterFlow?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "Não. Os projetos, as listas e os programas ficam no seu computador, numa pasta sua. O RouterFlow exporta os desenhos em DXF e as listas em CSV, e o programa da router (.nc) é texto comum, que qualquer máquina lê."
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "Roda no meu computador?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "Roda no Windows 10 ou 11, de 64 bits. Não precisa de placa de vídeo dedicada: o 3D funciona com o vídeo da própria placa-mãe, e onde o computador não desenha em 3D o RouterFlow mostra a chapa e o simulador em planta. O instalador cuida do resto."
+     }
+    }
+   ]
+  }
+ ]
 }
 </script>
 </head>
-<body>
-<a class="skip" href="#main">Ir para o conteúdo</a>
-<header class="top">
-  <a class="brand" href="#" aria-label="RouterFlow, página inicial"><img src="img/logo.png" alt="" width="34" height="34"><span>RouterFlow</span></a>
-  <button class="menu-btn" id="menu-btn" aria-label="Abrir o menu" aria-expanded="false" aria-controls="menu">Menu</button>
-  <nav id="menu" aria-label="Seções do site">
-    <a href="#videos">Vídeos</a>
-    <a href="#como">Como funciona</a>
-    <a href="#recursos">Recursos</a>
-    <a href="#preco">Preço</a>
-    <a href="#faq">Dúvidas</a>
-    <a href="manual.html">Manual</a>
-    <a href="#baixar">Baixar</a>
-    <a href="#contato" class="cta">Falar no WhatsApp</a>
-  </nav>
+<body class="s5">
+<a class="pular" href="#conteudo">Pular para o conteúdo</a>
+<header class="hero" id="topo">
+ <div class="top5 escuro"><div class="w">
+  <a class="marca" href="index.html" aria-label="RouterFlow, página inicial"><svg width="36" height="36" viewBox="0 0 64 64" aria-hidden="true"><rect width="64" height="64" rx="14" fill="#1f3a5f"/><path d="M21 49 V15 H35 A9 9 0 0 1 35 33 H29 L42 48" fill="none" stroke="#eef3fa" stroke-width="7" stroke-linecap="round" stroke-linejoin="round"/><circle cx="21" cy="49" r="1.7" fill="#1f3a5f"/><circle cx="43" cy="49" r="9.5" fill="rgba(34,197,94,.28)"/><circle cx="43" cy="49" r="6.3" fill="#22c55e"/></svg><span>Router<i>Flow</i></span></a>
+  <nav class="nav5" id="menu" aria-label="Seções"><a href="#como">Como funciona</a><a href="#prontos">Prontos</a><a href="#recursos">Recursos</a><a href="#preco">Preço</a><a href="#videos">Vídeos</a><a href="manual.html">Ajuda</a><a class="b v so-menu" href="#teste">Quero o teste grátis</a><a class="b c so-menu" href="https://wa.me/5534991627276?text=Ol%C3%A1%2C%20quero%20contratar%20o%20RouterFlow" target="_blank" rel="noopener">Falar no WhatsApp</a></nav>
+  <a class="b v top-cta" href="#teste">Quero o teste grátis</a>
+  <button type="button" class="menu5" id="menu-btn" aria-expanded="false" aria-controls="menu"><span class="abre">Menu</span><span class="fecha">Fechar</span></button>
+ </div></div>
+ <div class="w hero-g">
+  <div class="hero-tx">
+   <span class="eb">Programa para marcenaria com router CNC</span>
+   <h1>Crie, corte<br>e venda.</h1>
+   <p class="hero-lead">Do projeto à peça pronta, sem CAM. <span class="so-pc">Chapas montadas, programa da router conferido, etiquetas e o anúncio para vender.</span></p>
+   <div class="bts"><a class="b v grande" href="#teste">Quero o teste grátis</a><a class="b cl grande" href="#videos">Ver funcionando, 1 minuto</a></div>
+   <div class="cel so-cel" role="note"><b>Está no celular?</b> O RouterFlow roda no Windows. Receba o link para abrir no computador da oficina:
+    <form class="cel-f" id="cel-f" novalidate><label class="pular" for="cel-email">Seu e-mail</label><input id="cel-email" type="email" inputmode="email" autocomplete="email" placeholder="seu e-mail" required><button type="submit" id="cel-bt">Mandar o link</button></form>
+    <span class="cel-m" id="cel-m" aria-live="polite"></span>
+    <span class="cel-ou">Ou <a href="https://wa.me/?text=RouterFlow%2C%20baixar%20no%20computador%20da%20oficina%3A%20https%3A%2F%2Fwww.routerflow.com.br%2F%23baixar" target="_blank" rel="noopener">mande o link pelo WhatsApp</a> para você mesmo.</span></div>
+   <dl class="nums">
+    <div><dt>197</dt><dd>projetos prontos</dd></div>
+    <div><dt>71</dt><dd>modelos para criar</dd></div>
+    <div><dt>11</dt><dd>tipos de comando de router</dd></div>
+   </dl>
+  </div>
+  <div class="janela"><div class="jan-b"><span></span><span></span><span></span><b>RouterFlow</b><i>Ana Souza, Cozinha</i></div>
+   <img src="img/app5-montador.png" alt="O Criar do RouterFlow: a cozinha em L montada em 3D, com as cotas do módulo escolhido e as medidas ao lado" width="1440" height="900"></div>
+ </div>
 </header>
 
-<main id="main">
-<section class="hero" aria-labelledby="h-hero">
-  <p class="kicker">Para marcenarias com router CNC</p>
-  <h1 id="h-hero">Da lista de peças à router. Sem digitar peça, sem plugin, sem CAM.</h1>
-  <p class="lead">Exporte a lista do seu software de projeto, ou crie as peças e o ambiente aqui mesmo. O RouterFlow monta as chapas, gera o programa pronto para a sua router, confere no simulador e imprime as etiquetas. Tudo com o nome do cliente, em minutos.</p>
-  <div class="actions">
-    <a class="btn teste" href="https://wa.me/5534991627276?text=Ol%C3%A1%2C%20vim%20pelo%20panfleto%20e%20quero%20o%20teste%20gr%C3%A1tis%20do%20RouterFlow.%20Marcenaria%3A%20____%20.%20C%C3%B3digo%20da%20m%C3%A1quina%3A%20RF-" target="_blank" rel="noopener"><svg viewBox="0 0 24 24" width="22" height="22" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="8" width="18" height="4" rx="1"/><path d="M5 12v8h14v-8M12 8v12M7.5 8a2.5 2.5 0 1 1 4.5-1.5C12 8 12 8 12 8M16.5 8a2.5 2.5 0 1 0-4.5-1.5"/></svg>Quero o teste grátis</a>
-    <a class="btn go" href="https://wa.me/5534991627276?text=Ol%C3%A1%2C%20quero%20ver%20o%20RouterFlow%20funcionando%20com%20um%20projeto%20meu" target="_blank" rel="noopener">Ver funcionando com um projeto meu</a>
-    <a class="btn ghost" href="#baixar">Baixar o instalador</a>
+<main id="conteudo">
+<section class="sec cinza" id="recursos" aria-labelledby="h-mundos">
+ <div class="w">
+  <span class="eb azul">Um programa, cinco mundos</span>
+  <h2 class="h2" id="h-mundos">Tudo que a marcenaria faz, cada coisa no seu lugar</h2>
+  <p class="lead">Cada mundo tem a sua cor e uma porta grande no Início. Ninguém se perde, nem quem está começando.</p>
+  <div class="mundos">
+    <article class="mundo m-cr">
+     <div class="mundo-t"><span class="mundo-i" aria-hidden="true">C</span><h3>Criar</h3></div>
+     <p>A cozinha em 3D, do jeito que o cliente vai ver, sem precisar ser projetista.</p>
+     <ul><li>Arraste o módulo para a parede</li><li>Por dentro: gavetas, portas e prateleiras</li><li>Da foto, do PDF, da obra medida ou contando por escrito</li></ul>
+    </article>
+    <article class="mundo m-pr">
+     <div class="mundo-t"><span class="mundo-i" aria-hidden="true">P</span><h3>Prontos</h3></div>
+     <p>197 projetos testados, prontos para cortar e vender.</p>
+     <ul><li>Mesa provençal, torre de doces, cama casinha</li><li>Muda a medida e a chapa, o resto acompanha</li><li>Guarde as suas versões</li></ul>
+    </article>
+    <article class="mundo m-of">
+     <div class="mundo-t"><span class="mundo-i" aria-hidden="true">O</span><h3>Oficina</h3></div>
+     <p>Do encaixe na chapa ao programa da router, conferido antes de cortar.</p>
+     <ul><li>Chapas com as sobras guardadas</li><li>Simulador: começa aqui, termina aqui</li><li>Cada um marca o que fez, pelo celular ou pela etiqueta</li></ul>
+    </article>
+    <article class="mundo m-vd">
+     <div class="mundo-t"><span class="mundo-i" aria-hidden="true">V</span><h3>Vender</h3></div>
+     <p>O anúncio pronto para o Mercado Livre, a Shopee e o Elo7.</p>
+     <ul><li>Título, descrição e fotos do 3D</li><li>Preço com a taxa e o frete</li><li>Embalagem e manual de montagem</li></ul>
+    </article>
+    <article class="mundo m-ng">
+     <div class="mundo-t"><span class="mundo-i" aria-hidden="true">N</span><h3>Negócio</h3></div>
+     <p>Do orçamento à entrega, sabendo quanto sobra de cada projeto.</p>
+     <ul><li>Orçamento em PDF, pronto para o WhatsApp</li><li>Custo de verdade: chapa, fita, ferragem e máquina</li><li>Metas do mês, entrega e garantia</li></ul>
+    </article>
   </div>
-  <p class="fine">Mande o CSV de um projeto seu pelo WhatsApp e receba as chapas e os programas prontos. Windows 10 ou 11.</p>
-  <p class="fine">Veio pelo panfleto? Clique em <b>Quero o teste grátis</b>, baixe, instale e mande o código da máquina que aparece no programa.</p>
-  <div class="cel" role="note">
-    <p><b>Está no celular?</b> O RouterFlow é para Windows. Salve este endereço e baixe no computador da oficina, ou mande o link para você mesmo.</p>
-    <a class="btn ghost" href="https://wa.me/?text=RouterFlow%2C%20baixar%20no%20computador%20da%20oficina%3A%20https%3A%2F%2Fwww.routerflow.com.br" target="_blank" rel="noopener">Enviar o link para mim</a>
-  </div>
-  <div class="hero-pills">
-    <span>Nesting por material</span><span>Programa .nc por chapa</span><span>Simulador 3D com veredito</span><span>Gerador com 68 modelos</span><span>Montador de ambiente</span><span>Etiquetas e produção</span>
-  </div>
+ </div>
 </section>
-<div class="hero-shot-wrap">
-  <img class="hero-shot zoom" src="img/app-projeto.png" alt="RouterFlow: chapa de MDF com as peças encaixadas, eixos da máquina e os botões de etiquetas, mapa, ficha e router" width="2560" height="1640" fetchpriority="high">
-  <div class="stats">
-    <div><b>68</b><span>modelos de peça pelas medidas</span></div>
-    <div><b>86</b><span>projetos prontos na vitrine</span></div>
-    <div><b>9</b><span>comandos de router atendidos</span></div>
-    <div><b>1</b><span>valor por ano, tudo incluído</span></div>
+
+<section class="sec" id="como" aria-labelledby="h-como">
+ <div class="w">
+  <div class="centro"><span class="eb azul">Como funciona</span><h2 class="h2" id="h-como">Começa aqui, termina na peça pronta</h2></div>
+  <ol class="passos"><li class=""><span class="ps-n">1</span><b>Traga a lista ou crie</b><span>CSV do Promob, planilha, foto ou o Criar</span></li><li class=""><span class="ps-n">2</span><b>Encaixe nas chapas</b><span>Com as sobras do estoque</span></li><li class=""><span class="ps-n">3</span><b>Confira no simulador</b><span>Furo, rasgo e contorno, na ordem</span></li><li class=""><span class="ps-n">4</span><b>Mande para a router</b><span>Pendrive, rede ou a estação</span></li><li class="fim"><span class="ps-n">5</span><b>Etiquete e monte</b><span>Etiqueta por peça e caderno de montagem</span></li></ol>
+ </div>
+</section>
+
+<section class="sec creme" id="prontos" aria-labelledby="h-prontos">
+ <div class="w">
+  <div class="sec-topo">
+   <div><span class="eb pr">Prontos</span><h2 class="h2" id="h-prontos">197 projetos para cortar hoje e vender amanhã</h2>
+    <p class="lead">Testados, por encaixe, na espessura da sua chapa. Escolha, ajuste a medida e mande para a router.</p></div>
+   <a class="b c pr" href="manual.html#prontos-escolher-conferir-a-medida-e-cortar">Ver como funcionam os prontos</a>
   </div>
-</div>
+  <div class="chips" role="group" aria-label="Filtrar os prontos"><button type="button" class="chip on" data-g="Todos" aria-pressed="true">Todos</button><button type="button" class="chip" data-g="Festa" aria-pressed="false">Festa</button><button type="button" class="chip" data-g="Infantil" aria-pressed="false">Infantil</button><button type="button" class="chip" data-g="Casa" aria-pressed="false">Casa</button><button type="button" class="chip" data-g="Móveis" aria-pressed="false">Móveis</button></div>
+  <div class="tiles"><figure class="tile" data-g="Festa"><div class="img"><img src="img/prontos/mesa_provencal.jpg" alt="Mesa provençal" width="360" height="270" loading="lazy"></div><figcaption><b>Mesa provençal</b><span>Festa, por encaixe</span></figcaption></figure><figure class="tile" data-g="Festa"><div class="img"><img src="img/prontos/torre_doces.jpg" alt="Torre de doces" width="360" height="270" loading="lazy"></div><figcaption><b>Torre de doces</b><span>Festa, 3 andares</span></figcaption></figure><figure class="tile" data-g="Infantil"><div class="img"><img src="img/prontos/cama_casinha.jpg" alt="Cama casinha" width="360" height="270" loading="lazy"></div><figcaption><b>Cama casinha</b><span>Infantil, solteiro ou mini</span></figcaption></figure><figure class="tile" data-g="Infantil"><div class="img"><img src="img/prontos/estante_infantil.jpg" alt="Estante de livros" width="360" height="270" loading="lazy"></div><figcaption><b>Estante de livros</b><span>Infantil, por encaixe</span></figcaption></figure><figure class="tile" data-g="Móveis"><div class="img"><img src="img/prontos/banco_waffle.jpg" alt="Banco de lâminas" width="360" height="270" loading="lazy"></div><figcaption><b>Banco de lâminas</b><span>Lâminas sobre espinhas</span></figcaption></figure><figure class="tile" data-g="Casa"><div class="img"><img src="img/prontos/adega.jpg" alt="Adega de parede" width="360" height="270" loading="lazy"></div><figcaption><b>Adega de parede</b><span>6 garrafas</span></figcaption></figure><figure class="tile" data-g="Casa"><div class="img"><img src="img/prontos/caixa_tampa.jpg" alt="Caixa com tampa" width="360" height="270" loading="lazy"></div><figcaption><b>Caixa com tampa</b><span>Presente e organização</span></figcaption></figure><figure class="tile" data-g="Infantil"><div class="img"><img src="img/prontos/escadinha.jpg" alt="Escadinha infantil" width="360" height="270" loading="lazy"></div><figcaption><b>Escadinha infantil</b><span>Para a pia e o banheiro</span></figcaption></figure></div>
+ </div>
+</section>
+
+<section class="sec escuro" id="oficina" aria-labelledby="h-oficina">
+ <div class="w duas">
+  <div class="tx">
+   <span class="eb verde">Oficina</span>
+   <h2 class="h2" id="h-oficina">Veja cada passada antes de ligar a router</h2>
+   <p>O simulador mostra a ordem: onde começa, cada furo, rasgo e contorno, e onde termina. Simule só os furos, só os rasgos ou a chapa inteira. O programa é conferido sozinho: peça que bate e ferramenta sem medida aparecem antes do corte.</p>
+   <ul class="inc">
+    <li><svg width="18" height="18" viewBox="0 0 20 20" aria-hidden="true"><circle cx="10" cy="10" r="10" fill="#4ade80" opacity=".14"/><path d="M6 10.4l2.6 2.6L14 7.6" fill="none" stroke="#4ade80" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/></svg><span>Programa para INMES, Syntec, Weihong, Mach3, GRBL e mais</span></li>
+    <li><svg width="18" height="18" viewBox="0 0 20 20" aria-hidden="true"><circle cx="10" cy="10" r="10" fill="#4ade80" opacity=".14"/><path d="M6 10.4l2.6 2.6L14 7.6" fill="none" stroke="#4ade80" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/></svg><span>Produção no celular: o operador marca a chapa feita</span></li>
+    <li><svg width="18" height="18" viewBox="0 0 20 20" aria-hidden="true"><circle cx="10" cy="10" r="10" fill="#4ade80" opacity=".14"/><path d="M6 10.4l2.6 2.6L14 7.6" fill="none" stroke="#4ade80" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/></svg><span>Sobra cortada e guardada no estoque</span></li>
+   </ul>
+  </div>
+  <figure class="quadro-esc"><img src="img/app5-simulador.png" alt="Simulador do RouterFlow: a chapa na mesa da router em 3D, a ordem dos cortes numerada e o veredito Pode cortar" width="2560" height="1640" loading="lazy">
+   <figcaption><span class="pl" aria-hidden="true"></span>Contorno da P4, 9 de 17. Pode cortar: 9 conferências, nenhuma ferramenta entra em outra peça.</figcaption></figure>
+ </div>
+</section>
+
+<section class="sec lilas" id="vender" aria-labelledby="h-vender">
+ <div class="w duas lado-d">
+  <div class="tx">
+   <span class="eb vd">Vender</span>
+   <h2 class="h2" id="h-vender">Cortou? O anúncio já está pronto</h2>
+   <p class="lead">Título no tamanho de cada canal, descrição, ficha técnica, fotos do 3D com fundo branco e o preço que cobre a chapa, a máquina, a taxa e o frete. Também a caixa, a etiqueta do volume e o manual de montagem para o cliente.</p>
+   <div class="chips mudo"><span class="chip">Mercado Livre</span><span class="chip">Shopee</span><span class="chip">Elo7</span><span class="chip">Amazon</span><span class="chip">WhatsApp</span></div>
+  </div>
+  <div class="anuncio">
+   <div class="an-foto"><img src="img/prontos/torre_doces.jpg" alt="Torre de doces de três andares em 3D" width="360" height="270" loading="lazy"></div>
+   <div class="an-tx">
+    <span class="an-cap">Mercado Livre, 58 de 60 letras</span>
+    <b class="an-tit">Torre de Doces 3 Andares MDF Branco Festa Encaixe Sem Parafuso</b>
+    <div class="an-l"><span>Custo</span><b>R$ 38,40</b></div>
+    <div class="an-l"><span>Taxa e frete</span><b>R$ 31,10</b></div>
+    <div class="an-l tot"><span>Vender por</span><b>R$ 129,90</b></div>
+   </div>
+  </div>
+ </div>
+</section>
+
+<section class="sec menta" id="negocio" aria-labelledby="h-negocio">
+ <div class="w duas lado-d">
+  <div class="tx">
+   <span class="eb ng">Negócio</span>
+   <h2 class="h2" id="h-negocio">Do orçamento ao dinheiro na conta</h2>
+   <p class="lead">O orçamento sai do próprio projeto, com o custo de verdade, em PDF para mandar no WhatsApp. O andamento também vai pelo WhatsApp, e você vê quanto sobra, quando entrega e quanto falta para a meta do mês.</p>
+   <ul class="inc">
+    <li><svg width="18" height="18" viewBox="0 0 20 20" aria-hidden="true"><circle cx="10" cy="10" r="10" fill="#0f766e" opacity=".14"/><path d="M6 10.4l2.6 2.6L14 7.6" fill="none" stroke="#0f766e" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/></svg><span>Tabela de preços que acompanha o preço da chapa</span></li>
+    <li><svg width="18" height="18" viewBox="0 0 20 20" aria-hidden="true"><circle cx="10" cy="10" r="10" fill="#0f766e" opacity=".14"/><path d="M6 10.4l2.6 2.6L14 7.6" fill="none" stroke="#0f766e" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/></svg><span>Dia da entrega com a ordem de carregar o caminhão</span></li>
+    <li><svg width="18" height="18" viewBox="0 0 20 20" aria-hidden="true"><circle cx="10" cy="10" r="10" fill="#0f766e" opacity=".14"/><path d="M6 10.4l2.6 2.6L14 7.6" fill="none" stroke="#0f766e" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/></svg><span>Certificado de garantia e lembrete da regulagem</span></li>
+   </ul>
+  </div>
+  <div class="negocio">
+   <div class="ng-t"><b>Cozinha da Ana Souza</b><span class="selo">Aprovado</span></div>
+   <ol class="ng-et"><li class="ok"><span></span>Orçado</li><li class="ok"><span></span>Aprovado</li><li class="ok"><span></span>Cortando</li><li class=""><span>4</span>Entregue</li><li class=""><span>5</span>Pago</li></ol>
+   <div class="ng-num"><div><span>Vendido por</span><b class="">R$ 9.475</b></div><div><span>Custo real</span><b class="">R$ 5.640</b></div><div><span>Sobra</span><b class="ng">R$ 3.835</b></div></div>
+   <div class="ng-meta"><div><span>Meta de novembro</span><b>R$ 25.200 de R$ 30.000</b></div><div class="barra"><span style="width: 84%"></span></div></div>
+  </div>
+ </div>
+</section>
+
+<section class="sec" id="conectada" aria-labelledby="h-conectada">
+ <div class="w">
+  <span class="eb of">A oficina conectada</span>
+  <h2 class="h2" id="h-conectada">O escritório, a router e a obra falando a mesma língua</h2>
+  <p class="lead">O projeto sai do escritório e chega na máquina sem pendrive perdido. Cada funcionário marca o que fez em cada posto, e o dono sabe como está tudo sem precisar perguntar.</p>
+  <div class="cxs"><article class="cx m-of"><div class="cx-i"><svg width="190" height="120" viewBox="0 0 190 120" aria-hidden="true"><rect x="20" y="70" width="150" height="34" rx="4" fill="#cbd5e1"/><rect x="30" y="40" width="130" height="12" rx="3" fill="#475569"/><rect x="88" y="50" width="14" height="22" fill="#1f3a5f"/><rect x="118" y="8" width="62" height="42" rx="5" fill="#15202f"/><rect x="124" y="14" width="50" height="26" fill="#22c55e" opacity=".85"/><rect x="146" y="50" width="6" height="14" fill="#475569"/></svg></div><h3>Estação na router</h3><p>Um computador do lado da máquina recebe a fila do escritório, manda o programa e imprime as etiquetas da chapa.</p></article><article class="cx m-cr"><div class="cx-i"><svg width="190" height="120" viewBox="0 0 190 120" aria-hidden="true"><rect x="68" y="6" width="56" height="108" rx="10" fill="#15202f"/><rect x="73" y="16" width="46" height="84" rx="3" fill="#fff"/><rect x="77" y="22" width="38" height="24" fill="#f7efe1" stroke="#c9b48d"/><rect x="77" y="52" width="38" height="5" rx="2" fill="#cbd5e1"/><rect x="77" y="61" width="28" height="5" rx="2" fill="#cbd5e1"/><rect x="77" y="86" width="38" height="10" rx="3" fill="#2e7d32"/></svg></div><h3>Celular do operador</h3><p>A chapa da vez, o passo a passo, o tempo e a peça achada pelo nome. Marcou feito, o escritório vê na hora.</p></article><article class="cx m-ng"><div class="cx-i"><svg width="190" height="120" viewBox="0 0 190 120" aria-hidden="true"><rect x="14" y="14" width="162" height="92" rx="8" fill="#fff" stroke="#b8eee3"/><rect x="26" y="28" width="138" height="10" rx="5" fill="#22c55e"/><rect x="26" y="28" width="138" height="10" rx="5" fill="none" stroke="#e2e6ec"/><rect x="26" y="48" width="100" height="10" rx="5" fill="#f59e0b"/><rect x="26" y="48" width="138" height="10" rx="5" fill="none" stroke="#e2e6ec"/><rect x="26" y="68" width="56" height="10" rx="5" fill="#60a5fa"/><rect x="26" y="68" width="138" height="10" rx="5" fill="none" stroke="#e2e6ec"/><rect x="26" y="88" width="28" height="10" rx="5" fill="#a78bfa"/><rect x="26" y="88" width="138" height="10" rx="5" fill="none" stroke="#e2e6ec"/></svg></div><h3>O dono acompanha</h3><p>Corte, fita, furação e conferência marcados por quem fez. Você vê cada projeto por etapa e onde está o gargalo.</p></article><article class="cx m-pr"><div class="cx-i"><svg width="190" height="120" viewBox="0 0 190 120" aria-hidden="true"><rect x="30" y="12" width="130" height="96" rx="10" fill="#15202f"/><rect x="38" y="20" width="114" height="80" rx="3" fill="#fff"/><path d="M50 88 V32 H140 V88" fill="none" stroke="#1f3a5f" stroke-width="3"/><rect x="96" y="40" width="28" height="18" fill="#bfdbfe"/><circle cx="68" cy="74" r="4" fill="#1d4ed8"/><text x="95" y="96" text-anchor="middle" font-family="Inter, sans-serif" font-size="9" fill="#1f3a5f">3.200</text></svg></div><h3>Tablet na obra</h3><p>Mede as paredes, marca tomada, água e janela, tira as fotos. Sem internet. Volta e o projeto já está desenhado.</p></article></div>
+ </div>
+</section>
 
 <!-- videos:inicio -->
-<section id="videos" class="block" aria-labelledby="h-videos">
-  <h2 id="h-videos">Veja funcionando</h2>
-  <p class="sub">Cada tela do RouterFlow explicada em poucos minutos, com um projeto de verdade: da lista de peças ao programa da router.</p>
-  <div class="vid">
-    <div class="vid-player" id="vid-player">
-      <button class="vid-capa" id="vid-capa" data-yt="3YgqVKS-TuU" aria-label="Assistir: RouterFlow em 60 segundos">
-        <img src="https://i.ytimg.com/vi/3YgqVKS-TuU/hqdefault.jpg" alt="" width="480" height="360" loading="lazy"><span class="vid-play"><svg viewBox="0 0 24 24" width="22" height="22" aria-hidden="true"><path d="M8 5v14l11-7z" fill="currentColor"/></svg></span>
-        <span class="vid-capa-t" id="vid-capa-t">RouterFlow em 60 segundos</span>
+<section class="sec" id="videos" aria-labelledby="h-videos"><div class="w">
+  <span class="eb">Vídeos</span>
+  <h2 class="h2" id="h-videos">Veja funcionando</h2>
+  <div class="vg">
+    <div class="vg-player" id="vid-player">
+      <button type="button" class="vg-capa" id="vid-capa" data-yt="3YgqVKS-TuU" aria-label="Assistir: RouterFlow em 60 segundos">
+        <img src="img/app5-simulador.png" alt="" width="2560" height="1640" loading="lazy"><span class="vg-play"><svg viewBox="0 0 24 24" width="34" height="34" aria-hidden="true"><path d="M8 5v14l11-7z" fill="#ffffff"/></svg></span>
+        <span class="vg-leg"><b id="vid-capa-t">RouterFlow em 60 segundos</b><span id="vid-capa-d">0:59</span></span>
       </button>
     </div>
-    <ol class="vid-lista"><li><button class="vl on" data-yt="3YgqVKS-TuU" data-t="RouterFlow em 60 segundos"><span class="vl-th"><img src="https://i.ytimg.com/vi/3YgqVKS-TuU/mqdefault.jpg" alt="" width="160" height="90" loading="lazy"><em>0:59</em></span><span class="vl-t"><b>1. RouterFlow em 60 segundos</b></span></button></li><li><button class="vl" data-yt="Cr78d1gKaC4" data-t="Do arquivo do projeto à router"><span class="vl-th"><img src="https://i.ytimg.com/vi/Cr78d1gKaC4/mqdefault.jpg" alt="" width="160" height="90" loading="lazy"><em>5:22</em></span><span class="vl-t"><b>2. Do arquivo do projeto à router</b></span></button></li><li><button class="vl" data-yt="easqr5M3tbg" data-t="Configure a sua router"><span class="vl-th"><img src="https://i.ytimg.com/vi/easqr5M3tbg/mqdefault.jpg" alt="" width="160" height="90" loading="lazy"><em>3:22</em></span><span class="vl-t"><b>3. Configure a sua router</b></span></button></li><li><button class="vl" data-yt="lpKfvAlXQ-Y" data-t="Conferir e simular antes de cortar"><span class="vl-th"><img src="https://i.ytimg.com/vi/lpKfvAlXQ-Y/mqdefault.jpg" alt="" width="160" height="90" loading="lazy"><em>3:03</em></span><span class="vl-t"><b>4. Conferir e simular antes de cortar</b></span></button></li><li><button class="vl" data-yt="cAknio7vNKQ" data-t="Gerador de peças"><span class="vl-th"><img src="https://i.ytimg.com/vi/cAknio7vNKQ/mqdefault.jpg" alt="" width="160" height="90" loading="lazy"><em>2:26</em></span><span class="vl-t"><b>5. Gerador de peças</b></span></button></li><li><button class="vl" data-yt="sjTrz5dm7wI" data-t="Produção, sobras e impressos"><span class="vl-th"><img src="https://i.ytimg.com/vi/sjTrz5dm7wI/mqdefault.jpg" alt="" width="160" height="90" loading="lazy"><em>2:51</em></span><span class="vl-t"><b>6. Produção, sobras e impressos</b></span></button></li></ol>
+    <ol class="vg-lista"><li><button type="button" class="vl on" data-yt="3YgqVKS-TuU" data-t="RouterFlow em 60 segundos" data-d="0:59" aria-current="true"><b style="background-image: url(https://i.ytimg.com/vi/3YgqVKS-TuU/mqdefault.jpg)">1</b><span class="vl-t">RouterFlow em 60 segundos</span><span class="vl-d">0:59</span></button></li><li><button type="button" class="vl" data-yt="Cr78d1gKaC4" data-t="Do arquivo do projeto à router" data-d="5:22"><b style="background-image: url(https://i.ytimg.com/vi/Cr78d1gKaC4/mqdefault.jpg)">2</b><span class="vl-t">Do arquivo do projeto à router</span><span class="vl-d">5:22</span></button></li><li><button type="button" class="vl" data-yt="easqr5M3tbg" data-t="Configure a sua router" data-d="3:22"><b style="background-image: url(https://i.ytimg.com/vi/easqr5M3tbg/mqdefault.jpg)">3</b><span class="vl-t">Configure a sua router</span><span class="vl-d">3:22</span></button></li><li><button type="button" class="vl" data-yt="lpKfvAlXQ-Y" data-t="Conferir e simular antes de cortar" data-d="3:03"><b style="background-image: url(https://i.ytimg.com/vi/lpKfvAlXQ-Y/mqdefault.jpg)">4</b><span class="vl-t">Conferir e simular antes de cortar</span><span class="vl-d">3:03</span></button></li><li><button type="button" class="vl" data-yt="cAknio7vNKQ" data-t="Gerador de peças" data-d="2:26"><b style="background-image: url(https://i.ytimg.com/vi/cAknio7vNKQ/mqdefault.jpg)">5</b><span class="vl-t">Gerador de peças</span><span class="vl-d">2:26</span></button></li><li><button type="button" class="vl" data-yt="sjTrz5dm7wI" data-t="Produção, sobras e impressos" data-d="2:51"><b style="background-image: url(https://i.ytimg.com/vi/sjTrz5dm7wI/mqdefault.jpg)">6</b><span class="vl-t">Produção, sobras e impressos</span><span class="vl-d">2:51</span></button></li></ol>
   </div>
-  <h3 class="vid-h3">Em menos de um minuto</h3><div class="vid-shorts"><a class="vs" href="https://www.youtube.com/shorts/njj_Wc-DOS0" target="_blank" rel="noopener"><span class="vs-th"><img src="https://i.ytimg.com/vi/njj_Wc-DOS0/mqdefault.jpg" alt="" width="320" height="180" loading="lazy"><svg viewBox="0 0 24 24" width="22" height="22" aria-hidden="true"><path d="M8 5v14l11-7z" fill="currentColor"/></svg><em>0:36</em></span><b>Veja o corte antes de cortar</b></a><a class="vs" href="https://www.youtube.com/shorts/agwRcj9z574" target="_blank" rel="noopener"><span class="vs-th"><img src="https://i.ytimg.com/vi/agwRcj9z574/mqdefault.jpg" alt="" width="320" height="180" loading="lazy"><svg viewBox="0 0 24 24" width="22" height="22" aria-hidden="true"><path d="M8 5v14l11-7z" fill="currentColor"/></svg><em>0:40</em></span><b>Porta com cava em três cliques</b></a><a class="vs" href="https://www.youtube.com/shorts/hhgie5tGwho" target="_blank" rel="noopener"><span class="vs-th"><img src="https://i.ytimg.com/vi/hhgie5tGwho/mqdefault.jpg" alt="" width="320" height="180" loading="lazy"><svg viewBox="0 0 24 24" width="22" height="22" aria-hidden="true"><path d="M8 5v14l11-7z" fill="currentColor"/></svg><em>0:30</em></span><b>A fresa invertida não bate na peça do lado</b></a><a class="vs" href="https://www.youtube.com/shorts/YI01J3M0qz0" target="_blank" rel="noopener"><span class="vs-th"><img src="https://i.ytimg.com/vi/YI01J3M0qz0/mqdefault.jpg" alt="" width="320" height="180" loading="lazy"><svg viewBox="0 0 24 24" width="22" height="22" aria-hidden="true"><path d="M8 5v14l11-7z" fill="currentColor"/></svg><em>0:28</em></span><b>Etiqueta pronta para cada peça</b></a><a class="vs" href="https://www.youtube.com/shorts/6V3YeSKTZz4" target="_blank" rel="noopener"><span class="vs-th"><img src="https://i.ytimg.com/vi/6V3YeSKTZz4/mqdefault.jpg" alt="" width="320" height="180" loading="lazy"><svg viewBox="0 0 24 24" width="22" height="22" aria-hidden="true"><path d="M8 5v14l11-7z" fill="currentColor"/></svg><em>0:24</em></span><b>A sobra virou estoque</b></a><a class="vs" href="https://www.youtube.com/shorts/MMVAel1qWnA" target="_blank" rel="noopener"><span class="vs-th"><img src="https://i.ytimg.com/vi/MMVAel1qWnA/mqdefault.jpg" alt="" width="320" height="180" loading="lazy"><svg viewBox="0 0 24 24" width="22" height="22" aria-hidden="true"><path d="M8 5v14l11-7z" fill="currentColor"/></svg><em>0:22</em></span><b>Todas as chapas numa tela</b></a></div>
-  <p class="more">Todos os vídeos no canal <a href="https://www.youtube.com/@routerflow" target="_blank" rel="noopener">youtube.com/@routerflow</a>.</p>
-</section>
+  <p class="mais"><a href="https://www.youtube.com/@routerflow" target="_blank" rel="noopener">Ver todos no YouTube</a>, os curtos também.</p>
+</div></section>
 <script>
 (function () {
   // O YouTube só carrega quando a pessoa clica (a página continua leve). A lista troca o vídeo do player.
@@ -211,316 +415,192 @@
   player.addEventListener("click", function (e) {
     var b = e.target.closest("#vid-capa"); if (b) tocar(b.getAttribute("data-yt"), document.getElementById("vid-capa-t").textContent);
   });
-  Array.prototype.forEach.call(document.querySelectorAll(".vid-lista .vl"), function (b) {
+  Array.prototype.forEach.call(document.querySelectorAll(".vg-lista .vl"), function (b) {
     b.addEventListener("click", function () {
-      Array.prototype.forEach.call(document.querySelectorAll(".vid-lista .vl"), function (x) { x.classList.toggle("on", x === b); });
+      Array.prototype.forEach.call(document.querySelectorAll(".vg-lista .vl"), function (x) { x.classList.toggle("on", x === b); if (x === b) x.setAttribute("aria-current", "true"); else x.removeAttribute("aria-current"); });
       tocar(b.getAttribute("data-yt"), b.getAttribute("data-t"));
-      if (window.innerWidth < 860) player.scrollIntoView({ block: "start" });
+      if (window.innerWidth < 900) player.scrollIntoView({ block: "start" });
     });
   });
 })();
 </script>
 <!-- videos:fim -->
 
-<section id="porque" class="block alt" aria-labelledby="h-porque">
-  <span class="eyebrow">O problema</span>
-  <h2 id="h-porque">Entre o projeto pronto e a chapa cortada, alguém digita tudo de novo</h2>
-  <p class="sub">A router não lê o projeto do seu software de móveis. É nessa passagem que se perde tempo, chapa e dinheiro. O RouterFlow faz a passagem inteira.</p>
-  <div class="ad">
-    <div class="antes">
-      <h3>Hoje, sem o RouterFlow</h3>
-      <ul>
-        <li>Alguém digita peça por peça no CAM, e uma medida errada vira chapa perdida.</li>
-        <li>Plugin pago para exportar o DXF, outro para a furação, com mensalidade e internet obrigatória.</li>
-        <li>Encaixe feito no olho: sobra chapa e sobra retalho que ninguém acha depois.</li>
-        <li>Etiqueta à mão ou em planilha, e peça trocada na hora de montar.</li>
-        <li>Ninguém sabe quanto tempo de máquina o projeto vai levar.</li>
-      </ul>
-    </div>
-    <div class="depois">
-      <h3>Com o RouterFlow</h3>
-      <ul>
-        <li>A lista que o software de projeto já exporta de graça vira chapa e programa. Ninguém digita nada.</li>
-        <li>Um programa só, sem plugin e sem CAM. Quem usa o Aspire continua usando, pelo DXF.</li>
-        <li>Encaixe automático, e as sobras do estoque entram antes de abrir chapa inteira.</li>
-        <li>Etiqueta de cada peça com cliente, ambiente, medidas e fitas de borda.</li>
-        <li>Tempo estimado de cada chapa e o simulador dizendo se pode cortar.</li>
-      </ul>
-    </div>
-  </div>
-  <div class="who">
-    <div><h3>Para quem é</h3><p>Marcenarias e fábricas de móveis planejados com router CNC. MDF, MDP e compensado, com ou sem mesa de vácuo.</p></div>
-    <div><h3>O que substitui</h3><p>O plugin de exportação em DXF, o CAM, o gerador de peças, a loja de arquivos prontos e a planilha de etiquetas.</p></div>
-    <div><h3>O que você precisa</h3><p>Um computador com Windows e o CSV do plano de corte, uma planilha do Excel ou só as medidas: o Gerador faz o resto.</p></div>
-  </div>
+<section class="sec" id="comparar" aria-labelledby="h-comparar">
+ <div class="w">
+  <span class="eb azul">Comparando</span>
+  <h2 class="h2" id="h-comparar">Quanto custa montar isso com outros programas</h2>
+  <p class="lead">Para ir da lista de peças ao programa da router, o caminho mais comum junta um programa de projeto, um CAM e um plugin.</p>
+  <table class="comp-t">
+   <thead><tr><th scope="col">Programa</th><th scope="col">Preço</th><th scope="col">O que faz</th></tr></thead>
+   <tbody>
+    <tr><td><b>Promob Professional com Cut Pro</b></td><td>R$ 2.877,35 por ano</td><td>Faz o projeto e o plano de corte. Não gera o programa da router.</td></tr>
+    <tr><td><b>Aspire</b></td><td>US$ 1.995 (uns R$ 10.500)</td><td>Licença única. Gera o programa da router a partir do desenho.</td></tr>
+    <tr><td><b>ou VCarve Pro</b></td><td>US$ 699 (uns R$ 3.700)</td><td>Licença única, no lugar do Aspire, para gerar o programa.</td></tr>
+    <tr><td><b>Plugin de móveis, tipo Mobili Master</b></td><td>R$ 965 por ano</td><td>Precisa do Aspire ou do VCarve para funcionar.</td></tr>
+    <tr class="rf"><td><b>RouterFlow</b></td><td>R$ 2.899 por ano</td><td>Da lista de peças ao programa conferido, sem precisar de nenhum dos outros.</td></tr>
+   </tbody>
+  </table>
+  <div class="comp-tot"><div class=""><span>Promob, Aspire e plugin</span><b>uns R$ 14.300</b><span>no primeiro ano</span></div><div class=""><span>Promob, VCarve Pro e plugin</span><b>uns R$ 7.500</b><span>no primeiro ano</span></div><div class="rf"><span>RouterFlow</span><b>R$ 2.899</b><span>por ano, tudo incluído</span></div></div>
+  <p class="comp-fim">O RouterFlow faz da lista de peças ao programa conferido, com simulador, etiquetas, produção, montador e 197 projetos prontos, por R$ 2.899 por ano, sem precisar de nenhum desses.</p>
+  <p class="comp-ref">Valores de referência, novembro de 2026. Dólar convertido a uns R$ 5,30. Os preços podem mudar.</p>
+ </div>
 </section>
 
-<section id="como" class="block" aria-labelledby="h-como">
-  <span class="eyebrow">Como funciona</span>
-  <h2 id="h-como">Configure a máquina uma vez. Depois, todo projeto é assim</h2>
-  <p class="sub">Quatro passos, sem sair do programa.</p>
-  <ol class="steps">
-    <li class="step"><span>1</span><h3>Traga a lista de peças</h3><p>O CSV do plano de corte, uma planilha do Excel, ou as peças criadas no Gerador e no Montador de ambiente. Arraste para o RouterFlow.</p></li>
-    <li class="step"><span>2</span><h3>As chapas saem montadas</h3><p>Por material e espessura, com o melhor encaixe e as sobras do estoque. Quer mudar? Arraste a peça e pronto.</p></li>
-    <li class="step"><span>3</span><h3>Confira e mande para a router</h3><p>Veja a fresa cortando em 3D, com o tempo e o veredito: pode cortar, confira ou não corte. Salve no pendrive ou mande pela rede.</p></li>
-    <li class="step"><span>4</span><h3>Imprima e corte</h3><p>Etiquetas, mapa das chapas, ficha de produção e caderno de montagem. Na máquina, marque cada chapa feita e veja quanto falta.</p></li>
+<section class="sec cinza" id="preco" aria-labelledby="h-preco">
+ <div class="w">
+  <div class="centro"><span class="eb azul">Preço</span><h2 class="h2" id="h-preco">Um plano, tudo incluído</h2></div>
+  <div class="preco-g">
+   <div class="plano">
+    <div class="pl-v">
+     <span class="pl-n">RouterFlow, plano anual</span>
+     <div class="pl-p"><b>R$ 2.899</b><span> por ano</span></div>
+     <span class="pl-parc">ou 12x de R$ 241,58 no cartão<small>O valor final da parcela pode ter o acréscimo da operadora.</small></span>
+     <span class="pl-pix">No PIX, <b>R$ 2.609,10</b> (10% de desconto)</span>
+     <span class="pl-ob">Computador a mais: R$ 1.449,50.</span>
+     <div class="gar"><svg width="22" height="22" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 2.5l7.5 3v6c0 4.6-3.1 8.4-7.5 10-4.4-1.6-7.5-5.4-7.5-10v-6z" fill="#2e7d32"/><path d="M8.3 12.2l2.5 2.5 5-5" fill="none" stroke="#fff" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/></svg><span><b>7 dias de garantia:</b> não gostou, devolvemos o valor.</span></div>
+     <span class="esp"></span>
+     <a class="b v" href="#teste">Quero o teste grátis</a>
+     <a class="b c" href="https://wa.me/5534991627276?text=Ol%C3%A1%2C%20quero%20contratar%20o%20RouterFlow" target="_blank" rel="noopener">Falar no WhatsApp</a>
+    </div>
+    <ul class="inc"><li><svg width="18" height="18" viewBox="0 0 20 20" aria-hidden="true"><circle cx="10" cy="10" r="10" fill="#2e7d32" opacity=".14"/><path d="M6 10.4l2.6 2.6L14 7.6" fill="none" stroke="#2e7d32" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/></svg><span>Criar, Prontos, Oficina, Vender e Negócio</span></li><li><svg width="18" height="18" viewBox="0 0 20 20" aria-hidden="true"><circle cx="10" cy="10" r="10" fill="#2e7d32" opacity=".14"/><path d="M6 10.4l2.6 2.6L14 7.6" fill="none" stroke="#2e7d32" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/></svg><span>197 projetos prontos e 71 modelos</span></li><li><svg width="18" height="18" viewBox="0 0 20 20" aria-hidden="true"><circle cx="10" cy="10" r="10" fill="#2e7d32" opacity=".14"/><path d="M6 10.4l2.6 2.6L14 7.6" fill="none" stroke="#2e7d32" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/></svg><span>Programa para qualquer router: INMES, Syntec, Weihong, Mach3...</span></li><li><svg width="18" height="18" viewBox="0 0 20 20" aria-hidden="true"><circle cx="10" cy="10" r="10" fill="#2e7d32" opacity=".14"/><path d="M6 10.4l2.6 2.6L14 7.6" fill="none" stroke="#2e7d32" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/></svg><span>Simulador 3D e conferência antes de cortar</span></li><li><svg width="18" height="18" viewBox="0 0 20 20" aria-hidden="true"><circle cx="10" cy="10" r="10" fill="#2e7d32" opacity=".14"/><path d="M6 10.4l2.6 2.6L14 7.6" fill="none" stroke="#2e7d32" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/></svg><span>Etiquetas, mapa das chapas e caderno de montagem</span></li><li><svg width="18" height="18" viewBox="0 0 20 20" aria-hidden="true"><circle cx="10" cy="10" r="10" fill="#2e7d32" opacity=".14"/><path d="M6 10.4l2.6 2.6L14 7.6" fill="none" stroke="#2e7d32" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/></svg><span>2 computadores da empresa</span></li><li><svg width="18" height="18" viewBox="0 0 20 20" aria-hidden="true"><circle cx="10" cy="10" r="10" fill="#2e7d32" opacity=".14"/><path d="M6 10.4l2.6 2.6L14 7.6" fill="none" stroke="#2e7d32" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/></svg><span>Atualizações durante o ano</span></li><li><svg width="18" height="18" viewBox="0 0 20 20" aria-hidden="true"><circle cx="10" cy="10" r="10" fill="#2e7d32" opacity=".14"/><path d="M6 10.4l2.6 2.6L14 7.6" fill="none" stroke="#2e7d32" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/></svg><span>Suporte pelo WhatsApp com acesso remoto</span></li></ul>
+   </div>
+   <div class="separado">
+    <span class="eb claro">No RouterFlow, sem comprar separado</span>
+    <ul>
+     <li><span>Projeto em 3D</span><b>incluído</b></li>
+     <li><span>Plano de corte</span><b>incluído</b></li>
+     <li><span>CAM para gerar o programa</span><b>incluído</b></li>
+     <li><span>Biblioteca de projetos</span><b>incluído</b></li>
+     <li><span>Orçamento e controle da oficina</span><b>incluído</b></li>
+    </ul>
+    <span class="esp"></span>
+    <span class="sep-c">Projeto, CAM e plugin comprados separado</span>
+    <b class="sep-v">de R$ 7.500 a R$ 14.300</b>
+    <span class="sep-n">no primeiro ano, pelos valores de referência de novembro de 2026. <a href="#comparar" style="color:#86efac">Ver a conta</a>.</span>
+   </div>
+  </div>
+ </div>
+</section>
+
+<section class="sec" id="suporte" aria-labelledby="h-suporte">
+ <div class="w duas meio">
+  <div class="tx">
+   <span class="eb azul">Suporte</span>
+   <h2 class="h2" id="h-suporte">Travou? A gente entra no seu computador e resolve</h2>
+   <p class="lead">Pelo WhatsApp, com acesso remoto pelo AnyDesk. Segunda a sexta, das 8h às 18h. Máquina parada tem prioridade.</p>
+   <ol class="sup">
+    <li><b>1</b><strong>Chame no WhatsApp</strong><span>Pelo botão da Ajuda do app ou <a href="https://wa.me/5534991627276?text=Ol%C3%A1%2C%20preciso%20de%20suporte%20no%20RouterFlow" target="_blank" rel="noopener">por aqui</a></span></li>
+    <li><b>2</b><strong>Abra o AnyDesk</strong><span><a href="https://download.anydesk.com/AnyDesk.exe" rel="noopener">Baixa em um clique</a>, do site do AnyDesk</span></li>
+    <li><b>3</b><strong>Mande o número</strong><span>E aceite a conexão</span></li>
+   </ol>
+  </div>
+  <div id="perguntas"><span class="eb azul">Perguntas</span><div class="faq"><details open><summary>Funciona com a minha router?<span class="faq-m" aria-hidden="true"></span></summary><p>Funciona com os 11 tipos de comando mais usados no Brasil: DDCS (INMES), Syntec, Weihong, Mach3, GRBL, Fanuc e outros. Se você já usa o Aspire, o RouterFlow lê o seu pós-processador e escreve igual.</p></details><details><summary>Preciso saber desenhar em 3D?<span class="faq-m" aria-hidden="true"></span></summary><p>Não. Traga a lista do seu programa de projeto, digite numa tabela, escolha um pronto ou conte o móvel por escrito, que o RouterFlow monta no 3D. Quem quiser desenhar arrasta os módulos para a parede no Criar.</p></details><details><summary>Funciona sem internet?<span class="faq-m" aria-hidden="true"></span></summary><p>Funciona. A internet só é usada para ativar e para confirmar a licença de tempos em tempos. O trabalho do dia fica no seu computador.</p></details><details><summary>Posso usar a lista do Promob?<span class="faq-m" aria-hidden="true"></span></summary><p>Pode. Exporte a lista de peças como já faz e abra no RouterFlow. Planilhas e listas de outros programas também entram: você aponta as colunas uma vez e ele lembra.</p></details><details><summary>Quantos computadores entram no plano?<span class="faq-m" aria-hidden="true"></span></summary><p>Dois computadores da mesma empresa. Do terceiro em diante, R$ 1.449,50 por ano cada. O celular e o tablet da oficina não contam: eles abrem pela rede do computador.</p></details><details><summary>E se eu precisar de ajuda?<span class="faq-m" aria-hidden="true"></span></summary><p>Pelo WhatsApp, de segunda a sexta, das 8h às 18h, com acesso remoto pelo AnyDesk quando precisar. Máquina parada tem prioridade.</p></details><details><summary>E se eu não gostar?<span class="faq-m" aria-hidden="true"></span></summary><p>Você tem 7 dias de garantia: comprou pela internet e não gostou, peça em até 7 dias da compra e devolvemos o valor, pelo mesmo meio de pagamento. E antes de comprar dá para testar 10 dias grátis, com tudo liberado.</p></details><details><summary>Meus projetos ficam presos no RouterFlow?<span class="faq-m" aria-hidden="true"></span></summary><p>Não. Os projetos, as listas e os programas ficam no seu computador, numa pasta sua. O RouterFlow exporta os desenhos em DXF e as listas em CSV, e o programa da router (.nc) é texto comum, que qualquer máquina lê.</p></details><details><summary>Roda no meu computador?<span class="faq-m" aria-hidden="true"></span></summary><p>Roda no Windows 10 ou 11, de 64 bits. Não precisa de placa de vídeo dedicada: o 3D funciona com o vídeo da própria placa-mãe, e onde o computador não desenha em 3D o RouterFlow mostra a chapa e o simulador em planta. O instalador cuida do resto.</p></details></div></div>
+ </div>
+</section>
+
+<section class="sec cinza" id="teste" aria-labelledby="h-teste">
+ <div class="w">
+  <div class="centro"><span class="eb">Teste grátis</span><h2 class="h2" id="h-teste">10 dias grátis, sem falar com ninguém</h2>
+  <p class="lead">A licença sai na hora, dentro do programa. Ninguém liga, nada de cartão.</p></div>
+  <ol class="sup">
+   <li><b>1</b><strong>Baixe e instale</strong><span><a href="#baixar">Pelo botão aqui embaixo</a>. Windows 10 e 11, 2 minutos.</span></li>
+   <li><b>2</b><strong>Abra e preencha seu cadastro</strong><span>Na tela Bem-vindo, escolha Quero testar antes: nome, e-mail, WhatsApp, CPF ou CNPJ e cidade. Leva 1 minuto.</span></li>
+   <li><b>3</b><strong>Clique em Começar os 10 dias grátis</strong><span>A chave ativa sozinha nesse computador, com tudo liberado</span></li>
   </ol>
-  <figure class="shot"><img class="zoom" src="img/app-simulador.png" alt="Simulador do RouterFlow: a chapa em 3D com o pórtico e a fresa cortando, a régua do Z, os controles de velocidade e o veredito Pode cortar ao lado" width="2732" height="1640" loading="lazy"><figcaption>Antes de cortar, o simulador mostra a fresa andando pelo programa, o material saindo e o veredito: profundidade de cada ferramenta, mesa, rápidos e spindle conferidos.</figcaption></figure>
-  <p class="more">Quer ver cada tela e cada botão? <a href="manual.html">O manual completo</a> mostra tudo, do primeiro acesso à chapa cortada.</p>
-</section>
-
-<section id="saida" class="block alt" aria-labelledby="h-saida">
-  <span class="eyebrow">O que sai</span>
-  <h2 id="h-saida">De cada projeto, tudo com o nome do cliente</h2>
-  <p class="sub">Pasta, arquivos e impressos seguem o mesmo padrão, lido do próprio projeto.</p>
-  <div class="cards">
-    <div class="card"><h3>Programas da router (.nc)</h3><p>Um por chapa, com furos, rasgos e contornos em sequência, rampa de entrada, zonas de vácuo e as curvas em arco no formato do seu comando. Verso espelhado quando a peça tem usinagem atrás.</p></div>
-    <div class="card"><h3>DXF por material</h3><p>Todas as chapas do material num arquivo só, na orientação e na origem da sua mesa. Layers com nomes fixos para quem usa o Aspire ou outro CAM.</p></div>
-    <div class="card"><h3>Etiquetas das peças</h3><p>Cliente, ambiente, módulo, peça, medidas, fitas de borda e o desenho da peça. No tamanho do seu rolo de etiquetas ou oito por folha A4.</p></div>
-    <div class="card"><h3>Mapa das chapas</h3><p>Uma folha por chapa com as peças numeradas, medidas, sentido do veio e a sobra que fica. Fica ao lado da máquina.</p></div>
-    <div class="card"><h3>Ficha de produção</h3><p>Materiais, chapas, aproveitamento, metros de fita por cor, ferragens, arquivos gerados e os avisos a conferir antes de cortar.</p></div>
-    <div class="card"><h3>Caderno de montagem</h3><p>Para quem monta na obra: cada móvel explodido com as peças numeradas pelo código da etiqueta, as ferragens e o passo a passo.</p></div>
+  <div class="ss" role="note" aria-labelledby="h-ss">
+   <svg viewBox="0 0 300 190" role="img" aria-label="Desenho da janela azul do Windows: O Windows protegeu o computador, com o link Mais informações e o botão Executar assim mesmo">
+ <rect x="1" y="1" width="298" height="188" rx="8" fill="#0063b1"/>
+ <text x="16" y="30" font-family="Segoe UI, Inter, sans-serif" font-size="15" font-weight="600" fill="#fff">O Windows protegeu o computador</text>
+ <rect x="16" y="44" width="230" height="6" rx="3" fill="#fff" opacity=".55"/><rect x="16" y="56" width="190" height="6" rx="3" fill="#fff" opacity=".55"/>
+ <text x="16" y="86" font-family="Segoe UI, Inter, sans-serif" font-size="12.5" fill="#fff" text-decoration="underline">Mais informações</text>
+ <circle cx="140" cy="82" r="11" fill="none" stroke="#fde047" stroke-width="2.5"/><text x="140" y="86.5" text-anchor="middle" font-family="Inter, sans-serif" font-size="12" font-weight="800" fill="#fde047">1</text>
+ <rect x="16" y="98" width="150" height="6" rx="3" fill="#fff" opacity=".35"/>
+ <rect x="84" y="146" width="124" height="28" fill="none" stroke="#fff" stroke-width="1.5"/>
+ <text x="146" y="164" text-anchor="middle" font-family="Segoe UI, Inter, sans-serif" font-size="10.5" fill="#fff">Executar assim mesmo</text>
+ <circle cx="66" cy="160" r="11" fill="none" stroke="#fde047" stroke-width="2.5"/><text x="66" y="164.5" text-anchor="middle" font-family="Inter, sans-serif" font-size="12" font-weight="800" fill="#fde047">2</text>
+ <rect x="214" y="146" width="72" height="28" fill="#fff" opacity=".18"/>
+ <text x="250" y="164" text-anchor="middle" font-family="Segoe UI, Inter, sans-serif" font-size="10.5" fill="#fff">Não executar</text>
+</svg>
+   <div><h3 id="h-ss">Na primeira vez, o Windows pode avisar</h3>
+    <p>Aparece a janela azul <b>O Windows protegeu o computador</b>. É porque o RouterFlow ainda não tem o certificado digital da Microsoft, que é pago à parte. O programa é seguro: o aviso só quer dizer que o Windows ainda não conhece o arquivo.</p>
+    <ol><li>Clique em <b>Mais informações</b>.</li><li>Depois, clique em <b>Executar assim mesmo</b>.</li></ol></div>
   </div>
-  <div class="gallery">
-    <figure><img class="zoom" src="img/rel-etiquetas.png" alt="Etiquetas das peças impressas pelo RouterFlow, com cliente, ambiente, módulo, medidas e desenho com as fitas de borda" width="1800" height="2400" loading="lazy"><figcaption>Etiquetas</figcaption></figure>
-    <figure><img class="zoom" src="img/rel-mapa_chapas.png" alt="Mapa das chapas: uma folha por chapa com as peças numeradas e a sobra" width="1800" height="2400" loading="lazy"><figcaption>Mapa das chapas</figcaption></figure>
-    <figure><img class="zoom" src="img/app-caderno.png" alt="Caderno de montagem do RouterFlow: um balcão com a vista explodida, as peças numeradas com o código da etiqueta e como fica montado" width="1520" height="2000" loading="lazy"><figcaption>Caderno de montagem</figcaption></figure>
-  </div>
-</section>
-
-<section id="recursos" class="block" aria-labelledby="h-recursos">
-  <span class="eyebrow">Recursos</span>
-  <h2 id="h-recursos">Feito dentro da oficina, na ordem do menu do programa</h2>
-  <p class="sub">Meus projetos, Projeto, Gerador de peças, Conferir e simular, Produção e Sobras. Cada um faz uma parte do caminho até a router.</p>
-  <div class="features">
-    <div class="feat"><i><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M3 7h5l2 2h11v10H3z"/></svg></i><h3>Meus projetos</h3><p>Tudo o que a marcenaria faz num lugar só, com o nome do cliente e a situação: rascunho, gerado, cortando, pronto. Pasta única, Lixeira de 30 dias e cópia semanal.</p></div>
-    <div class="feat"><i><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="3" width="18" height="18" rx="2"/><path d="M3 12h9V3M12 12v9"/></svg></i><h3>Chapa bem aproveitada</h3><p>Doze estratégias por material, fica a que gasta menos chapa. Respeita veio, folga e defeitos, usa as sobras do estoque e encaixa peça em L, curva ou letra pela forma.</p></div>
-    <div class="feat"><i><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M4 7h16M4 12h16M4 17h10"/></svg></i><h3>Qualquer lista de peças</h3><p>O CSV do software de projeto, uma planilha do Excel ou a lista de outro programa: você diz qual coluna é qual uma vez, e o RouterFlow lembra.</p></div>
-    <div class="feat"><i><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M5 19l14-14M5 5l14 14"/><rect x="3" y="3" width="18" height="18" rx="3"/></svg></i><h3>Editor de chapas</h3><p>Arraste, gire, espelhe, trave a peça, encoste e alinhe várias de uma vez, marque defeitos e refaça o encaixe só de uma chapa. Regrava DXF, programas, etiquetas e mapa juntos.</p></div>
-    <div class="feat"><i><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 3l9 5-9 5-9-5z"/><path d="M3 13l9 5 9-5"/></svg></i><h3>Gerador de peças</h3><p>68 modelos pelas medidas, com a foto de cada um: portas com cava, provençal e vidro, gaveta pelo vão, tampo com cuba, painéis ripados e 3D, mesas, bancos, estantes e a peça personalizada desenhada à mão ou lida de uma foto.</p></div>
-    <div class="feat"><i><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M3 21V8l9-5 9 5v13"/><path d="M9 21v-6h6v6"/></svg></i><h3>Montador de ambiente</h3><p>A cozinha, o banheiro ou o quarto inteiro: paredes reta, em L ou em U e um catálogo de balcões, aéreos, torres e armários arrastados no 3D. Toda peça pode ser editada, e o caderno de montagem sai junto.</p></div>
-    <div class="feat"><i><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M20 12a8 8 0 1 1-8-8"/><path d="M12 8v4l3 2"/></svg></i><h3>Projetos prontos</h3><p>88 produtos que não existem como modelo: berço e mini berço de balanço, mesa de centro Órbita, estante elíptica, labirinto de bolinha, blocos de equilíbrio, porta-vinho, adega, luminária, porta-retrato, sapateira, jardim vertical, casa de boneca, cabideiro de pé, casinha de cachorro e mais, com a foto em 3D. Escolha a espessura da sua chapa e a peça entra no projeto com programa e caderno. Dentro da licença, e entram no Montador.</p></div>
-    <div class="feat"><i><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="7" y="2" width="10" height="20" rx="2"/><path d="M11 18h2"/></svg></i><h3>Produção no celular</h3><p>O operador abre a lista das chapas no celular ou no tablet pelo Wi-Fi da oficina, com um QR code: vê a chapa, o programa e o tempo, e marca a chapa feita no pé da máquina. Sem internet e sem instalar nada.</p></div>
-    <div class="feat"><i><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M6 2h12v20l-3-2-3 2-3-2-3 2z"/><path d="M9 7h6M9 11h6M9 15h4"/></svg></i><h3>Orçamento em PDF</h3><p>O valor para o cliente sai do próprio projeto: chapas, fita, ferragens e o tempo de máquina dos programas, com a mão de obra, a montagem e as condições. Os preços ficam guardados para o próximo.</p></div>
-    <div class="feat"><i><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M4 20h16M6 20V9l6-5 6 5v11"/></svg></i><h3>Programa da router sem CAM</h3><p>Furos, rasgos, recortes, rebaixos, chanfros, canais, relevo 3D e V-carve, com contorno pelo raio da fresa, rampa, peças pequenas primeiro e pele fina. Curvas em arco G2/G3 no formato do seu comando.</p></div>
-    <div class="feat"><i><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="9"/><path d="M12 7v5l3 3"/></svg></i><h3>Conferir e simular</h3><p>A fresa corta a chapa em 3D na tela, de 1x a 100x, com o programa andando junto. No fim, o veredito: pode cortar, confira ou não corte, com o ponto exato do problema.</p></div>
-    <div class="feat"><i><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M5 13l4 4L19 7"/></svg></i><h3>Produção</h3><p>As chapas na ordem de corte, a miniatura e o tempo de cada programa, pendrive conferido byte a byte, pasta de rede ou FTP, e a marcação de chapa feita.</p></div>
-    <div class="feat"><i><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="4" width="18" height="16" rx="2"/><path d="M3 10h18M9 20V10"/></svg></i><h3>Sobras</h3><p>A router corta cada retalho alinhado e sai a etiqueta. A sobra entra no estoque quando a chapa é marcada como feita e é usada antes de abrir chapa nova.</p></div>
-    <div class="feat"><i><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="3"/><path d="M19.4 15a1.7 1.7 0 0 0 .3 1.8l.1.1a2 2 0 1 1-2.8 2.8l-.1-.1a1.7 1.7 0 0 0-1.8-.3 1.7 1.7 0 0 0-1 1.5V21a2 2 0 1 1-4 0v-.1a1.7 1.7 0 0 0-1.1-1.5 1.7 1.7 0 0 0-1.8.3l-.1.1a2 2 0 1 1-2.8-2.8l.1-.1a1.7 1.7 0 0 0 .3-1.8 1.7 1.7 0 0 0-1.5-1H3a2 2 0 1 1 0-4h.1a1.7 1.7 0 0 0 1.5-1.1 1.7 1.7 0 0 0-.3-1.8l-.1-.1a2 2 0 1 1 2.8-2.8l.1.1a1.7 1.7 0 0 0 1.8.3H9a1.7 1.7 0 0 0 1-1.5V3a2 2 0 1 1 4 0v.1a1.7 1.7 0 0 0 1 1.5 1.7 1.7 0 0 0 1.8-.3l.1-.1a2 2 0 1 1 2.8 2.8l-.1.1a1.7 1.7 0 0 0-.3 1.8V9a1.7 1.7 0 0 0 1.5 1H21a2 2 0 1 1 0 4h-.1a1.7 1.7 0 0 0-1.5 1z"/></svg></i><h3>A sua router, do seu jeito</h3><p>Perfis de máquina com mesa, vácuo, ferramentas e pós-processador. Escolha o comando (DDCS Expert, Syntec, Weihong, Mach3, GRBL, Fanuc, MASSO, Centroid) ou importe o .pp do Aspire, e rode a prova no ar em dois minutos.</p></div>
-  </div>
-  <div class="two">
-    <figure class="shot"><img class="zoom" src="img/app-montador.png" alt="Montador de ambiente do RouterFlow: cozinha em L em 3D com geladeira, torre quente, balcão da pia, balcão de canto, lava-louças e aéreos, com as portas abertas" width="2560" height="1640" loading="lazy"><figcaption>Montador de ambiente: a cozinha em L no 3D, com a geladeira, a torre quente e as portas abertas.</figcaption></figure>
-    <figure class="shot"><img class="zoom" src="img/app-pecas.png" alt="Gerador de peças do RouterFlow: catálogo pela foto, a prévia 3D e as medidas da peça" width="2560" height="1640" loading="lazy"><figcaption>Gerador de peças: o catálogo pela foto, a prévia em 3D e as medidas.</figcaption></figure>
-    <figure class="shot"><img class="zoom" src="img/app-router.png" alt="Tela Conferir e simular do RouterFlow: percurso da fresa desenhado sobre a mesa, zonas de vácuo e lista de furos, rasgos e contornos" width="2732" height="1640" loading="lazy"><figcaption>Conferir e simular: cada operação sobre a mesa, com as zonas de vácuo e a lista de furos, rasgos e contornos.</figcaption></figure>
-    <figure class="shot"><img class="zoom" src="img/app-producao.png" alt="Tela Produção do RouterFlow: chapas na ordem de corte com a miniatura e o tempo de cada programa, Salvar no pendrive ou pasta e marcação de feita" width="2560" height="1640" loading="lazy"><figcaption>Produção: as chapas na ordem de corte, o programa de cada uma, pendrive e a marcação de feita.</figcaption></figure>
-    <figure class="shot"><img class="zoom" src="img/app-meus-projetos.png" alt="Meus projetos do RouterFlow: projetos do Montador, do Gerador, do Promob e de planilha, com a situação de cada um" width="2560" height="1640" loading="lazy"><figcaption>Meus projetos: tudo o que você fez, de onde veio e em que pé está.</figcaption></figure>
-    <figure class="shot"><img class="zoom" src="img/app-sobras.png" alt="Tela Sobras do RouterFlow: estoque de retalhos por material com medidas, situação e origem" width="2560" height="1640" loading="lazy"><figcaption>Sobras: o estoque de retalhos, o que está disponível e o que já foi usado.</figcaption></figure>
-  </div>
-</section>
-
-<section id="preco" class="block alt" aria-labelledby="h-preco">
-  <span class="eyebrow">Preço</span>
-  <h2 id="h-preco">Um preço só, com tudo dentro</h2>
-  <p class="sub">O que hoje se compra separado vem numa licença só: projeto em 3D, gerador de peças, arquivos prontos, CAM, otimizador de corte e controle da produção. Sem adesão, sem mensalidade e sem módulo extra.</p>
-  <div class="price">
-    <div class="plan">
-      <span class="tag">Licença anual</span>
-      <h3>2 computadores, tudo incluído</h3>
-      <p class="value">R$ 2.899<span>/ano</span></p>
-      <ul>
-        <li>PIX à vista com 10% de desconto: <b>R$ 2.609,10</b></li>
-        <li>Cartão de crédito em até 12x, com o acréscimo da operadora</li>
-        <li>2 computadores da mesma empresa: o do projeto e o da máquina</li>
-        <li>Computador a mais na mesma empresa: R$ 1.449,50 por ano (PIX R$ 1.304,55)</li>
-        <li>Todas as atualizações do ano e suporte pelo WhatsApp incluídos</li>
-      </ul>
-      <a class="btn go" href="#contato">Quero contratar</a>
-      <p class="fine">Dá R$ 241,58 por mês, menos de R$ 8 por dia. Uma cobrança só por ano.</p>
-    </div>
-    <div class="sep">
-      <h3>Comprando cada parte separada</h3>
-      <p class="fine">Valores de referência dos produtos de cada categoria no Brasil, em 2026, por ano de uso. Sem o nome das empresas.</p>
-      <table>
-        <tr><td>Software de projeto de móveis com módulos e 3D<small>Assinatura mensal, por computador</small></td><td>R$ 3.600 por ano</td></tr>
-        <tr><td>Gerador de peças e DXF pelas medidas<small>Plugin do CAM: adesão e renovação anual</small></td><td>R$ 1.400 + R$ 400 por ano</td></tr>
-        <tr><td>Arquivos prontos de móveis, comprados um a um<small>Mesa, banco, estante, caixa, porta-chaves: 13 projetos</small></td><td>cerca de R$ 700</td></tr>
-        <tr><td>CAM para montar as chapas e gerar o programa<small>Licença do programa mais o pós-processador</small></td><td>cerca de R$ 11.000</td></tr>
-        <tr><td>Otimizador de plano de corte<small>Para o encaixe e as sobras</small></td><td>mais de R$ 1.000</td></tr>
-        <tr><td>Etiquetas, mapa e controle da produção<small>Planilha ou sistema à parte</small></td><td>R$ 1.800 por ano</td></tr>
-        <tr class="total"><td>Juntando tudo, no primeiro ano</td><td>mais de R$ 19.000</td></tr>
-        <tr><td>Nos anos seguintes, só as renovações<small>Sem contar atualização de versão e novos arquivos</small></td><td>mais de R$ 5.800 por ano</td></tr>
-      </table>
-    </div>
-  </div>
-  <div class="why3 duas">
-      <div><h3>Se paga em menos de três meses</h3><p>Numa oficina que corta 50 chapas por mês a R$ 280:</p>
-        <table class="calc">
-          <tr><td>Aproveitamento da chapa (3% a mais)</td><td>R$ 5.040</td></tr>
-          <tr><td>Tempo de programação (8 h por mês)</td><td>R$ 3.840</td></tr>
-          <tr><td>Retrabalho evitado (meia chapa por mês)</td><td>R$ 1.920</td></tr>
-          <tr class="total"><td>Retorno por ano</td><td>R$ 10.800</td></tr>
-        </table></div>
-      <div><h3>Custa pouco por chapa</h3><p>São R$ 4,83 por chapa cortada nessa oficina. Pouco mais de dez chapas de MDF pagam o ano inteiro, e só o aproveitamento a mais devolve dezoito.</p></div>
-  </div>
-</section>
-
-<section id="faq" class="block" aria-labelledby="h-faq">
-  <span class="eyebrow">Dúvidas</span>
-  <h2 id="h-faq">Perguntas que chegam no WhatsApp</h2>
-  <p class="sub">Se a sua não estiver aqui, chame o suporte.</p>
-  <div class="faq">
-    <details open><summary>O RouterFlow funciona com o CSV do Promob?</summary><p>Sim. Ele lê o CSV do plano de corte exportado pelo Promob, com o contorno de cada peça, as fitas de borda, os furos, os rasgos, o cliente e o ambiente. Não precisa de plugin pago nem de internet para exportar. Também aceita uma lista simples de peças de qualquer outro software, do Excel ou do Corte Certo.</p></details>
-    <details><summary>Preciso do Aspire ou de outro CAM?</summary><p>Não. O RouterFlow gera o programa .nc de cada chapa direto para a router, com furos, rasgos e contornos. Quem prefere continuar no Aspire ou em outro CAM usa o DXF por material, que sai com as layers no padrão de sempre.</p></details>
-    <details><summary>Funciona na minha router?</summary><p>O programa sai pelo pós-processador da sua máquina, com as curvas em arco no formato do seu comando: DDCS Expert (INMES, Mach CNC), Syntec, Weihong, Mach3, GRBL, LinuxCNC, Fanuc, MASSO e Centroid. Dá para importar o arquivo .pp do Aspire que você já usa, e a prova no ar mostra em dois minutos, sem chapa, como a máquina se comporta nas curvas.</p></details>
-    <details><summary>Não tenho software de projeto. Serve para mim?</summary><p>Serve. O Gerador de peças cria as peças pelas medidas (68 modelos) e o Montador monta a cozinha, o banheiro ou o quarto inteiro no 3D. Os projetos prontos da vitrine já vêm com tudo. De lá, as peças vão para as chapas e para a router como qualquer outra.</p></details>
-    <details><summary>Precisa de internet para usar?</summary><p>Não para trabalhar. A licença é confirmada pela internet de vez em quando e as atualizações são baixadas pelo próprio programa, mas gerar chapas, DXF e programas funciona sem conexão.</p></details>
-    <details><summary>Quanto custa?</summary><p>R$ 2.899 por ano, com 2 computadores da mesma empresa, uma cobrança só por ano. No PIX à vista tem 10% de desconto, R$ 2.609,10. No cartão de crédito, em até 12x com o acréscimo da operadora do cartão. Cada computador a mais na mesma empresa custa R$ 1.449,50 por ano. Atualizações e suporte pelo WhatsApp incluídos.</p></details>
-    <details><summary>Quantos computadores posso usar?</summary><p>A licença vale para 2 computadores da mesma empresa, normalmente o do projeto e o que fica do lado da máquina. Cada computador a mais na mesma empresa custa R$ 1.449,50 por ano (R$ 1.304,55 no PIX). Cada computador recebe a própria chave, com o CNPJ da empresa.</p></details>
-    <details><summary>Tem mensalidade ou adesão?</summary><p>Não. É uma cobrança só por ano, com todas as atualizações e o suporte incluídos. Não tem taxa de adesão, módulo extra nem função que se paga à parte.</p></details>
-    <details><summary>Como ativo a licença?</summary><p>Instale, abra Ajuda, Licença, e copie o código da máquina. Envie pelo WhatsApp com a razão social, o CNPJ, o e-mail e o telefone da empresa. Você recebe a chave, cola e clica em Ativar. Sem cadastro.</p></details>
-    <details><summary>Como peço ajuda?</summary><p>Dentro do programa, em Ajuda: o manual com busca e a aba Suporte, com o WhatsApp do Consultor RouterFlow e o botão que manda o projeto aberto para ele olhar do mesmo jeito que você vê. Atendimento de segunda a sexta, das 8h às 18h, com resposta em até 1 dia útil.</p></details>
-    <details><summary>Quais os requisitos?</summary><p>Windows 10 ou 11, 64 bits. O instalador cuida do componente WebView2 do Windows, se faltar. Funciona no computador do projeto e no computador da máquina.</p></details>
-  </div>
-</section>
-
-<section id="novidades" class="block alt" aria-labelledby="h-novidades">
-  <span class="eyebrow">Novidades</span>
-  <h2 id="h-novidades">Sempre melhorando</h2>
-  <p class="sub">O que chegou em cada atualização, da mais nova para a mais antiga. Quem já tem o RouterFlow recebe tudo isso sozinho.</p>
-  <div class="news-list">
-    <!-- novidades:inicio -->
-    <details open><summary><b>Versão 3.54.2</b><span class="news-t">Troca de ferramenta na mão mais segura</span><span class="news-d">19/11/2026</span></summary><ul><li>Na troca na mão o programa para e mostra qual ferramenta montar, sem mandar o número sozinho para a máquina: em alguns comandos isso chamava o trocador.</li><li>Aviso quando a máquina tem troca automática e o RouterFlow está configurado como troca na mão: é isso que faz o programa parar e pedir Iniciar de novo.</li></ul></details>
-    <details><summary><b>Versão 3.54.1</b><span class="news-t">Cambota do canto curvo na medida certa</span><span class="news-d">13/11/2026</span></summary><ul><li>A cambota (o suporte da curva) sai declarada com a medida real, descontado o revestimento: etiqueta, encaixe e 3D batem com a peça cortada.</li></ul></details>
-    <details><summary><b>Versão 3.54.0</b><span class="news-t">Digitar a lista de peças</span><span class="news-d">04/11/2026</span></summary><ul><li>Na etapa 1 do Projeto, Digitar a lista: a folha de papel da oficina numa tabela, com material, veio e fita por lado.</li><li>Colar do Excel ou do WhatsApp, folha em branco para anotar na oficina, e a lista salva entra no projeto.</li></ul></details>
-    <p class="news-all"><a href="novidades.html">Ver todas as versões</a></p>
-    <!-- novidades:fim -->
-  </div>
-</section>
-
-<section id="baixar" class="block" aria-labelledby="h-baixar">
-  <span class="eyebrow">Baixar</span>
-  <h2 id="h-baixar">A última versão, pronta para instalar</h2>
-  <p class="sub">O instalador é o mesmo para instalar do zero e para atualizar. Depois, o programa se atualiza sozinho.</p>
-  <div class="download">
-    <div class="dl-box">
-      <p class="dl-ver" id="dl-ver">Procurando a versão mais recente...</p>
-      <a class="btn go big" id="dl-btn" href="https://github.com/routerflowapp/routerflow-site/releases/latest" target="_blank" rel="noopener">Baixar o instalador (.exe)</a>
-      <p class="fine" id="dl-info">Windows 10 ou 11, 64 bits. O instalador cuida do componente WebView2 do Windows, se faltar.</p>
-      <p class="fine cel"><b>No celular?</b> Baixe no computador: o arquivo é para Windows. Toque em <a href="https://wa.me/?text=RouterFlow%2C%20baixar%20no%20computador%20da%20oficina%3A%20https%3A%2F%2Fwww.routerflow.com.br" target="_blank" rel="noopener">Enviar o link para mim</a> e abra lá.</p>
-    </div>
-    <div class="dl-steps">
-      <h3>Como instalar e ativar</h3>
-      <ol>
-        <li>Baixe e execute o instalador. Se o Windows mostrar "O Windows protegeu o computador", clique em "Mais informações" e depois em "Executar assim mesmo". O aviso aparece para qualquer programa novo que ainda não tem reputação no Windows.</li>
-        <li>Abra o RouterFlow, vá em Ajuda, Licença, e copie o código da máquina.</li>
-        <li>Envie o código pelo WhatsApp com a razão social, o CNPJ, o e-mail e o telefone da empresa. O botão da própria tela já monta a mensagem.</li>
-        <li>Cole a chave recebida e clique em Ativar. Sem cadastro. Internet só de vez em quando, para confirmar a licença.</li>
-      </ol>
-    </div>
-  </div>
-</section>
-
-<section id="contato" class="block alt" aria-labelledby="h-contato">
-  <div class="cta-band">
-    <h2 id="h-contato">Quer ver com um projeto seu?</h2>
-    <p>Mande o CSV de um projeto pelo WhatsApp e receba as chapas, os programas e as etiquetas prontos. O Consultor RouterFlow também ajuda a configurar a sua máquina.</p>
-    <div class="contact">
-      <a class="btn go" href="https://wa.me/5534991627276?text=Ol%C3%A1%2C%20quero%20conhecer%20o%20RouterFlow" target="_blank" rel="noopener">WhatsApp (34) 99162-7276</a>
-      <a class="btn ghost" href="mailto:routerflowapp@gmail.com?subject=RouterFlow">routerflowapp@gmail.com</a>
-    </div>
-    <p class="fine" style="color:rgba(255,255,255,.72)">Atendimento de segunda a sexta, das 8h às 18h, com resposta em até 1 dia útil; máquina parada, chame no WhatsApp. A chave costuma sair em poucos minutos depois da confirmação do pagamento.</p>
-  </div>
-  <div class="remoto" id="suporte">
-    <div class="remoto-tx">
-      <h3>Suporte pelo WhatsApp, com acesso remoto quando precisar</h3>
-      <p>A dúvida do dia a dia a gente resolve na conversa. Quando for preciso ver a sua tela, o Consultor RouterFlow acessa o seu computador pelo AnyDesk, com você acompanhando tudo.</p>
-      <ol>
-        <li>Baixe o AnyDesk pelo botão desta página e abra o arquivo. Não precisa instalar.</li>
-        <li>Mande pelo WhatsApp o número que aparece em <b>Este computador</b>.</li>
-        <li>Aceite o pedido de acesso na sua tela. Ao fechar o AnyDesk, o acesso termina.</li>
-      </ol>
-      <p class="fine">O AnyDesk é um programa da AnyDesk Software GmbH. O botão baixa sempre a versão atual, direto do site oficial.</p>
-    </div>
-    <div class="remoto-bt">
-      <a class="btn go" href="https://download.anydesk.com/AnyDesk.exe" rel="noopener">Baixar o AnyDesk (Windows)</a>
-      <a class="btn outline" href="https://wa.me/5534991627276?text=Ol%C3%A1%2C%20preciso%20de%20suporte%20no%20RouterFlow" target="_blank" rel="noopener">Chamar o suporte no WhatsApp</a>
-      <a class="remoto-of" href="https://anydesk.com/pt/downloads/windows" target="_blank" rel="noopener">Página oficial do AnyDesk</a>
-    </div>
-  </div>
-  <p class="sub social-t">Siga o RouterFlow nas redes sociais:</p>
-  <div class="contact social">
-    <a class="btn outline" href="https://www.instagram.com/routerflow/" target="_blank" rel="noopener"><svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><rect x="3" y="3" width="18" height="18" rx="5"/><circle cx="12" cy="12" r="4"/><circle cx="17.5" cy="6.5" r="1" fill="currentColor" stroke="none"/></svg>Instagram @routerflow</a>
-    <a class="btn outline" href="https://www.youtube.com/@routerflow" target="_blank" rel="noopener"><svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="2" stroke-linejoin="round" aria-hidden="true"><rect x="2.5" y="5.5" width="19" height="13" rx="4"/><path d="M10 9.2v5.6l5-2.8z" fill="currentColor" stroke="none"/></svg>YouTube @routerflow</a>
-  </div>
+  <div class="centro"><div class="gar"><svg width="22" height="22" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 2.5l7.5 3v6c0 4.6-3.1 8.4-7.5 10-4.4-1.6-7.5-5.4-7.5-10v-6z" fill="#2e7d32"/><path d="M8.3 12.2l2.5 2.5 5-5" fill="none" stroke="#fff" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/></svg><span><b>7 dias de garantia:</b> não gostou, devolvemos o valor.</span></div><p class="comp-ref">Depois do teste, o plano sai por R$ 2.899 por ano ou 12x de R$ 241,58 no cartão (a parcela pode ter o acréscimo da operadora). No PIX, R$ 2.609,10.</p></div>
+  <div class="bts"><a class="b v grande" href="#baixar">Baixar e começar agora</a><a class="b c grande" href="https://wa.me/5534991627276?text=Ol%C3%A1%2C%20quero%20o%20teste%20gr%C3%A1tis%20do%20RouterFlow.%20Marcenaria%3A%20____%20.%20C%C3%B3digo%20da%20m%C3%A1quina%3A%20RF-" target="_blank" rel="noopener">Prefere ajuda? Chame no WhatsApp</a></div>
+ </div>
 </section>
 </main>
 
-<footer>
-  <img src="img/logo.png" alt="" width="24" height="24"><span>© 2026 RouterFlow. Todos os direitos reservados. Software proprietário. <a href="https://www.routerflow.com.br/">www.routerflow.com.br</a> <a href="privacidade.html">Privacidade</a></span>
-  <span class="soc"><a href="https://www.instagram.com/routerflow/" target="_blank" rel="noopener">Instagram</a><a href="https://www.youtube.com/@routerflow" target="_blank" rel="noopener">YouTube</a></span>
+<section class="baixar" id="baixar" aria-labelledby="dl-tit">
+ <div class="w">
+  <div class="dl-tx"><svg width="92" height="92" viewBox="0 0 64 64" aria-hidden="true"><rect width="64" height="64" rx="14" fill="#ffffff"/><path d="M21 49 V15 H35 A9 9 0 0 1 35 33 H29 L42 48" fill="none" stroke="#1f3a5f" stroke-width="7" stroke-linecap="round" stroke-linejoin="round"/><circle cx="21" cy="49" r="1.7" fill="#ffffff"/><circle cx="43" cy="49" r="9.5" fill="rgba(22,163,74,.18)"/><circle cx="43" cy="49" r="6.3" fill="#16a34a"/></svg>
+   <div><h2 id="dl-tit">Baixe o RouterFlow</h2><p id="dl-ver">Windows 10 e 11. Instala em 2 minutos.</p></div></div>
+  <div class="bts"><a class="b v grande" id="dl-btn" href="https://github.com/routerflowapp/routerflow-site/releases/latest" target="_blank" rel="noopener">Baixar para Windows</a><a class="b cl grande" href="manual.html#instalar-e-ativar">Como instalar</a></div>
+ </div>
+</section>
+<footer class="pe5">
+ <div class="w pe-g">
+  <div class="pe-m"><a class="marca" href="index.html"><svg width="36" height="36" viewBox="0 0 64 64" aria-hidden="true"><rect width="64" height="64" rx="14" fill="#1f3a5f"/><path d="M21 49 V15 H35 A9 9 0 0 1 35 33 H29 L42 48" fill="none" stroke="#eef3fa" stroke-width="7" stroke-linecap="round" stroke-linejoin="round"/><circle cx="21" cy="49" r="1.7" fill="#1f3a5f"/><circle cx="43" cy="49" r="9.5" fill="rgba(34,197,94,.28)"/><circle cx="43" cy="49" r="6.3" fill="#22c55e"/></svg><span>Router<i>Flow</i></span></a><b>Crie, corte e venda.</b><span>Programa para marcenaria com router CNC.</span></div>
+  <nav aria-label="Programa"><b>Programa</b><a href="index.html#como">Como funciona</a><a href="index.html#prontos">Prontos</a><a href="index.html#preco">Preço</a><a href="novidades.html">Novidades</a></nav>
+  <nav aria-label="Ajuda"><b>Ajuda</b><a href="manual.html">Manual</a><a href="index.html#videos">Vídeos</a><a href="index.html#suporte">Suporte</a><a href="conta.html">Minha conta</a><a href="privacidade.html">Privacidade</a></nav>
+  <nav aria-label="Siga"><b>Siga</b><a href="https://www.instagram.com/routerflow/" target="_blank" rel="noopener">Instagram @routerflow</a><a href="https://www.youtube.com/@routerflow" target="_blank" rel="noopener">YouTube @routerflow</a><span class="sel">routerflowapp@gmail.com</span></nav>
+ </div>
+ <div class="w pe-b"><span>www.routerflow.com.br</span><span>2027 RouterFlow. Software proprietário.</span></div>
 </footer>
-
-<div class="lightbox" id="lightbox" hidden role="dialog" aria-modal="true" aria-label="Imagem ampliada">
-  <button class="lb-close" id="lb-close" aria-label="Fechar">Fechar</button>
-  <figure><img id="lb-img" src="" alt=""><figcaption id="lb-cap"></figcaption></figure>
-</div>
 <script>
 (function () {
-  // Ampliar imagens: clique abre em tela cheia, fecha com o botão, Esc ou clicando fora
-  var lb = document.getElementById("lightbox"), lbImg = document.getElementById("lb-img"), lbCap = document.getElementById("lb-cap");
-  function openLb(img) {
-    lbImg.src = img.currentSrc || img.src; lbImg.alt = img.alt;
-    var fc = img.closest("figure") && img.closest("figure").querySelector("figcaption");
-    lbCap.textContent = fc ? fc.textContent : img.alt;
-    lb.hidden = false; document.body.classList.add("lb-open"); document.getElementById("lb-close").focus();
-  }
-  function closeLb() { lb.hidden = true; document.body.classList.remove("lb-open"); lbImg.src = ""; }
-  Array.prototype.forEach.call(document.querySelectorAll("img.zoom"), function (img) {
-    img.setAttribute("tabindex", "0"); img.setAttribute("role", "button"); img.setAttribute("title", "Clique para ampliar");
-    img.addEventListener("click", function () { openLb(img); });
-    img.addEventListener("keydown", function (e) { if (e.key === "Enter" || e.key === " ") { e.preventDefault(); openLb(img); } });
+  // Filtro dos prontos
+  var chips = document.querySelectorAll("#prontos .chip"), tiles = document.querySelectorAll("#prontos .tile");
+  Array.prototype.forEach.call(chips, function (c) {
+    c.addEventListener("click", function () {
+      var g = c.getAttribute("data-g");
+      Array.prototype.forEach.call(chips, function (x) { x.classList.toggle("on", x === c); x.setAttribute("aria-pressed", x === c ? "true" : "false"); });
+      Array.prototype.forEach.call(tiles, function (t) { t.hidden = g !== "Todos" && t.getAttribute("data-g") !== g; });
+    });
   });
-  lb.addEventListener("click", function (e) { if (e.target === lb || e.target.tagName === "FIGURE") closeLb(); });
-  document.getElementById("lb-close").addEventListener("click", closeLb);
-  document.addEventListener("keydown", function (e) { if (e.key === "Escape" && !lb.hidden) closeLb(); });
 })();
-</script>
-<script>
+(function () { var mb = document.getElementById("menu-btn"); if (!mb) return; mb.addEventListener("click", function () { var o = document.body.classList.toggle("menu-aberto"); mb.setAttribute("aria-expanded", o ? "true" : "false"); }); document.getElementById("menu").addEventListener("click", function (e) { if (e.target.tagName === "A" && document.body.classList.contains("menu-aberto")) { document.body.classList.remove("menu-aberto"); mb.setAttribute("aria-expanded", "false"); } }); document.addEventListener("keydown", function (e) { if (e.key === "Escape" && document.body.classList.contains("menu-aberto")) mb.click(); }); })();
 (function () {
-  // Menu no celular
-  var mb = document.getElementById("menu-btn"), menu = document.getElementById("menu");
-  mb.addEventListener("click", function () { var open = document.body.classList.toggle("menu-open"); mb.setAttribute("aria-expanded", open ? "true" : "false"); });
-  menu.addEventListener("click", function (e) { if (e.target.tagName === "A") { document.body.classList.remove("menu-open"); mb.setAttribute("aria-expanded", "false"); } });
-
+  // No celular: o link para baixar chega por e-mail (função loja, acao link_email; a resposta é sempre neutra)
+  var f = document.getElementById("cel-f"), em = document.getElementById("cel-email"), bt = document.getElementById("cel-bt"), m = document.getElementById("cel-m");
+  if (!f) return;
+  function diz(t, err) { m.textContent = t; m.className = "cel-m" + (err ? " err" : ""); }
+  f.addEventListener("submit", function (ev) {
+    ev.preventDefault();
+    var v = String(em.value || "").trim();
+    if (!/^[^\s@]+@[^\s@]+\.[a-z]{2,}$/i.test(v)) { diz("Confira o e-mail.", true); em.focus(); return; }
+    bt.disabled = true; diz("Mandando...");
+    fetch("https://ruyeqbjsptfnjhlnqpnp.supabase.co/functions/v1/loja", { method: "POST", headers: { "Content-Type": "application/json" }, body: JSON.stringify({ acao: "link_email", email: v }) })
+      .then(function (r) { return r.json(); })
+      .then(function (r) { bt.disabled = false; if (r && r.ok) { diz(r.msg || "Pronto. O link chega no seu e-mail em instantes."); em.value = ""; } else diz((r && r.erro) || "Não deu certo agora. Tente de novo.", true); })
+      .catch(function () { bt.disabled = false; diz("Sem conexão agora. Tente de novo em instantes.", true); });
+  });
+})();
+(function () {
   // Procura a versão mais recente no GitHub e aponta o botão para o instalador (.exe).
   var btn = document.getElementById("dl-btn"), ver = document.getElementById("dl-ver");
   var releases = "https://github.com/routerflowapp/routerflow-site/releases/latest";
-  function mb_(n) { return n ? " (" + (n / 1048576).toFixed(0) + " MB)" : ""; }
+  var aviso = " Se o Windows avisar que protegeu o computador, clique em Mais informações e em Executar assim mesmo.";
+  function mb(n) { return n ? ", " + (n / 1048576).toFixed(0) + " MB" : ""; }
   function fromApi(d) {
     var a = (d.assets || []).filter(function (x) { return /\.exe$/i.test(x.name); })[0];
     if (!a) throw new Error("sem exe");
     var v = String(d.tag_name || "").replace(/^v/, "");
-    btn.href = a.browser_download_url; btn.textContent = "Baixar RouterFlow " + v + mb_(a.size);
-    var dt = d.published_at ? new Date(d.published_at) : null;
-    ver.textContent = "Versão " + v + (dt ? ", publicada em " + dt.toLocaleDateString("pt-BR") : "") + ". Só o instalador, nada mais.";
+    btn.href = a.browser_download_url;
+    ver.textContent = "Windows 10 e 11, versão " + v + mb(a.size) + ", instala em 2 minutos." + aviso;
   }
   function fromVersao(j) {
-    // versao.json do próprio site: payload assinado em base64url com a versão e o link do Setup.
     var p = j.payload.replace(/-/g, "+").replace(/_/g, "/");
     var d = JSON.parse(decodeURIComponent(escape(atob(p + "===".slice((p.length + 3) % 4)))));
     if (!d.setup) throw new Error("sem setup");
-    btn.href = d.setup; btn.textContent = "Baixar RouterFlow " + d.versao;
-    ver.textContent = "Versão " + d.versao + (d.publicada ? ", publicada em " + d.publicada.split("-").reverse().join("/") : "") + ". Só o instalador, nada mais.";
+    btn.href = d.setup;
+    ver.textContent = "Windows 10 e 11, versão " + d.versao + ", instala em 2 minutos." + aviso;
   }
   fetch("https://api.github.com/repos/routerflowapp/routerflow-site/releases/latest", { headers: { Accept: "application/vnd.github+json" } })
     .then(function (r) { if (!r.ok) throw new Error(r.status); return r.json(); }).then(fromApi)
-    .catch(function () {
-      return fetch("versao.json", { cache: "no-store" }).then(function (r) { return r.json(); }).then(fromVersao);
-    })
-    .catch(function () {
-      ver.textContent = "Não foi possível consultar a versão agora. O botão abre a página de downloads, onde o instalador é o arquivo .exe.";
-      btn.href = releases;
-    });
+    .catch(function () { return fetch("versao.json", { cache: "no-store" }).then(function (r) { return r.json(); }).then(fromVersao); })
+    .catch(function () { ver.textContent = "Não foi possível consultar a versão agora. O botão abre a página de downloads: o instalador é o arquivo .exe."; btn.href = releases; });
 })();
 </script>
 </body>

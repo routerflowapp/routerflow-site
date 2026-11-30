@@ -1,45 +1,41 @@
 # RouterFlow
 
-> RouterFlow é um software para Windows feito para marcenarias com router CNC. Ele lê a lista de peças exportada pelo software de projeto de móveis (CSV do plano de corte, com contorno, fitas de borda, furos e rasgos) ou uma lista simples de peças, monta as chapas de cada material com nesting, aproveita as sobras do estoque, gera o DXF por material e o programa .nc de cada chapa para a router, e imprime etiquetas, mapa das chapas e ficha de produção com o nome do cliente.
+> RouterFlow é um programa para Windows feito para marcenarias com router CNC. Slogan: "Crie, corte e venda." Do projeto à peça pronta, sem CAM: o móvel é criado em 3D dentro do programa ou chega pela lista de peças do software de projeto (CSV do Promob, planilha, foto, PDF), as peças são encaixadas nas chapas com as sobras do estoque, o programa .nc de cada chapa sai conferido e simulado para a router, e o RouterFlow imprime etiquetas, mapa das chapas e caderno de montagem. A versão 5 junta a oficina (quem fez o quê, seccionadora, coladeira, estação da router), a venda (anúncio para marketplaces) e o negócio (clientes, orçamentos, recebimentos, entrega e garantia).
 
 Site oficial: https://www.routerflow.com.br/
 Idioma: português do Brasil. Público: marcenarias e fábricas de móveis planejados no Brasil que têm router CNC.
 
-## O que o RouterFlow faz
+## O programa em cinco mundos
 
-- Importa o CSV do software de projeto (formato do plano de corte, com contorno, furos, rasgos, fitas, cliente e ambiente) ou qualquer lista de peças em CSV (Excel, Corte Certo e outros), com uma janela para mapear as colunas.
-- Nesting por material e espessura com doze estratégias, respeitando veio, folga e margem, desviando de áreas com defeito na chapa e usando as sobras do estoque antes de abrir chapa inteira.
-- Editor de chapas: arrastar, girar, trocar de chapa, unir tudo numa chapa, marcar defeito, regravar. Projeto salvo para reabrir.
-- DXF por material com layers fixas (CONTORNO, FURO_D5_P12, FURO_PASSANTE_D5, RASGO_L6_P6, TEXTO, CHAPA), já na orientação e origem da mesa, para quem usa Aspire ou outro CAM.
-- Programa da router (.nc) por chapa, sem CAM: furos, rasgos e contornos com deslocamento pelo raio da fresa, passes em profundidade, rampa de entrada, abas, zonas de vácuo, verso espelhado, corte da sobra. Programas separados por operação (furos, rasgos, contornos) opcionais. Modo corte no ar para o primeiro teste. Curvas em arco G2/G3 no formato do comando da router (DDCS Expert, Syntec, Weihong, Mach3, GRBL, LinuxCNC, Fanuc, MASSO, Centroid), com o que conferir em cada máquina.
-- Perfis de máquina: mesa, vácuo, ferramentas e pós-processador por router. Importa o pós-processador .pp do Aspire (Vectric). Modelos para Inmes, Mach3, GRBL e Fanuc.
-- Conferir e simular: simulador 3D com o veredito (pode cortar, confira ou não corte), cada operação desenhada sobre a mesa, resumo, tempo estimado, verificações de segurança e tradução do G-code linha por linha em português.
-- Gerador de peças: 68 modelos pelas medidas, com a foto de cada um e Projetos prontos na vitrine (88 produtos que não existem como modelo: berço e mini berço de balanço, mesa de centro Órbita, estante elíptica, labirinto de bolinha, blocos de equilíbrio, cabideiro de pé, dominó, ábaco, adega, porta-vinho, luminária, porta-retrato, petisqueira, sapateira, porta-temperos, jardim vertical, suporte de monitor, estação de carga, caixa de ferramentas, casa de boneca, mesa infantil, tabuleiro, casinha de cachorro e mais, pela espessura da chapa, dentro da licença, todos no Montador) (portas, canto curvo, pés revestidos, muxarabi de ripas, bancos, gavetas, tampos com recorte, painéis ripado, ondulado e em lâminas, frente curva com cortes de flexão, texto em V, letras, móveis encaixados e módulos completos de balcão, aéreo e gaveteiro com a furação de montagem), com prévia em 3D montada, explodida ou peça por peça.
-- Produção (modo operador): lista das chapas na ordem de corte, programa de cada uma, cópia para o pendrive, pasta de rede ou FTP, marcação de chapa feita, também no celular ou tablet da oficina pelo Wi-Fi (QR code, sem internet).
-- Orçamento para o cliente final em PDF: chapas, fita, ferragens e o tempo de máquina dos programas, com mão de obra, montagem, entrega e condições. O Início mostra onde o usuário parou e quantas chapas faltam.
-- Sobras: a router corta a sobra alinhada, sai etiqueta e ela entra no estoque; o próximo projeto usa a sobra antes de abrir chapa inteira.
-- Impressos: etiquetas (cliente, ambiente, módulo, peça, material, IDs, medidas, desenho com fitas de borda e face de alinhamento, 100 x 60 mm para impressora de etiquetas ou 8 por A4), mapa das chapas (uma folha por chapa com as peças numeradas e a sobra), ficha de produção (materiais, chapas, aproveitamento, metros de fita, ferragens, arquivos, avisos) e listas em CSV (peças, fitagem, ferragens).
-- Vários projetos juntos nas mesmas chapas. Nome do cliente e ambiente lidos do CSV viram o nome do projeto, da pasta e dos arquivos.
-- Ajuda dentro do programa: manual com busca e suporte pelo WhatsApp com o envio do projeto. Quando é preciso ver a tela, o suporte acessa o computador do cliente pelo AnyDesk, com o cliente acompanhando; o site tem o botão para baixar a versão atual. Atualização automática pelo próprio programa. Licença confirmada pela internet de vez em quando; não precisa de internet para cortar.
+- Criar: a cozinha e o ambiente em 3D (arrastar o módulo para a parede, planta, vistas, por dentro com gavetas, portas e prateleiras, acabamento pelas cores das marcas de MDF), uma peça pelo modelo (71 modelos: portas, gavetas, módulos de balcão, aéreo e gaveteiro com a furação de montagem, canto curvo, painéis ripado, ondulado e em lâminas, tampos, texto em V), a peça personalizada desenhada à mão, pela foto ou pelo DXF/SVG, o estúdio 3D com várias peças encaixadas, e o móvel contado por escrito, que o programa monta. Preenche a parede sozinho, põe LED nas prateleiras, mostra o móvel na foto da casa, tira a prancha técnica em A3 e leva a obra para o tablet medir sem internet.
+- Prontos: 140 projetos testados por encaixe, na espessura da chapa (mesa provençal, torre de doces, cama casinha, banco de lâminas, adega, estantes, caixas, peças de festa, infantis e de decoração), com a medida e a chapa ajustáveis, cortar em série para encher a chapa, e as versões guardadas pelo usuário.
+- Oficina: encaixe das peças nas chapas (nesting com veio, folga, margem, áreas com defeito e as sobras do estoque), editor de chapas, programa .nc por chapa (furos, rasgos, contornos com o raio da fresa, passes, rampa, abas, verso, corte da sobra, curvas em arco G2/G3) para 11 tipos de comando de router (DDCS Expert da INMES, Syntec, Weihong, DSP, Mach3, GRBL, LinuxCNC, Fanuc, MASSO, Centroid e outros), importação do pós-processador .pp do Aspire, simulador 3D com a ordem do corte e o veredito antes de mandar, produção chapa a chapa, envio por pendrive, pasta de rede, FTP ou para a estação da router, celular e tablet do operador pelo Wi-Fi, controle por etapa (cada um marca o que fez pelo celular ou pela etiqueta com QR), painel do dono, seccionadora, coladeira, furação de topo, semana da router, depósito de chapas e ferragens e o aviso de cuidar da máquina.
+- Vender: o anúncio para o Mercado Livre, a Shopee, o Elo7, a Amazon e o WhatsApp (título no tamanho de cada lugar, descrição, ficha, fotos do 3D com fundo branco), o preço que cobre chapa, máquina, taxa e frete, a caixa, a etiqueta do volume, o manual de montagem para o cliente, os pedidos do dia e as datas que vendem. O anúncio é copiado e colado; não há integração automática com as lojas.
+- Negócio: clientes, orçamentos em PDF com o custo de verdade (chapas, fita, ferragens e o tempo da router) e a margem escolhida, recebimentos e parcelas, metas do mês, a semana da oficina, o dia da entrega com a ordem do caminhão, o certificado de garantia e a assistência. O andamento vai para o cliente pelo WhatsApp, em texto e PDF.
+
+## Impressos
+
+Etiquetas (cliente, ambiente, módulo, peça, material, medidas, desenho com fitas de borda e QR, no tamanho do rolo da impressora ou 8 por A4), mapa das chapas, caderno de montagem em preto e branco com a lista do que vai para a obra, plano da seccionadora, folha da obra e prancha técnica. Tudo em PDF.
 
 ## Requisitos e preço
 
-- Windows 10 ou 11, 64 bits. Instalador único (RouterFlow-Setup-<versão>.exe), que cuida do WebView2 se faltar.
-- Licença anual: R$ 2.899,00 por ano, com 2 computadores da mesma empresa e o programa completo. PIX à vista com 10% de desconto (R$ 2.609,10). Cartão de crédito em até 12x, com o acréscimo da operadora. Computador a mais na mesma empresa: R$ 1.449,50 por ano. Sem adesão e sem mensalidade. Atualizações e suporte pelo WhatsApp incluídos.
-- Ativação: o programa mostra um código da máquina em Ajuda, Licença; o cliente envia o código com razão social, CNPJ, e-mail e telefone; recebe a chave e cola no programa. Sem cadastro.
+- Windows 10 ou 11, 64 bits. Instalador único (RouterFlow-Setup-<versão>.exe), que cuida do WebView2 se faltar. Não precisa de internet para trabalhar; só para ativar e confirmar a licença de tempos em tempos.
+- Plano anual: R$ 2.899,00 por ano, com 2 computadores da mesma empresa e o programa completo. PIX com 10% de desconto (R$ 2.609,10). Cartão em até 12x, com o acréscimo da operadora. Computador a mais na mesma empresa: R$ 1.449,50 por ano. Atualizações e suporte pelo WhatsApp incluídos.
+- Ativação: o programa mostra o código do computador; o cliente envia o código com razão social, CNPJ, e-mail e telefone, recebe a chave e cola no programa.
+- Tudo num lugar só: comprando cada parte separada (projeto 3D por assinatura, gerador de DXF, arquivos prontos, CAM, otimizador de corte, controle da produção) passa de R$ 19.000 no primeiro ano.
 
 ## Contato
 
 - Consultor RouterFlow, WhatsApp (34) 99162-7276, https://wa.me/5534991627276
+- Suporte de segunda a sexta, das 8h às 18h, pelo WhatsApp com acesso remoto pelo AnyDesk. Máquina parada tem prioridade.
 - E-mail: routerflowapp@gmail.com
 - Instagram: https://www.instagram.com/routerflow/
-- YouTube: https://www.youtube.com/@routerflow (vídeos de cada tela, do arquivo do projeto à router, e curtos de menos de um minuto; a página inicial do site tem a seção Veja funcionando)
+- YouTube: https://www.youtube.com/@routerflow
 - Download da última versão: https://www.routerflow.com.br/#baixar (instalador .exe em https://github.com/routerflowapp/routerflow-site/releases/latest)
 
 ## Páginas
 
-- [Página inicial](https://www.routerflow.com.br/): como funciona, o que sai, recursos, preço, novidades de cada versão, download e contato.
-- [Manual de uso e configuração](https://www.routerflow.com.br/manual.html): instalação, licença, cada campo das Configurações (pós-processador, ferramentas com avanço, mergulho e passe recomendados por tipo, corte, mesa e vácuo, chapas e folgas), projeto passo a passo, editor de chapas, Router, Produção, Sobras, impressos e problemas comuns, com imagens de cada tela.
-- [Novidades por versão em JSON](https://www.routerflow.com.br/novidades.json): versão, data, título e itens de cada atualização.
-- [Privacidade e dados pessoais (LGPD)](https://www.routerflow.com.br/privacidade.html): que dados o RouterFlow trata, para quê, com quem ficam, por quanto tempo e como pedir acesso ou exclusão.
-- Tudo num lugar só: projeto em 3D (Montador de ambiente), gerador de peças, projetos prontos, chapas, programa da router, simulador, etiquetas, produção e sobras, numa licença só por ano, sem mensalidade, plugin, módulo à parte ou arquivo comprado um a um. Comprando cada parte separada (software de projeto 3D por assinatura, gerador de DXF, arquivos prontos, CAM, otimizador de corte, controle da produção) passa de R$ 19.000 no primeiro ano e de R$ 5.800 por ano depois; o RouterFlow custa R$ 2.899 por ano com tudo.
+- [Página inicial](https://www.routerflow.com.br/): os cinco mundos, como funciona, prontos, simulador, vender, negócio, a oficina conectada, vídeos, preço, suporte, perguntas e download.
+- [Manual de uso e configuração](https://www.routerflow.com.br/manual.html): instalação e a primeira configuração, cada tela e cada campo dos Ajustes, com imagens.
+- [Novidades por versão](https://www.routerflow.com.br/novidades.html) e [em JSON](https://www.routerflow.com.br/novidades.json).
+- [Privacidade e dados pessoais (LGPD)](https://www.routerflow.com.br/privacidade.html).

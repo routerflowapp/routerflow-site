@@ -1,5 +1,25 @@
 [
  {
+  "versao": "5.0.0",
+  "data": "2026-11-30",
+  "titulo": "O novo RouterFlow: crie, corte e venda",
+  "itens": [
+   "Tudo num menu de sete lugares no alto: Início, Projetos, Criar, Prontos, Oficina, Vender e Negócio, e uma primeira configuração em oito passos que lê o arquivo que você já tem da router. No Criar, conte o móvel por escrito e o RouterFlow monta no 3D; preencha a parede sozinho, ponha LED nas prateleiras, veja o móvel na foto da casa, tire a prancha técnica em A3 e leve a obra para o tablet medir sem internet.",
+   "A oficina inteira: cada um marca o que fez pelo celular ou pela etiqueta com QR, o painel mostra onde cada peça está, a seccionadora, a coladeira e a furação têm a fila delas, a semana da router, o depósito de chapas e ferragens e o aviso de cuidar da máquina. Cortar em série enche a chapa e diz quanto sai cada um.",
+   "O negócio junto: clientes, orçamentos em colunas, o custo de verdade, as parcelas e o que falta receber, as metas do mês, o dia da entrega com a ordem do caminhão, a garantia e a assistência. No Vender, o anúncio para cada loja, os pedidos de hoje e as datas que vendem. Projetos, máquinas e ferramentas da versão de antes ficam como estavam."
+  ]
+ },
+ {
+  "versao": "4.0.0",
+  "data": "2026-11-21",
+  "titulo": "RouterFlow 4.0: a tela nova",
+  "itens": [
+   "Tela nova do começo ao fim: o botão verde Novo projeto (Ctrl+N) com os cinco jeitos de começar e o nome do cliente pedido só quando o arquivo não traz, o próximo passo sempre em destaque, a busca Ctrl+K, um passeio curto na primeira vez em cada tela e o RouterFlow na oficina, no celular e no tablet. Novo: a Estação da router, o computador do lado da máquina que recebe o projeto pronto do escritório, manda para a máquina, imprime as etiquetas, marca o que cortou e refaz peça quebrada; na Produção, Quebrou uma peça? põe a peça de volta na fila com o programa pronto.",
+   "Prontos no menu: gaveta, porta, prateleira, mesa e mais 110 itens para escolher, conferir a medida e Cortar agora, sem montar projeto. Editou do seu jeito? Guarde em Meus prontos. No Criar: ambiente, móvel, peça, desenho livre e desenho em cima de foto ou PDF; no Montador, a planta, cada parede de frente com as cotas, a folha da obra para o eletricista, trocar o puxador ou a cor em todo o ambiente de uma vez e medir a obra pelo celular.",
+   "O projeto em quatro etapas: Lista de peças, Chapas, Programas e Produção. Na etapa Programas cada chapa aparece com o tempo e o veredito, e o simulador novo abre na Planta, com o caminho inteiro na chapa (o feito, o de agora e o que falta) e o 3D claro quando você pede. Projetos, máquina e ferramentas ficam como estavam."
+  ]
+ },
+ {
   "versao": "3.54.2",
   "data": "2026-11-19",
   "titulo": "Troca de ferramenta na mão mais segura",

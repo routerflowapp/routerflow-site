@@ -967,6 +967,10 @@ const ger3d = {
     const out = [-rs.n[0], -rs.n[1], -rs.n[2]];                    // a frente do móvel: contra a espessura da frente
     if (s.gav) { const d = 360 * k; return new THREE.Matrix4().makeTranslation(out[0] * d, out[1] * d, out[2] * d); }
     const xs = s.pts.map((q) => q[0]), ys = s.pts.map((q) => q[1]), Lx = Math.max(...xs), Py = Math.max(...ys);
+    if (String(s.abre || "").startsWith("correr")) {               // 5.0: a porta de correr desliza de lado no trilho
+      const d = Lx * 0.72 * k * (s.abre === "correr-esq" ? -1 : 1), u0 = s.u;
+      return new THREE.Matrix4().makeTranslation(u0[0] * d, u0[1] * d, u0[2] * d);
+    }
     const o = s.o, u = s.u, v = s.v, lado = s.abre || "esquerda";
     let eixo, H;
     if (lado === "superior") { eixo = u; H = [0, 1, 2].map((i) => o[i] + v[i] * Py); }
@@ -1309,6 +1313,61 @@ const ger3d = {
     this._raf = requestAnimationFrame(passo);
   },
 
+  // 5.0: a foto realista (no lugar do render com IA, que é pago): a cena em alta, com o dobro de pontos e reduzida (sem
+  // serrilhado), sombra fina (4096), sem as cotas e os nomes, fundo claro de estúdio. Devolve JPEG em data URL.
+  fotoRealista(W, angulo, passes) {
+    if (!this.ok || !this.cv) return "";
+    const cw = this.cv.clientWidth || 800, ch = this.cv.clientHeight || 600, H = Math.round(W * ch / cw), S = 2;
+    const max = (this.ren.capabilities && this.ren.capabilities.maxTextureSize) || 8192, k = Math.min(S, max / (W * 1.02), max / (H * 1.02));
+    const antes = { yaw: this.yaw, pitch: this.pitch, exp: this.ren.toneMappingExposure, bg: this.scene.background, map: this.sol.shadow.mapSize.x };
+    const escondidos = [], arestas = [];
+    this.scene.traverse((o) => { if (o.isSprite && o.visible) { o.visible = false; escondidos.push(o); } });
+    for (const o of [this.selBox, this.selCotas, this.cotas, this.medG]) if (o && o.visible) { o.visible = false; escondidos.push(o); }   // sem a caixa azul, as cotas (linhas e números) e as alças
+    for (const p of this.pecas || []) if (p.ed && p.ed.material) { arestas.push([p, p.ed.material.color.getHex(), p.ed.material.opacity]); p.ed.material.color.set(p.edCor); p.ed.material.opacity = p.edOp; }
+    if (angulo) { this._anim = null; this.yaw = angulo[0]; this.pitch = angulo[1]; }
+    this.sol.shadow.mapSize.set(4096, 4096); if (this.sol.shadow.map) { this.sol.shadow.map.dispose(); this.sol.shadow.map = null; }
+    this.ren.toneMappingExposure = 1.12;
+    this._fixo = [Math.round(W * k), Math.round(H * k)];
+    let url = "";
+    // 5.0, render de verdade sem nuvem: acumulação progressiva. A cena é desenhada N vezes com o sol andando num disco
+    // (sombra de área, suave como a de estúdio) e a câmera tremendo menos de um pixel (serrilhado some), e a foto é a média.
+    let N = Math.max(1, passes || (W > 2200 ? 20 : 36));
+    // sem placa de vídeo (render por software, como no Edge dos testes), cada passada custa segundos: fica no essencial
+    try { const gl = this.ren.getContext(), ex = gl.getExtension("WEBGL_debug_renderer_info");
+      const quem = ex ? String(gl.getParameter(ex.UNMASKED_RENDERER_WEBGL)) : "";
+      if (/swiftshader|llvmpipe|software|basic render/i.test(quem)) N = Math.min(N, 2);
+    } catch (e) { /* segue com o pedido */ }
+    const prazo = performance.now() + 2500;      // nunca mais de 2,5 s: a média fica com as passadas que deu tempo
+    const solBase = this.sol.position.clone(), alvoSol = this.sol.target.position.clone();
+    const dirSol = solBase.clone().sub(alvoSol).normalize();
+    const e1 = new THREE.Vector3(0, 0, 1).cross(dirSol).normalize(), e2 = dirSol.clone().cross(e1).normalize();
+    const Rsol = solBase.distanceTo(alvoSol) * 0.035;
+    const yaw0 = this.yaw, pitch0 = this.pitch;
+    try {
+      const c = document.createElement("canvas"); c.width = W; c.height = H;
+      const x = c.getContext("2d"); x.imageSmoothingEnabled = true; x.imageSmoothingQuality = "high";
+      for (let i = 0; i < N; i++) {
+        if (i > 0 && performance.now() > prazo) break;
+        const t = Math.sqrt(Math.random()) * Rsol, th = Math.random() * Math.PI * 2;
+        this.sol.position.copy(solBase).addScaledVector(e1, Math.cos(th) * t).addScaledVector(e2, Math.sin(th) * t);
+        this.yaw = yaw0 + (Math.random() - 0.5) * 0.0012; this.pitch = pitch0 + (Math.random() - 0.5) * 0.0009;
+        this._draw();
+        x.globalAlpha = 1 / (i + 1);
+        x.drawImage(this.cv, 0, 0, W, H);
+      }
+      x.globalAlpha = 1;
+      url = c.toDataURL("image/jpeg", 0.92);
+    } catch (e) { url = ""; }
+    this.sol.position.copy(solBase); this.yaw = yaw0; this.pitch = pitch0;
+    this._fixo = null;
+    escondidos.forEach((o) => { o.visible = true; });
+    arestas.forEach(([p, c, op]) => { p.ed.material.color.setHex(c); p.ed.material.opacity = op; });
+    this.sol.shadow.mapSize.set(antes.map, antes.map); if (this.sol.shadow.map) { this.sol.shadow.map.dispose(); this.sol.shadow.map = null; }
+    this.ren.toneMappingExposure = antes.exp; this.yaw = antes.yaw; this.pitch = antes.pitch;
+    this._draw();
+    return url;
+  },
+
   draw() {
     if (!this.ok || this.visivel === false) return;
     if (g3Pref("girar", "0") === "1" || this._anim || (this.pecas || []).some((p) => Math.abs(p.k - this._alvoAberto(p)) > 0.001)) { this._loop(); return; }
@@ -1318,8 +1377,8 @@ const ger3d = {
 
   _draw() {
     const cv = this.cv; if (!cv || !this.ren) return;
-    const w = cv.clientWidth, h = cv.clientHeight; if (!w || !h) return;
-    const dpr = this._dpr1 ? 1 : Math.min(2, window.devicePixelRatio || 1);   // a foto do cartão (360 x 270) não precisa de tela de alta densidade
+    const w = this._fixo ? this._fixo[0] : cv.clientWidth, h = this._fixo ? this._fixo[1] : cv.clientHeight; if (!w || !h) return;
+    const dpr = this._dpr1 || this._fixo ? 1 : Math.min(2, window.devicePixelRatio || 1);   // a foto do cartão (360 x 270) não precisa de tela de alta densidade
     if (cv.width !== Math.round(w * dpr) || cv.height !== Math.round(h * dpr)) { this.ren.setPixelRatio(dpr); this.ren.setSize(w, h, false); }
     const escuro = document.documentElement.dataset.theme === "dark";
     this.scene.background = new THREE.Color(escuro ? 0x1d2127 : 0xf2f4f7);
