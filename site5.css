@@ -190,6 +190,7 @@ body.s5 a { color: inherit; }
 .s5 .vg-leg { position: absolute; left: 30px; bottom: 26px; right: 30px; color: #fff; text-align: left; display: flex; flex-direction: column; gap: 2px; }
 .s5 .vg-leg b { font-size: 22px; } .s5 .vg-leg span { font-size: 14px; color: #c9d6ea; }
 .s5 .vg-lista { list-style: none; margin: 0; padding: 0; display: flex; flex-direction: column; gap: 4px; }
+@media (min-width: 900px) { .s5 .vg-lista { max-height: 460px; overflow-y: auto; padding-right: 6px; } }
 .s5 .vl { width: 100%; display: flex; gap: 12px; align-items: center; padding: 10px; border-radius: 12px; border: 0; background: none; cursor: pointer; text-align: left; font: inherit; color: var(--tx); }
 .s5 .vl:hover { background: var(--fundo); } .s5 .vl.on { background: var(--cr-f); }
 .s5 .vl b { width: 96px; height: 56px; border-radius: 8px; flex: none; background: linear-gradient(135deg, var(--azul), #2b4f80) center / cover; display: flex; align-items: center; justify-content: center; color: #fff; font-size: 0; }
