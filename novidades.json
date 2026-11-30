@@ -1,10 +1,20 @@
 [
  {
+  "versao": "5.0.1",
+  "data": "2026-11-30",
+  "titulo": "Ícone novo e aulas no Aprender",
+  "itens": [
+   "O ícone novo do RouterFlow aparece no atalho e na barra de tarefas logo depois de atualizar.",
+   "As aulas em vídeo do Aprender e do Início estão no ar no canal do RouterFlow no YouTube.",
+   "Correções e melhorias internas."
+  ]
+ },
+ {
   "versao": "5.0.0",
   "data": "2026-11-30",
   "titulo": "O novo RouterFlow: crie, corte e venda",
   "itens": [
-   "Tudo num menu de sete lugares no alto: Início, Projetos, Criar, Prontos, Oficina, Vender e Negócio, e uma primeira configuração em oito passos que lê o arquivo que você já tem da router. No Criar, conte o móvel por escrito e o RouterFlow monta no 3D; preencha a parede sozinho, ponha LED nas prateleiras, veja o móvel na foto da casa, tire a prancha técnica em A3 e leve a obra para o tablet medir sem internet.",
+   "Tudo num menu de sete lugares no alto: Início, Projetos, Criar, Prontos, Oficina, Vender e Negócio, e uma primeira configuração em oito passos que lê o arquivo que você já tem da router. No Criar, preencha a parede sozinho, ponha LED nas prateleiras, veja o móvel na foto da casa, tire a prancha técnica em A3 e leve a obra para o tablet medir sem internet.",
    "A oficina inteira: cada um marca o que fez pelo celular ou pela etiqueta com QR, o painel mostra onde cada peça está, a seccionadora, a coladeira e a furação têm a fila delas, a semana da router, o depósito de chapas e ferragens e o aviso de cuidar da máquina. Cortar em série enche a chapa e diz quanto sai cada um.",
    "O negócio junto: clientes, orçamentos em colunas, o custo de verdade, as parcelas e o que falta receber, as metas do mês, o dia da entrega com a ordem do caminhão, a garantia e a assistência. No Vender, o anúncio para cada loja, os pedidos de hoje e as datas que vendem. Projetos, máquinas e ferramentas da versão de antes ficam como estavam."
   ]
