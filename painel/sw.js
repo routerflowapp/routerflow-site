@@ -1,6 +1,6 @@
 // Service worker do painel: só guarda a casca (a página e os ícones) para o celular instalar e abrir.
 // Os dados (Supabase) nunca passam por aqui e nunca ficam guardados no aparelho.
-const CASCA = "rf-painel-v1";
+const CASCA = "rf-painel-v2";
 const ARQ = ["./", "manifest.webmanifest", "icone-192.png", "icone-512.png", "apple-touch-icon.png"];
 self.addEventListener("install", (e) => {
   e.waitUntil(caches.open(CASCA).then((c) => c.addAll(ARQ)).then(() => self.skipWaiting()));

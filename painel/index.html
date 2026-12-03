@@ -48,7 +48,7 @@ a{color:var(--bl)}
 .seg{font:12px/1.4 Consolas,monospace;word-break:break-all;color:var(--su);background:var(--fu);padding:8px 10px;border-radius:8px}
 /* casca */
 #painel{display:none;min-height:100vh}
-.lado{position:fixed;inset:0 auto 0 0;width:var(--sb);background:var(--az);color:#c9d6ea;display:flex;flex-direction:column;z-index:30;padding:16px 12px calc(16px + env(safe-area-inset-bottom));overflow-y:auto}
+.lado{position:fixed;inset:0 auto 0 0;width:var(--sb);background:var(--az);color:#c9d6ea;display:flex;flex-direction:column;z-index:30;padding:max(16px,env(safe-area-inset-top)) 12px calc(16px + env(safe-area-inset-bottom)) max(12px,env(safe-area-inset-left));overflow-y:auto;overscroll-behavior:contain}
 .lado .marca{padding:4px 8px 18px}
 .lado nav{display:flex;flex-direction:column;gap:2px}
 .lado nav button{display:flex;align-items:center;gap:11px;background:none;border:0;color:#c9d6ea;padding:10px 12px;border-radius:10px;cursor:pointer;text-align:left;font-weight:600;font-size:14px}
@@ -115,7 +115,9 @@ tr.clic{cursor:pointer}
 .funil span{font-size:12.5px;color:var(--su);white-space:nowrap}
 /* gaveta (ficha) e janela */
 .gaveta{position:fixed;inset:0 0 0 auto;width:min(560px,100%);background:#fff;z-index:50;box-shadow:-20px 0 50px rgba(0,0,0,.18);display:flex;flex-direction:column;transform:translateX(105%);transition:transform .22s ease}
-.gaveta.on{transform:none}
+.gaveta{visibility:hidden;transition:transform .22s ease,visibility 0s .22s}
+.gaveta.on{transform:none;visibility:visible;transition:transform .22s ease,visibility 0s}
+html,body{overflow-x:hidden;overflow-x:clip}
 .gaveta .gc{padding:16px 18px;border-bottom:1px solid var(--li);display:flex;align-items:flex-start;gap:12px;padding-top:max(16px,env(safe-area-inset-top))}
 .gaveta .gc h2{font-size:18px;color:var(--az)}
 .gaveta .gm{padding:16px 18px calc(30px + env(safe-area-inset-bottom));overflow-y:auto;flex:1;display:flex;flex-direction:column;gap:16px}
@@ -168,8 +170,8 @@ tr.clic{cursor:pointer}
 /* celular e tablet */
 @media (max-width:1100px){.c8,.c6,.c4{grid-column:span 12}}
 @media (max-width:900px){
-  .lado{transform:translateX(-102%);transition:transform .22s ease;box-shadow:20px 0 50px rgba(0,0,0,.25)}
-  body.menu .lado{transform:none}
+  .lado{width:min(var(--sb),86vw);transform:translateX(-102%);visibility:hidden;transition:transform .22s ease,visibility 0s .22s;box-shadow:20px 0 50px rgba(0,0,0,.25)}
+  body.menu .lado{transform:none;visibility:visible;transition:transform .22s ease,visibility 0s}
   body.menu .fundo-menu{display:block;position:fixed;inset:0;background:rgba(10,20,35,.45);z-index:25}
   .miolo{margin-left:0}
   .menu-bt{display:inline-flex}
