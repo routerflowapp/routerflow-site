@@ -1,5 +1,15 @@
 [
  {
+  "versao": "5.0.2",
+  "data": "2026-12-29",
+  "titulo": "Ferramentas da máquina protegidas",
+  "itens": [
+   "Mudar um ajuste do corte não apaga mais a lista de ferramentas da máquina.",
+   "O botão Pôr uma ferramenta, em Ajustes, Ferramentas, abre direto a tabela para cadastrar, e a ferramenta nova fica gravada na hora.",
+   "Correções e melhorias internas."
+  ]
+ },
+ {
   "versao": "5.0.1",
   "data": "2026-11-30",
   "titulo": "Ícone novo e aulas no Aprender",
